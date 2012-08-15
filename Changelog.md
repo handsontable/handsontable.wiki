@@ -1,0 +1,30 @@
+## 0.5.0 (Aug 15, 2012)
+
+- features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
+  - public methods `getDataAtCell`, `setCellReadOnly` - thanks @Dinesh-Ramakrishnan
+  - public methods `getSelected` - thanks @littley!
+  - public methods `getRowHeader`, `getColHeader`, `getCellMeta`
+  - configuration `autoWrapRow`, `autoWrapCol`, `enterBeginsEditing`
+  - now Enter key behaves more like in Excel (see issue #56)
+- code quality:
+  - add `"use strict";` (ECMAScript strict mode) to all components
+  - allow to run in jQuery noConflict mode
+  - namespace was changed from `handsontable` to `Handsontable` to avoid var name conflicts that people were having by accident
+  - now code is divided into components and built with [Grunt](http://weblog.bocoup.com/introducing-grunt/)
+- tests: added four Selenium IDE tests to automate testing of bugfixes. This is a start - more tests will be added in future versions. Tests are located in [test/](https://github.com/warpech/jquery-handsontable/tree/master/test) directory.
+- 75 bugfixes
+
+## 0.4.2 (Jun 18, 2012)
+
+- features:
+  - row and column headers (options: `rowHeaders`, `colHeaders`)
+  - public methods `selectCell`, `deselectCell`
+
+## 0.4.1 (Jun 15, 2012)
+
+- feature: public methods `setDataAtCell`, `loadData` now have a new parameter `allowHtml` that will omit escaping of HTML code
+
+## 0.4.0 (Jun 04, 2012)
+
+- first version number to be documented here
+- feature: undo/redo
