@@ -1,3 +1,13 @@
+## [0.5.1](https://github.com/warpech/jquery-handsontable/tree/v0.5.1) (Sep 7, 2012)
+
+- features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
+  - allow icons in Legends (see [example](http://warpech.github.com/jquery-handsontable/#example2))
+  - new public method `refreshLegend`
+  - new configuration option `outsideClickDeselects`
+  - added data function reference in autocomplete match (`match: function (row, col, data)`)
+- bugfix:
+  - option `fillHandle: 'horizontal'` and `'vertical'` did not work 
+
 ## [0.5.0](https://github.com/warpech/jquery-handsontable/tree/v0.5.0) (Aug 15, 2012)
 
 - features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
