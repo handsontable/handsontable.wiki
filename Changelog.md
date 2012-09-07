@@ -1,4 +1,4 @@
-## 0.5.0 (Aug 15, 2012)
+## [0.5.0](https://github.com/warpech/jquery-handsontable/tree/v0.5.0) (Aug 15, 2012)
 
 - features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
   - public methods `getDataAtCell`, `setCellReadOnly` - thanks @Dinesh-Ramakrishnan
@@ -14,17 +14,17 @@
 - tests: added four Selenium IDE tests to automate testing of bugfixes. This is a start - more tests will be added in future versions. Tests are located in [test/](https://github.com/warpech/jquery-handsontable/tree/master/test) directory.
 - 75 bugfixes
 
-## 0.4.2 (Jun 18, 2012)
+## [0.4.2](https://github.com/warpech/jquery-handsontable/tree/v0.4.2) (Jun 18, 2012)
 
 - features:
   - row and column headers (options: `rowHeaders`, `colHeaders`)
   - public methods `selectCell`, `deselectCell`
 
-## 0.4.1 (Jun 15, 2012)
+## [0.4.1](https://github.com/warpech/jquery-handsontable/tree/v0.4.1) (Jun 15, 2012)
 
 - feature: public methods `setDataAtCell`, `loadData` now have a new parameter `allowHtml` that will omit escaping of HTML code
 
-## 0.4.0 (Jun 04, 2012)
+## [0.4.0](https://github.com/warpech/jquery-handsontable/tree/v0.4.0) (Jun 04, 2012)
 
 - first version number to be documented here
 - feature: undo/redo
