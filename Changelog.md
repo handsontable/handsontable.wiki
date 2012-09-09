@@ -1,3 +1,10 @@
+## 0.5.2-beta (last updated Sep 9, 2012)
+
+- features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
+  - virtual scrolling that solves problem with row/column header flicker in IE and FF when the grid is quickly scrolled
+  - public method `getData` now accepts optional arguments to return only fragment of grid data (e.g. current selection)
+  - new public method `getDataReference` works the same as `getData` but returns data as reference, which is faster but can mess up if manipulated outside the plugin
+
 ## [0.5.1](https://github.com/warpech/jquery-handsontable/tree/v0.5.1) (Sep 7, 2012)
 
 - features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
