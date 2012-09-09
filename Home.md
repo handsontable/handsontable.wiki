@@ -8,4 +8,4 @@ To see the list of recent changes, see the [Changelog](https://github.com/warpec
 
 If you are using **jquery-handsontable**, feel free to add your URL to this list:
 
-* [http://warpech.github.com/jquery-handsontable/](http://warpech.github.com/jquery-handsontable/)
+* [http://handsontable.com/](http://handsontable.com/)
