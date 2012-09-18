@@ -1,4 +1,4 @@
-## 0.6.0-beta (last updated Sep 11, 2012)
+## 0.6.0-beta (last updated Sep 18, 2012)
 
 Please note that this will be a first release to be (partially) incompatible with previous releases, though only in border cases. All potential incompabilities should be listed below.
 
