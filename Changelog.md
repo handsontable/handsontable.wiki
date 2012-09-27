@@ -1,15 +1,24 @@
-## 0.6.0-beta (last updated Sep 18, 2012)
+## [0.6.0](https://github.com/warpech/jquery-handsontable/tree/v0.6.0) (Sep 27, 2012)
 
-Please note that this will be a first release to be (partially) incompatible with previous releases, though only in border cases. All potential incompabilities should be listed below.
+Please note that this release has partial incompability with previous releases, though it should affect only border cases.
 
-- features (described in [README.md](https://github.com/warpech/jquery-handsontable)):
-  - virtual scrolling that solves problem with row/column header flicker in IE and FF when the grid is quickly scrolled
+Potential incompabilities with version 0.5.1:
+  - public method `getData` no longer has `asReference` parameter (use `getDataReference` instead)
+  - to have scrollable grid, you must set "overflow: scroll" or "overflow: auto" directly on Handsontable container. Until now, it worked also when you set overflow scroll/auto on any of the container parents, but that turned out to be not compatible with Twitter Bootstrap
+
+Features added in 0.6.0 (described in [README.md](https://github.com/warpech/jquery-handsontable)):
+  - virtual scrolling that solves problem with row/column header flicker in IE and FF when the grids quickly scrolled
   - public method `getData` now accepts optional arguments to return only fragment of grid data (e.g. current selection)
   - new public method `getDataReference` works the same as `getData` but returns data as reference, which is faster but can mess up if manipulated outside the plugin
 
-Potential incompabilities:
-  - public method `getData` no longer has `asReference` parameter (use `getDataReference` instead)
-  - to have scrollable grid, you must set "overflow: scroll" or "overflow: auto" directly on Handsontable container. Until now, it worked also when you set overflow scroll/auto on any of the container parents, but that turned out to be not compatible with Twitter Bootstrap
+Bugfixes:
+  - keyword `this` in onChange, onBeforeChange, onSelection callbacks points to container HTML element
+  - editing a field in Firefox 3.6.28 skipped the first character
+  - added default font-family and font-size for .typeahead
+  - TAB does not move cell selection if cell is not being edited (#151)
+  - HTML special chars should be preserved in data map but escaped in DOM (#147)
+  - rowHeaders/colHeaders false should not init row/col headers (#141)
+  - legend icon did not resize column header
 
 ## [0.5.1](https://github.com/warpech/jquery-handsontable/tree/v0.5.1) (Sep 7, 2012)
 
