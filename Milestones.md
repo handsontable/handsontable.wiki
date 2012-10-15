@@ -4,10 +4,7 @@ Below are rough milestones for the future versions of Handsontable. If you would
 
 Adds binding to object data source (prior versions only allow 2-dimensional array data source)  
 Adds selective column rendering  
-Now data will be assigned to Handsontable as reference (prior versions had data copied)  
-
-## 0.7.1 (expected late Oct 2012)
-
+Now data will be assigned to Handsontable as reference (prior versions had data copied)
 Adds custom renderers and editors  
 
 ## 0.8.0 (expected Nov 2012)
