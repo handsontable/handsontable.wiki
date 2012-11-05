@@ -1,3 +1,12 @@
+## [0.7.0](https://github.com/warpech/jquery-handsontable/tree/v0.6.0) (Nov 5, 2012)
+
+Please note that this release has partial incompability with previous releases. It is step in a direction to make Handsontable more flexible and customisable.
+
+Adds binding to object data source (prior versions only allow 2-dimensional array data source)  
+Adds selective column rendering (using `columns` option)
+Now data is assigned to Handsontable as reference (prior versions had data copied)
+Adds custom cell types (currently text, autocomplete or checkbox)
+
 ## [0.6.0](https://github.com/warpech/jquery-handsontable/tree/v0.6.0) (Sep 27, 2012)
 
 Please note that this release has partial incompability with previous releases, though it should affect only border cases.
