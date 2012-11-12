@@ -1,3 +1,9 @@
+## [0.7.2](https://github.com/warpech/jquery-handsontable/tree/v0.7.2) (Nov 12, 2012)
+
+Fixes exeption when editing cell in IE8 (issue #232) and problems when using Autocomplete with Ajax.
+
+Added Ajax example on [autocomplete.html](handsontable.com/demo/autocomplete.html)
+
 ## [0.7.1](https://github.com/warpech/jquery-handsontable/tree/v0.7.1) (Nov 9, 2012)
 
 Mosty fixes for the Autocomplete feature as well as a new (easier) syntax for the Autocompelte. See [autocomplete.html](http://handsontable.com/demo/autocomplete.html) for examples. Old syntax should still work due to the [legacy layer](https://github.com/warpech/jquery-handsontable/blob/master/src/plugins/legacy.js).
