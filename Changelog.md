@@ -1,3 +1,15 @@
+## [0.7.3](https://github.com/warpech/jquery-handsontable/tree/v0.7.3) (Nov 14, 2012)
+
+Features:
+
+- big news: build now contains full and minified JS and CSS packages. See [dist/](https://github.com/warpech/jquery-handsontable/tree/master/dist) directory for details.
+- added experimental "Edit in jsFiddle" link in [autocomplete example](http://handsontable.com/demo/autocomplete.html). If no issues are observed, I will add it to all example pages.
+
+Bugfixes:
+
+- fixed [issue with setCellReadOnly](http://stackoverflow.com/questions/13127501/sets-cell-to-be-readonly) that was reported on Stack Overflow.
+- fixed performance issue with cells being rendered twice in `loadData` (issue #233)
+
 ## [0.7.2](https://github.com/warpech/jquery-handsontable/tree/v0.7.2) (Nov 12, 2012)
 
 Fixes exeption when editing cell in IE8 (issue #232) and problems when using Autocomplete with Ajax.
