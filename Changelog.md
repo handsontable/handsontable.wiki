@@ -1,3 +1,11 @@
+## [0.7.4](https://github.com/warpech/jquery-handsontable/tree/v0.7.4) (Nov 19, 2012)
+
+Bugfixes:
+
+- fix error when pasting values to a grid with dataSchema (issue #237)
+- loadData should remove empty row if source data has more empty rows than allowed by minSpareRows (issue #239)
+- textarea dimensions were not updated if grid was rerendered while editing
+
 ## [0.7.3](https://github.com/warpech/jquery-handsontable/tree/v0.7.3) (Nov 14, 2012)
 
 Features:
