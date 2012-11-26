@@ -1,3 +1,17 @@
+## [0.7.5](https://github.com/warpech/jquery-handsontable/tree/v0.7.5) (Nov 26, 2012)
+
+Features:
+
+- new settings: `minRows`, `minCols`, `maxRows`, `maxCols` (fixes [#225](https://github.com/warpech/jquery-handsontable/issues/225))
+- `startRows` and `startCols` should now be only used to define how many empty rows should be created on grid initialization
+- now you can use `columns` to configure number of autocomplete items (fixes [#242](https://github.com/warpech/jquery-handsontable/issues/242))
+
+Bugfixes:
+
+- `loadData` now will remove empty rows from grid if new data source has less rows
+- new rows are now correctly created when using nested object data source ([#255](https://github.com/warpech/jquery-handsontable/pull/255))
+- copy and paste issues with nested object data source ([#250](https://github.com/warpech/jquery-handsontable/issues/250))
+
 ## [0.7.4](https://github.com/warpech/jquery-handsontable/tree/v0.7.4) (Nov 19, 2012)
 
 Bugfixes:
