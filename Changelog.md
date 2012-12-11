@@ -1,3 +1,18 @@
+## [0.8.0-beta1](https://github.com/warpech/jquery-handsontable/tree/v0.8.0-beta1) (Dec 11, 2012)
+
+Features:
+- completely new rendering engine codenamed "Walkontable" that uses a `canvas` type approach to draw the visible part of the table on screen. Works smoothly even with data sources above 100 000k rows.
+
+Known issues (all of them will be fixed before final 0.8.0):
+- table width and height is now configured using `width` and `height` settings, though it does not work accurately yet (guesses fixed cell size of 50x20px). This will be fixed in beta2.
+- methods `setCellReadOnly` and `setCellEditable` are currently broken. You can still define read only columns using the `columns` or `cells` settings
+- fill handle (drag-down) feature is currently broken
+- selecting an area and clicking one of its cells within 500 ms starts editing of that cell
+- clicking on cell & row borders has no effect
+
+Bugfixes:
+- fixed CSS problems with Foundation framework
+
 ## [0.7.5](https://github.com/warpech/jquery-handsontable/tree/v0.7.5) (Nov 26, 2012)
 
 Features:
