@@ -1,17 +1,42 @@
+## [0.8.0](https://github.com/warpech/jquery-handsontable/tree/v0.8.0) (Jan 2, 2013)
+
+After series of bugfixes in last 3 beta version, this is the first stable release in 0.8.x branch. From now on, I will try to update critical issues more frequently.
+
+New features since 0.8.0-beta3:
+- new methods `rowOffset`, `colOffset`, `countVisibleRows`, `countVisibleCols`
+- new callback `onCreateRow` [TODO: write tests]
+- `dataSchema` can now be a function that returns object/array [TODO: write tests]
+- when using `overflow: auto`, only relevant scrollbars should be displayed (first reported by @dansabirov / #295)
+- fixed scrolling with arrow keys
+- column title can be given as `columns[].title` (not only colHeaders[]) [TODO: write tests]
+- column width can be given as `columns[].width` (not only colWidths[]) [TODO: write tests]
+- column type can be set using simple strings: `autocomplete`, `checkbox`
+
+Other changes:
+- public methods `colCount`, `rowCount` are removed. Use `countRows()` and `countCols()` public methods instead
+- public methods `setCellReadOnly`, `setCellEditable` are removed. Use `readOnly` cell property to make a cell read-only. See `demo/readonly.html` for examples
+- options `minWidth`, `minHeight` are removed. Their definitions were to blurry and usage case too limited. Use `width` and `height` options instead and provide as many rows/columns in your data source as you need
+- add `render` method to README.md
+
+Bugfixes since 0.8.0-beta3:
+- enter on last row/col should add more rows/cols if minSpareRows/minSpareCols > 0
+- double clicking on fill handle fills the column to the last non-empty row
+- pressing enter/tab in autocomplete moves to next row/column
+- CTRL+A works slow on large data sets (as reported by @brivazac / #295)
+- CTRL+A, CTRL+C sequence did not work well if CTRL was not released
+- page up/page down worked wrongly
+
+Known issues:
+- clicking on cell & row borders has no effect (first reported by @cscribner / #295)
+- copy of large selection (5k, 10k, 100k rows etc) freezes IE8 (first reported by @itanex / #295). Below 1k rows works fine. The only solution I can think of right now is to set copy limit in IE8 to 1000 rows.
+- paste of large selection (100k rows) freezes Firefox (first reported by @ravio / #303)
+- autocomplete does not work with empty field in source; autocomplete strict mode looks broken (as reported by @MDron / #303)
+- scrolling mouse wheel/page up/page down should not block the window scroll if the first row/last row was reached
+- page up/page down does not behave exactly as in Google Docs (moves selected cell to first visible row). This is because transformStart implies scrollToCell. It should be decoupled sometime in future
+
 ## [0.8.0-beta3](https://github.com/warpech/jquery-handsontable/tree/v0.8.0-beta3) (Dec 18, 2012)
 
 Beta preview has been updated: http://handsontable.com/0.8.0/
-
-Known issues:
-- methods `setCellReadOnly` and `setCellEditable` are currently broken. You can still define read only columns using the `columns` or `cells` settings
-- clicking on cell & row borders has no effect (first reported by @cscribner / #295)
-- page up/page down scrolls to the first and the last row (should only scroll one screen)
-- CTRL+A works slow on large data sets (as reported by @brivazac / #295)
-- copy of large selection (5k, 10k, 100k rows etc) freezes IE8 (first reported by @itanex / #295). Below 1k rows works fine. The only solution I can think of right now is to set copy limit in IE8 to 1000 rows.
-- paste of large selection (100k rows) freezes Firefox (first reported by @ravio / #303)
-- when using `overflow: auto`, only relevant scrollbars should be displayed (first reported by @dansabirov / #295)
-- autocomplete does not work with empty field in source; autocomplete strict mode looks broken (as reported by @MDron / #303)
-- scrolling mouse wheel should not block the window scroll if the first row/last row was reached
 
 Bugfixes since 0.8.0-beta2:
 - fixed scrolling with touchpad (as reported by @codename- / #303)
