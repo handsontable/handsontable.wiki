@@ -1,3 +1,17 @@
+## [0.8.1](https://github.com/warpech/jquery-handsontable/tree/v0.8.1) (Jan 6, 2013)
+
+Bugfixes:
+- fixed error when loading a new data source with fewer rows/columns
+- using `minCols` with `columns` option caused an infinite loop. Now `columns` length sets a fixed number of columns (options `startCols`, `minCols`, `maxCols` will be ignored when `columns` is set) (fix #334)
+- onChange was triggered before data was rendered (fix #333)
+- public `destroy` method did not unbind Handsontable events (fix #335)
+- fix error when data row was externally removed while scrolling
+
+Other changes:
+- [Custom HTML demo page](http://handsontable.com/demo/renderers_html.html) (Rendering custom HTML in header) did not work well
+- JSFiddle links now also work in [Context Menu demo page](http://handsontable.com/demo/contextmenu.html)
+- tests are now passing 100% in Chrome, FF, IE9 and Opera. Tests are 99% passing in IE7-8, but remaining 1% does not affect normal operation in these browsers
+
 ## [0.8.0](https://github.com/warpech/jquery-handsontable/tree/v0.8.0) (Jan 2, 2013)
 
 After series of bugfixes in last 3 beta version, this is the first stable release in 0.8.x branch. From now on, I will try to update critical issues more frequently.
