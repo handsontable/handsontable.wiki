@@ -17,3 +17,4 @@ To see the the rough plan for the upcoming releases, see the [Milestones](https:
 If you are using **jquery-handsontable**, feel free to add your URL to this list:
 
 * [http://handsontable.com/](http://handsontable.com/)
+* [http://www.komparo.de](http://www.komparo.de)
