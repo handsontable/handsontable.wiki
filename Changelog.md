@@ -13,7 +13,7 @@ Bugfix:
 Other:
 - reimplement cell editing abstraction. Now TextEditor `<textarea>` is decoupled from cell selection and copy/paste keyboard handling
 - upgrade Bootstrap Typeahead to v2.3.0
-- build system now requires Grunt 0.4.0
+- build system now requires Grunt 0.4.0 (read instructions how to upgrade here: http://gruntjs.com/upgrading-from-0.3-to-0.4)
 
 ## [0.8.5](https://github.com/warpech/jquery-handsontable/tree/v0.8.5) (Feb 18, 2013)
 
