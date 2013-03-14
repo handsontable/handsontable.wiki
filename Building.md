@@ -13,11 +13,11 @@ The build process is done using the [Grunt](http://gruntjs.com/) tool and bunch 
 
 To run your own build, follow the below steps:
 
- # Install Node.js (available for Windows, Mac and Linux). This will also install NPM (Node Package Manager) that handles all the dependencies. Handsontable was tested with Node.js 0.8.20
- # Clone Handsontable repository on your local disk and go to the directory where you cloned it
- # Install Grunt CLI as a global NPM module (`npm install -g grunt-cli`). More about that on [Grunt - Getting Started](http://gruntjs.com/getting-started)
- # Run `npm install` to download all the dependencies defined in `package.json`. The dependencies will be downloaded into a new directory `node_modules`, that is ignored by Git
- # Run `grunt` to make your first build!
+1. Install Node.js (available for Windows, Mac and Linux). This will also install NPM (Node Package Manager) that handles all the dependencies. Handsontable was tested with Node.js 0.8.20
+2. Clone Handsontable repository on your local disk and go to the directory where you cloned it
+3. Install Grunt CLI as a global NPM module (`npm install -g grunt-cli`). More about that on [Grunt - Getting Started](http://gruntjs.com/getting-started)
+4. Run `npm install` to download all the dependencies defined in `package.json`. The dependencies will be downloaded into a new directory `node_modules`, that is ignored by Git
+5. Run `grunt` to make your first build!
 
 If it works correctly, you should see something like:
 
