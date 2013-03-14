@@ -18,7 +18,7 @@ Currently, the following tasks are available for building Handsontable:
  - **`grunt`** - runs a single build
  - **`grunt watch`** - watches for changes in source directory and runs a build when a change is observed
  - **`grunt --force default watch`** - runs a single build and then watches for changes
- - ***`grunt test`** - runs a single build followed by Jasmine test suite executed in PhantomJS. Note that there is a known issue when running PhantomJS on Node.js 0.10.0. If you experience this problem, try to downgrade to Node.js 0.8.22, delete `node_modules` directory and call `npm install` again.
+ - **`grunt test`** - runs a single build followed by Jasmine test suite executed in PhantomJS. Note that there is a known issue when running PhantomJS on Node.js 0.10.0. If you experience this problem, try to downgrade to Node.js 0.8.22, delete `node_modules` directory and call `npm install` again.
 
 You can create your own tasks by editing `Gruntfile.js`
 
