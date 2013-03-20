@@ -19,7 +19,7 @@ Comparison of popular techniques: http://jsperf.com/jquery-html-vs-empty-vs-inne
 
 ### Search for ID or by tag: prefer `getElementById` or `getElementsByTagName`
 
-Comparison of popular techniques: http://jsperf.com/id-vs-getelementbyid
+Comparison of popular techniques: http://jsperf.com/id-vs-getelementbyid/3
 
 *Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
 
