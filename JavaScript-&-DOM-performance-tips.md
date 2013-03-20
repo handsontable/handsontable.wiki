@@ -28,3 +28,9 @@ Comparison of popular techniques: http://jsperf.com/id-vs-getelementbyid/3
 Comparison of popular techniques: http://jsperf.com/jquery-first-vs-first2/10
 
 *Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+
+## Sources
+
+- (The DOM isn’t slow, you are.)[http://blog.korynunn.com/javascript/the-dom-isnt-slow-you-are/]
+- (Scrolling Performance)[http://www.html5rocks.com/en/tutorials/speed/scrolling/]
+- (Profiling Long Paint Times with DevTools' Continuous Painting Mode)[http://updates.html5rocks.com/2013/02/Profiling-Long-Paint-Times-with-DevTools-Continuous-Painting-Mode]
