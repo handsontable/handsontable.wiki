@@ -13,6 +13,18 @@ Convert `"16px"` to number: http://jsperf.com/number-vs-parseint-vs-plus/26
 
 ### Emptying nodes: always prefer `removeNode()` over `innerHTML = ''`
 
-Comparison of popular techiques: http://jsperf.com/jquery-html-vs-empty-vs-innerhtml/9
+Comparison of popular techniques: http://jsperf.com/jquery-html-vs-empty-vs-innerhtml/9
+
+*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+
+### Search for ID or by tag: prefer `getElementById` or `getElementsByTagName`
+
+Comparison of popular techniques: http://jsperf.com/id-vs-getelementbyid
+
+*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+
+### Get first element using DOM
+
+Comparison of popular techniques: http://jsperf.com/jquery-first-vs-first2/10
 
 *Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
