@@ -14,6 +14,8 @@ Check out the guide on [Building](https://github.com/warpech/jquery-handsontable
 
 As part of our effort to improve Handsontable performance, we have created a page with [JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/JavaScript-&-DOM-performance-tips)
 
+Future versions of Handsontable will support [Web Components](https://github.com/warpech/jquery-handsontable/wiki/Web-Components).
+
 ## Future versions
 
 To see the the rough plan for the upcoming releases, see the [Milestones](https://github.com/warpech/jquery-handsontable/wiki/Milestones) page
