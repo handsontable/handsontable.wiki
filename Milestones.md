@@ -1,6 +1,6 @@
 Below are rough milestones for the future versions of Handsontable. If you would like to speed things up a bit, your comments and contributions are very welcome.
 
-From version 0.8.15+, we plan to release minor version biweekly (Tuesdays and Fridays). But don't take this too literally. We will see what future brings.
+From version 0.8.15+, we plan to release minor version biweekly (**Tuesdays** and **Fridays**). But don't take this too literally. We will see what future brings.
 
 Plans for future versions:
 - Bugfixes (*of course*)
