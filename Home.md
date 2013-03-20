@@ -4,13 +4,15 @@ Welcome to the **jquery-handsontable** wiki! It will be edited with how-to and u
 
 To see the list of recent changes, see the [Changelog](https://github.com/warpech/jquery-handsontable/wiki/Changelog) page
 
-## Building
-
-Check out the new guide on [Building](https://github.com/warpech/jquery-handsontable/wiki/Building) Handsontable using Grunt
-
 ## Migration guide
 
 See the [Migration guide to 0.8.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.8.x) if you are upgrading from earlier versions
+
+## Development
+
+Check out the guide on [Building](https://github.com/warpech/jquery-handsontable/wiki/Building) Handsontable using Grunt
+
+[JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/Building)
 
 ## Future versions
 
