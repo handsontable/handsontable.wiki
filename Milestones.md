@@ -1,5 +1,14 @@
 Below are rough milestones for the future versions of Handsontable. If you would like to speed things up a bit, your comments and contributions are very welcome.
 
-## 0.8.0 (expected late Nov 2012)
+From version 0.8.15+, we plan to release minor version biweekly (Tuesdays and Fridays). But don't take this too literally. We will see what future brings.
 
-Adds virtual rendering to handle very large data sets  
+Plans for future versions:
+- Bugfixes (*of course*)
+- Handsontable in Handsontable inception
+- Performance improvements
+- Possibility to use single page scrollbar with virtually rendered table
+- Integrate formula support (http://stoic.com/formula)
+- Merged cells
+- Fixed rows and columns
+
+If you would like to sponsor a feature, contact us by email.
