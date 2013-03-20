@@ -39,6 +39,7 @@ See: http://jsperf.com/change-css-in-many-ways
 
 ## Sources
 
+- [Let's make the web jank-free](http://jankfree.com/)
 - [The DOM isn’t slow, you are](http://blog.korynunn.com/javascript/the-dom-isnt-slow-you-are/)
 - [Scrolling Performance](http://www.html5rocks.com/en/tutorials/speed/scrolling/)
 - [Profiling Long Paint Times with DevTools' Continuous Painting Mode](http://updates.html5rocks.com/2013/02/Profiling-Long-Paint-Times-with-DevTools-Continuous-Painting-Mode)
