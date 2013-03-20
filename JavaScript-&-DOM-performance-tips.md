@@ -35,6 +35,8 @@ See: http://jsperf.com/jquery-first-vs-first2/10
 
 See: http://jsperf.com/change-css-in-many-ways
 
+*Handsontable 0.8.15 does not follow this yet*
+
 ## Sources
 
 - [The DOM isn’t slow, you are](http://blog.korynunn.com/javascript/the-dom-isnt-slow-you-are/)
