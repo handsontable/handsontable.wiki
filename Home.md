@@ -12,7 +12,7 @@ See the [Migration guide to 0.8.x](https://github.com/warpech/jquery-handsontabl
 
 Check out the guide on [Building](https://github.com/warpech/jquery-handsontable/wiki/Building) Handsontable using Grunt
 
-[JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/Building)
+As part of our effort to improve Handsontable performance, we have created a page with [JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/JavaScript-&-DOM-performance-tips)
 
 ## Future versions
 
