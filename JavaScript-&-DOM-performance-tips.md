@@ -7,27 +7,27 @@ This page contains list of performance tips important from the perspective of bu
 Convert `"16"` to number: http://jsperf.com/number-vs-parseint-vs-plus/25  
 Convert `"16px"` to number: http://jsperf.com/number-vs-parseint-vs-plus/26 
 
-*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+*Handsontable 0.8.15 does not follow this yet*
 
 ## DOM
 
 ### Emptying nodes: always prefer `removeNode()` over `innerHTML = ''`
 
-Comparison of popular techniques: http://jsperf.com/jquery-html-vs-empty-vs-innerhtml/9
+See: http://jsperf.com/jquery-html-vs-empty-vs-innerhtml/9
 
-*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+*Handsontable 0.8.15 does not follow this yet*
 
 ### Search for ID or by tag: prefer `getElementById` or `getElementsByTagName`
 
-Comparison of popular techniques: http://jsperf.com/id-vs-getelementbyid/3
+See: http://jsperf.com/id-vs-getelementbyid/3
 
-*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+*Handsontable 0.8.15 does not follow this yet*
 
 ### Get first element using DOM
 
-Comparison of popular techniques: http://jsperf.com/jquery-first-vs-first2/10
+See: http://jsperf.com/jquery-first-vs-first2/10
 
-*Handsontable does not follow the above practice yet (0.8.15). This will change in future release*
+*Handsontable 0.8.15 does not follow this yet*
 
 ## Sources
 
