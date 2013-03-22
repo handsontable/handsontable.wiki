@@ -115,7 +115,7 @@ $('#example').on('afterSelectionEnd', function(row, col, row2, col2) {
 })
 ```
 
-Subscribing to state changes (plugin hook):
+Subscribing to state changes (plugin hook - **now possible to add it globally or per instance**):
 ```js
 /**
 Plugin hooks are currently global! It means that plugin executes for 
