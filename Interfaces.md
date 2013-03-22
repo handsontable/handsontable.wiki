@@ -60,6 +60,8 @@ Handsontable.PluginHooks.push('afterInit', function() {
 
 ## Proposed interface
 
+**Any changes in interface will be made with compatibility layer for users migrating from old versions**
+
 Constructor:
 ```js
 $('#example').handsontable({
