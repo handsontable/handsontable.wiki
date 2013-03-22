@@ -53,7 +53,7 @@ $('example2').handsontable({
 
 Handsontable.PluginHooks.push('afterInit', function() {
   if(this.getSettings().myPlugin) {
-    //function body
+    //function body - will only run in #example1
   }  
 });
 ```
@@ -72,23 +72,43 @@ Method call (jQuery):
 $('#example').handsontable('setDataAtCell', 0, 0, 'New value');
 ```
 
-Method call (instance):
+Method call (instance - **less hackish way than currently**):
 ```js
-$('#example').data('handsontable').setDataAtCell(0, 0, 'New value');
+$('#example').handsontable('getInstance').setDataAtCell(0, 0, 'New value');
 ```
 
-Subscribing to state changes (callback function):
+Subscribing to state changes (callback function - **now unified with plugin hooks**):
 ```js
 $('#example').handsontable({
-  onSelectionEnd: function(row, col, row2, col2) {
+  afterSelectionEnd: function(row, col, row2, col2) {
     //function body
   }
 });
+
+/**
+* Possible to also use as an array
+*/
+
+$('#example').handsontable({
+  afterSelectionEnd: [function(row, col, row2, col2) {
+    //function body
+  }]
+});
+
+/**
+* Possible to manage callbacks using addHook/removeHook helper methods
+*/
+
+var ht = $('#example').handsontable('getInstance');
+var hook = ht.addHook('afterSelectionEnd', function(row, col, row2, col2) {
+  //function body
+});
+ht.removeHook(hook);
 ```
 
-Subscribing to state changes (jQuery event):
+Subscribing to state changes (jQuery event - **now unified with plugin hooks. But I would rather really remove it or make it optional for performance reasons**):
 ```js
-$('#example').on('selectionend', function(row, col, row2, col2) {
+$('#example').on('afterSelectionEnd', function(row, col, row2, col2) {
   //function body
 })
 ```
@@ -109,9 +129,15 @@ $('example2').handsontable({
   myPlugin: false
 });
 
-Handsontable.PluginHooks.push('afterInit', function() {
+//global hook
+Handsontable.PluginHooks.addHook('afterInit', function() {
   if(this.getSettings().myPlugin) {
     //function body - will only run in #example1
   }  
+});
+
+//local hook
+$('example1').handsontable('getInstance').addHook('afterInit', function() {
+  //function body - will only run in #example1
 });
 ```
