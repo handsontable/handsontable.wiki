@@ -39,10 +39,22 @@ Subscribing to state changes (plugin hook):
 ```js
 /**
 Plugin hooks are currently global! It means that plugin executes for 
-each Handsontable on a page, even if it is not used
+each Handsontable on a page, even if it is not used. This means that inside 
+the hook function, you need to check if the plugin was turned on
+in instance settings.
 */
+$('example1').handsontable({
+  myPlugin: true
+});
+
+$('example2').handsontable({
+  myPlugin: false
+});
+
 Handsontable.PluginHooks.push('afterInit', function() {
-  //function body
+  if(this.getSettings().myPlugin) {
+    //function body
+  }  
 });
 ```
 
@@ -85,9 +97,21 @@ Subscribing to state changes (plugin hook):
 ```js
 /**
 Plugin hooks are currently global! It means that plugin executes for 
-each Handsontable on a page, even if it is not used
+each Handsontable on a page, even if it is not used. This means that inside 
+the hook function, you need to check if the plugin was turned on
+in instance settings.
 */
+$('example1').handsontable({
+  myPlugin: true
+});
+
+$('example2').handsontable({
+  myPlugin: false
+});
+
 Handsontable.PluginHooks.push('afterInit', function() {
-  //function body
+  if(this.getSettings().myPlugin) {
+    //function body - will only run in #example1
+  }  
 });
 ```
