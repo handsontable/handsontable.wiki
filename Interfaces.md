@@ -19,6 +19,33 @@ Method call (instance):
 $('#example').data('handsontable').setDataAtCell(0, 0, 'New value');
 ```
 
+Subscribing to state changes (callback function):
+```js
+$('#example').handsontable({
+  onSelectionEnd: function(row, col, row2, col2) {
+    //function body
+  }
+});
+```
+
+Subscribing to state changes (jQuery event):
+```js
+$('#example').on('selectionend', function(row, col, row2, col2) {
+  //function body
+})
+```
+
+Subscribing to state changes (plugin hook):
+```js
+/**
+Plugin hooks are currently global! It means that plugin executes for 
+each Handsontable on a page, even if it is not used
+*/
+Handsontable.PluginHooks.push('afterInit', function() {
+  //function body
+});
+```
+
 ## Proposed interface
 
 Constructor:
@@ -35,5 +62,32 @@ $('#example').handsontable('setDataAtCell', 0, 0, 'New value');
 
 Method call (instance):
 ```js
-$('#example').handsontable(`getInstance`).setDataAtCell(0, 0, 'New value');
+$('#example').data('handsontable').setDataAtCell(0, 0, 'New value');
+```
+
+Subscribing to state changes (callback function):
+```js
+$('#example').handsontable({
+  onSelectionEnd: function(row, col, row2, col2) {
+    //function body
+  }
+});
+```
+
+Subscribing to state changes (jQuery event):
+```js
+$('#example').on('selectionend', function(row, col, row2, col2) {
+  //function body
+})
+```
+
+Subscribing to state changes (plugin hook):
+```js
+/**
+Plugin hooks are currently global! It means that plugin executes for 
+each Handsontable on a page, even if it is not used
+*/
+Handsontable.PluginHooks.push('afterInit', function() {
+  //function body
+});
 ```
