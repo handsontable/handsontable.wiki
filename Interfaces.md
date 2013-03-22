@@ -22,7 +22,7 @@ $('#example').data('handsontable').setDataAtCell(0, 0, 'New value');
 Subscribing to state changes (callback function):
 ```js
 $('#example').handsontable({
-  onSelectionEnd: function(row, col, row2, col2) {
+  'onSelectionEnd': function(row, col, row2, col2) {
     //function body
   }
 });
@@ -44,11 +44,11 @@ the hook function, you need to check if the plugin was turned on
 in instance settings.
 */
 $('example1').handsontable({
-  myPlugin: true
+  'myPlugin': true
 });
 
 $('example2').handsontable({
-  myPlugin: false
+  'myPlugin': false
 });
 
 Handsontable.PluginHooks.push('afterInit', function() {
@@ -80,7 +80,7 @@ $('#example').handsontable('getInstance').setDataAtCell(0, 0, 'New value');
 Subscribing to state changes (callback function - **now unified with plugin hooks**):
 ```js
 $('#example').handsontable({
-  afterSelectionEnd: function(row, col, row2, col2) {
+  'afterSelectionEnd': function(row, col, row2, col2) {
     //function body
   }
 });
@@ -90,7 +90,7 @@ $('#example').handsontable({
 */
 
 $('#example').handsontable({
-  afterSelectionEnd: [function(row, col, row2, col2) {
+  'afterSelectionEnd': [function(row, col, row2, col2) {
     //function body
   }]
 });
@@ -122,22 +122,22 @@ the hook function, you need to check if the plugin was turned on
 in instance settings.
 */
 $('example1').handsontable({
-  myPlugin: true
+  'myPlugin': true
 });
 
 $('example2').handsontable({
-  myPlugin: false
+  'myPlugin': false
 });
 
 //global hook
-Handsontable.PluginHooks.addHook('afterInit', function() {
+Handsontable.PluginHooks.addHook('afterSelectionEnd', function() {
   if(this.getSettings().myPlugin) {
     //function body - will only run in #example1
   }  
 });
 
 //local hook
-$('example1').handsontable('getInstance').addHook('afterInit', function() {
+$('example1').handsontable('afterSelectionEnd').addHook('afterInit', function() {
   //function body - will only run in #example1
 });
 ```
