@@ -137,7 +137,7 @@ Handsontable.PluginHooks.addHook('afterSelectionEnd', function() {
 });
 
 //local hook
-$('example1').handsontable('afterSelectionEnd').addHook('afterInit', function() {
+$('example1').handsontable('getInstance').addHook('afterSelectionEnd', function() {
   //function body - will only run in #example1
 });
 ```
