@@ -4,8 +4,8 @@ This page contains list of performance tips important from the perspective of bu
 
 ### Converting numbers: always use `parseInt(num, 10)`
 
-Convert `"16"` to number: http://jsperf.com/number-vs-parseint-vs-plus/25  
-Convert `"16px"` to number: http://jsperf.com/number-vs-parseint-vs-plus/26 
+Convert `"16"` to number: http://jsperf.com/number-vs-parseint-vs-plus/26  
+Convert `"16px"` to number: http://jsperf.com/number-vs-parseint-vs-plus/25 
 
 *Handsontable 0.8.15 does not follow this yet*
 
