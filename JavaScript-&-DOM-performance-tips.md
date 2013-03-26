@@ -29,9 +29,21 @@ See: http://jsperf.com/jquery-first-vs-first2/10
 
 *Handsontable 0.8.15 does not follow this yet*
 
+### Create text elements: `createTextNode` can be many times faster than `innerHTML`
+
+See: http://jsperf.com/creating-text-node
+
+*Handsontable 0.8.16 does not follow this yet*
+
+### Check if element has child nodes: `if (DIV.firstChild)`
+
+See: http://jsperf.com/empty-node-if-needed
+
+*Handsontable 0.8.16 does not follow this yet*
+
 ## CSS
 
-### Change style by `element.style` with cache option:
+### Change style by caching `var style = element.style`:
 
 See: http://jsperf.com/change-css-in-many-ways
 
