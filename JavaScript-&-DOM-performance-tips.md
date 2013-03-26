@@ -23,7 +23,7 @@ See: http://jsperf.com/id-vs-getelementbyid/3
 
 *Handsontable 0.8.15 does not follow this yet*
 
-### Get first element using DOM
+### Get first element using DOM (`getElementsByTagName('span')[0]` or `firstChild`)
 
 See: http://jsperf.com/jquery-first-vs-first2/10
 
