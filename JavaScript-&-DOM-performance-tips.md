@@ -31,7 +31,7 @@ See: http://jsperf.com/jquery-first-vs-first2/10
 
 ### Create text elements: `createTextNode` can be many times faster than `innerHTML`
 
-See: http://jsperf.com/creating-text-node
+See: http://jsperf.com/creating-text-node/3
 
 Problem is that `createTextNode` does not allow HTML entities, so you have to escape them to [Unicode escape sequences](https://developer.mozilla.org/en/docs/JavaScript/Guide/Values,_variables,_and_literals#Unicode_escape_sequences). More info on [Stack Overflow](http://stackoverflow.com/questions/513112/setting-nodevalue-of-text-node-in-javascript-when-string-contains-html-entities). For escape sequences cheatsheet, refer to [JavaScript language advanced Tips & Tricks](https://code.google.com/p/jslibs/wiki/JavascriptTips)
 
