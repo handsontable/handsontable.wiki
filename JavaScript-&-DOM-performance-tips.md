@@ -9,6 +9,14 @@ Convert `"16px"` to number: http://jsperf.com/number-vs-parseint-vs-plus/25
 
 *Handsontable 0.8.15 does not follow this yet*
 
+### Cascading configuration options: use `prototype` rather than `$.extend`
+
+This technique cannot be applied everywhere, but is a great candidate for Handsontable cascading settings pattern (Constructor `options` -> `columns` -> `cells` -> `cellProperties`).
+
+See: http://jsperf.com/extending-settings
+
+*Handsontable 0.8.16 does not follow this yet*
+
 ## DOM
 
 ### Emptying nodes: always prefer `removeNode()` over `innerHTML = ''`
