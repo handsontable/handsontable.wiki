@@ -2,7 +2,7 @@ Welcome to the **jquery-handsontable** wiki! It will be edited with how-to and u
 
 ## Changelog
 
-To see the list of recent changes, see the [Changelog](https://github.com/warpech/jquery-handsontable/wiki/Changelog) page
+To see the list of recent changes, see the [Changelog](https://github.com/warpech/jquery-handsontable/blob/master/CHANGELOG.md) page
 
 ## Migration guide
 
