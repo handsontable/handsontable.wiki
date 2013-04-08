@@ -1,1 +1,1 @@
-Moved to [CHANGELOG.md](https://github.com/warpech/jquery-handsontable/edit/master/CHANGELOG.md)
+Moved to [CHANGELOG.md](https://github.com/warpech/jquery-handsontable/blob/master/CHANGELOG.md)
