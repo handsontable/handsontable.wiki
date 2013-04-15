@@ -112,7 +112,7 @@ This is now removed from scope for 0.9: <s>Subscribing to state changes (jQuery 
 ```js
 $('#example').on('afterSelectionEnd', function(row, col, row2, col2) {
   //function body
-})</del>
+})
 ```
 </s>
 
