@@ -123,11 +123,11 @@ each Handsontable on a page, even if it is not used. This means that inside
 the hook function, you need to check if the plugin was turned on
 in instance settings.
 */
-$('example1').handsontable({
+$('#example1').handsontable({
   'myPlugin': true
 });
 
-$('example2').handsontable({
+$('#example2').handsontable({
   'myPlugin': false
 });
 
@@ -139,7 +139,7 @@ Handsontable.PluginHooks.addHook('afterSelectionEnd', function() {
 });
 
 //local hook
-$('example1').handsontable('getInstance').addHook('afterSelectionEnd', function() {
-  //function body - will only run in #example1
+$('#example2').handsontable('getInstance').addHook('afterSelectionEnd', function() {
+  //function body - will only run in #example2
 });
 ```
