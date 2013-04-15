@@ -5,6 +5,7 @@ Design changes planned for 0.9:
 - more consequent [Interfaces'](https://github.com/warpech/jquery-handsontable/wiki/Interfaces) design
 - removal of `asyncRendering`
 - implement callback related changes from (https://github.com/warpech/jquery-handsontable/issues/milestones)
+- removal of support for deprecated autocomplete syntax in `src\plugins\legacy.js`
 
 Plans for future versions:
 
