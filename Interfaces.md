@@ -108,12 +108,13 @@ var hook = ht.addHook('afterSelectionEnd', function(row, col, row2, col2) {
 ht.removeHook(hook);
 ```
 
-Subscribing to state changes (jQuery event - **now unified with plugin hooks. But I would rather really remove it or make it optional for performance reasons**):
+This is now removed from scope for 0.9: <s>Subscribing to state changes (jQuery event - now unified with plugin hooks):
 ```js
 $('#example').on('afterSelectionEnd', function(row, col, row2, col2) {
   //function body
-})
+})</del>
 ```
+</s>
 
 Subscribing to state changes (plugin hook - **now possible to add it globally or per instance**):
 ```js
