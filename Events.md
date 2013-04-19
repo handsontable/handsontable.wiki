@@ -11,7 +11,33 @@ Events proposals are grouped into Milestones:
 
 ## Done in 0.8
 
+
+### `onSelection` ()
+### `onSelectionByProp` ()
+### `onSelectionEnd` ()
+### `onSelectionEndByProp` ()
+### `onBeforeChange` ()
+### `onChange` ()
+### `onCopyLimit` ()
+
 ## Done in 0.9
+
+### `beforeInit` ()
+### `beforeRender` ()
+### `beforeGet` ()
+### `beforeSet` ()
+### `beforeGetCellMeta` ()
+### `afterInit` ()
+### `afterLoadData` ()
+### `afterRender` ()
+### `afterGetCellMeta` ()
+### `afterGetColHeader` ()
+### `afterGetColWidth` ()
+### `afterDestroy` ()
+
+### `onRemoveRow` ()
+
+### `onRemoveCol` ()
 
 ## To be done
 
