@@ -71,7 +71,7 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow <smal>( <i>number<i> <code>index</code> )</smal></dt>
+  <dt>onCreateRow ( <font color="#aaa">number</font> <code>index</code> )</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 </dl>
