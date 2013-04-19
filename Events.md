@@ -12,50 +12,66 @@ Events proposals are grouped into Milestones:
 ## Done in 0.8
 
 <dl>
-  <dt><code>onSelection</code> ()</dt>
+  <dt>onSelection ()</dt>
   <dd></dd>
   
-  <dt><code>onSelectionByProp</code> ()</dt>
+  <dt>onSelectionByProp ()</dt>
   <dd></dd>
   
-  <dt><code>onSelectionEnd</code> ()</dt>
+  <dt>onSelectionEnd ()</dt>
   <dd></dd>
 
-  <dt><code>onSelectionEndByProp</code> ()</dt>
+  <dt>onSelectionEndByProp ()</dt>
   <dd></dd>
   
-  <dt><code>onBeforeChange</code> ()</dt>
+  <dt>onBeforeChange ()</dt>
   <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.</li></ul></dd>
   
-  <dt><code>onChange</code> ()</dt>
+  <dt>onChange ()</dt>
   <dd></dd>
   
-  <dt><code>onCopyLimit</code> ()</dt>
+  <dt>onCopyLimit ()</dt>
   <dd></dd>
 </dl>
 
 ## Done in 0.9
+<dl>
+  <dt>beforeInit ()</dt>
+  <dd></dd>
+  <dt>beforeRender ()</dt>
+  <dd></dd>
+  <dt>beforeGet ()</dt>
+  <dd></dd>
+  <dt>beforeSet ()</dt>
+  <dd></dd>
+  <dt>beforeGetCellMeta ()</dt>
+  <dd></dd>
+  
+  <dt>afterInit ()</dt>
+  <dd></dd>
+  <dt>afterLoadData ()</dt>
+  <dd></dd>
+  <dt>afterRender ()</dt>
+  <dd></dd>
+  <dt>afterGetCellMeta ()</dt>
+  <dd></dd>
+  <dt>afterGetColHeader ()</dt>
+  <dd></dd>
+  <dt>afterGetColWidth ()</dt>
+  <dd></dd>
+  <dt>afterDestroy ()</dt>
+  <dd></dd>
 
-##### <code>beforeInit</code> ()
-##### <code>beforeRender</code> ()
-##### <code>beforeGet</code> ()
-##### <code>beforeSet</code> ()
-##### <code>beforeGetCellMeta</code> ()
-##### <code>afterInit</code> ()
-##### <code>afterLoadData</code> ()
-##### <code>afterRender</code> ()
-##### <code>afterGetCellMeta</code> ()
-##### <code>afterGetColHeader</code> ()
-##### <code>afterGetColWidth</code> ()
-##### <code>afterDestroy</code> ()
-
-##### <code>onRemoveRow</code> ()
-
-##### <code>onRemoveCol</code> ()
+  <dt>onRemoveRow ()</dt>
+  <dd></dd>
+  <dt>onRemoveCol ()</dt>
+  <dd></dd>
+</dl>
 
 ## To be done
 
-##### <code>onCreateRow</code> ( _number_ <code>index</code> )
-<code>index</code> represents the index of newly created row in the data source array
-
-Related tickets: https://github.com/warpech/jquery-handsontable/pull/122
+<dl>
+  <dt>onCreateRow ( _number_ <code>index</code> )</dt>
+  <dd><code>index</code> represents the index of newly created row in the data source array.
+  Related tickets: https://github.com/warpech/jquery-handsontable/pull/122</dd>
+</dl>
