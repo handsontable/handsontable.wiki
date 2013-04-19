@@ -9,6 +9,8 @@ Events proposals are grouped into Milestones:
  - https://github.com/warpech/jquery-handsontable/issues?milestone=12&state=open
  - https://github.com/warpech/jquery-handsontable/issues?milestone=10&state=open
 
+## Done in 0.8
+
 ## Done in 0.9
 
 ## To be done
