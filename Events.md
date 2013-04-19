@@ -66,9 +66,9 @@ Events proposals are grouped into Milestones:
 ## Done in 0.9
 <dl>
   <dt>beforeInit ()</dt>
-  <dd></dd>
+  <dd>Callback fired before Handsontable instance is initiated.</dd>
   <dt>beforeRender ()</dt>
-  <dd></dd>
+  <dd>Callback fired before Handsontable table is rendered.</dd>
   <dt>beforeGet ()</dt>
   <dd></dd>
   <dt>beforeSet ()</dt>
@@ -77,11 +77,11 @@ Events proposals are grouped into Milestones:
   <dd></dd>
 
   <dt>afterInit ()</dt>
-  <dd></dd>
+  <dd>Callback fired after Handsontable instance is initiated.</dd>
   <dt>afterLoadData ()</dt>
   <dd></dd>
   <dt>afterRender ()</dt>
-  <dd></dd>
+  <dd>Callback fired before Handsontable table is rendered.</dd>
   <dt>afterGetCellMeta ()</dt>
   <dd></dd>
   <dt>afterGetColHeader ()</dt>
@@ -94,15 +94,15 @@ Events proposals are grouped into Milestones:
   <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd>Callback is fired when one or more rows are removed. Parameters: 
     <ul>
-      <li><code>index</code> represents the index of first removed row in the data source array.</li> 
-      <li><code>amount</code> represents an amount of removed rows.</li>
+      <li><code>index</code> is an index of starter row.</li> 
+      <li><code>amount</code> is an anount of removed rows.</li>
     </ul>
   </dd>
   <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd>Callback is fired when one or more columns are removed. Parameters: 
     <ul>
-      <li><code>index</code> represents the index of first removed column in the data source array.</li>
-      <li><code>amount</code> represents an amount of removed columns.</li>
+      <li><code>index</code> is an index of starter column.</li>
+      <li><code>amount</code> is an anount of removed columns.</li>
     </ul>
   </dd>
 </dl>
