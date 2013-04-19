@@ -25,7 +25,7 @@ Events proposals are grouped into Milestones:
   <dd></dd>
   
   <dt><code>onBeforeChange</code> ()</dt>
-  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li><code>changes<code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting </code>changes[i][3]</code> to false, or cancel all edit by returning false.</li></ul></dd>
+  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.</li></ul></dd>
   
   <dt><code>onChange</code> ()</dt>
   <dd></dd>
@@ -55,7 +55,7 @@ Events proposals are grouped into Milestones:
 
 ## To be done
 
-##### <code>onCreateRow<code> ( _number_ </code>index</code> )
+##### <code>onCreateRow</code> ( _number_ <code>index</code> )
 <code>index</code> represents the index of newly created row in the data source array
 
 Related tickets: https://github.com/warpech/jquery-handsontable/pull/122
