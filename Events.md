@@ -9,7 +9,7 @@ Events proposals are grouped into Milestones:
  - [Validation](https://github.com/warpech/jquery-handsontable/issues?milestone=12&state=open)
  - [Callbacks on row/col headers](https://github.com/warpech/jquery-handsontable/issues?milestone=10&state=open)
 
-## Done in 0.8
+## Done since 0.8
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
@@ -66,24 +66,26 @@ Events proposals are grouped into Milestones:
 ## Done in 0.9
 <dl>
   <dt>beforeInit ()</dt>
-  <dd>Callback fired before Handsontable instance is initiated.</dd>
+  <dd>Callback fired before Handsontable instance is initiated.
+    <b>Note:</b> this can be set only by global PluginHooks instance.
+  </dd>
   <dt>beforeRender ()</dt>
   <dd>Callback fired before Handsontable table is rendered.</dd>
-  <dt>beforeGet ()</dt>
-  <dd></dd>
-  <dt>beforeSet ()</dt>
-  <dd></dd>
-  <dt>beforeGetCellMeta ()</dt>
-  <dd></dd>
+  <dt>beforeGet (<code>var: Object</code>)</dt>
+  <dd>Callback fired before getting single value from the data source array.</dd>
+  <dt>beforeSet (<code>var: Object</code>)</dt>
+  <dd>Callback fired before setting single value from the data source array</dd>
+  <dt>beforeGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
+  <dd>Callback fired before getting cell settings.</dd>
 
   <dt>afterInit ()</dt>
   <dd>Callback fired after Handsontable instance is initiated.</dd>
   <dt>afterLoadData ()</dt>
-  <dd></dd>
+  <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
   <dt>afterRender ()</dt>
   <dd>Callback fired before Handsontable table is rendered.</dd>
-  <dt>afterGetCellMeta ()</dt>
-  <dd></dd>
+  <dt>afterGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
+  <dd>Callback fired after getting cell settings.</dd>
   <dt>afterGetColHeader ()</dt>
   <dd></dd>
   <dt>afterGetColWidth ()</dt>
