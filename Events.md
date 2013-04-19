@@ -73,5 +73,6 @@ Events proposals are grouped into Milestones:
 <dl>
   <dt>onCreateRow ( _number_ <code>index</code> )</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.
+  
   Related tickets: https://github.com/warpech/jquery-handsontable/pull/122</dd>
 </dl>
