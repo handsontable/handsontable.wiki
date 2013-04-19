@@ -21,11 +21,20 @@ Events proposals are grouped into Milestones:
   <dt>onSelectionEnd ()</dt>
   <dd></dd>
 
-  <dt>onSelectionEndByProp ()</dt>
+  <dt>onSelectionEndByProp (<code>r</code>, <code>p</code>, <code>r2</code>, <code>p2</code>)</dt>
   <dd></dd>
   
-  <dt>onBeforeChange ()</dt>
-  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.</li></ul></dd>
+  <dt>onBeforeChange (<code>changes</code>, <code>source</code>)</dt>
+  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
+    <ul>
+      <li>
+        <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.
+      </li>
+      <li>
+        <code>source</code> is the name of a source of changes.
+      </li>
+    </ul>
+  </dd>
   
   <dt>onChange ()</dt>
   <dd></dd>
@@ -71,7 +80,7 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow ( <font color="#aaa">number</font> <code>index</code> )</dt>
+  <dt>onCreateRow (<code>index</code>)</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 </dl>
