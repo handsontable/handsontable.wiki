@@ -12,17 +12,31 @@ Events proposals are grouped into Milestones:
 ## Done in 0.8
 
 <dl>
-  <dt>onSelection ()</dt>
-  <dd></dd>
+  <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
+  <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters: 
+    <ul>
+      <li><code>r</code> selection start row</li>
+      <li><code>c</code> selection start column</li>
+      <li><code>r2</code> selection end column</li>
+      <li><code>c2</code> selection end column</li>
+    </ul>
+  </dd>
   
-  <dt>onSelectionByProp ()</dt>
-  <dd></dd>
+  <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+  <dd>The same as above, but data source object property name is used instead of the column number</dd>
   
-  <dt>onSelectionEnd ()</dt>
-  <dd></dd>
+  <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
+  <dd>Callback fired after one or more cells are selected (on mouse up). Parameters: 
+    <ul>
+      <li><code>r</code> selection start row</li>
+      <li><code>c</code> selection start column</li>
+      <li><code>r2</code> selection end column</li>
+      <li><code>c2</code> selection end column</li>
+    </ul>
+  </dd>
 
-  <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-  <dd></dd>
+  <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+  <dd>The same as above, but data source object property name is used instead of the column number</dd>
   
   <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
   <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
