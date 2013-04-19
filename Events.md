@@ -11,15 +11,28 @@ Events proposals are grouped into Milestones:
 
 ## Done in 0.8
 
-##### `onSelection` ()
-##### `onSelectionByProp` ()
-##### `onSelectionEnd` ()
-##### `onSelectionEndByProp` ()
-##### `onBeforeChange` ()
-Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li>`changes` is a 2D array containing information about each of the edited cells `[ [row, prop, oldVal, newVal], ... ]`. You can disregard a single change by setting `changes[i][3]` to false, or cancel all edit by returning false.</li></ul>
+<dl>
+  <dt>`onSelection` ()</dt>
+  <dd></dd>
+  
+  <dt>`onSelectionByProp` ()</dt>
+  <dd></dd>
+  
+  <dt>`onSelectionEnd` ()</dt>
+  <dd></dd>
 
-##### `onChange` ()
-##### `onCopyLimit` ()
+  <dt>`onSelectionEndByProp` ()</dt>
+  <dd></dd>
+  
+  <dt>`onBeforeChange` ()</dt>
+  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li>`changes` is a 2D array containing information about each of the edited cells `[ [row, prop, oldVal, newVal], ... ]`. You can disregard a single change by setting `changes[i][3]` to false, or cancel all edit by returning false.</li></ul></dd>
+  
+  <dt>`onChange` ()</dt>
+  <dd></dd>
+  
+  <dt>`onCopyLimit` ()</dt>
+  <dd></dd>
+</dl>
 
 ## Done in 0.9
 
