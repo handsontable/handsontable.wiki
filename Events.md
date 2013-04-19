@@ -12,37 +12,39 @@ Events proposals are grouped into Milestones:
 ## Done in 0.8
 
 
-### `onSelection` ()
-### `onSelectionByProp` ()
-### `onSelectionEnd` ()
-### `onSelectionEndByProp` ()
-### `onBeforeChange` ()
-### `onChange` ()
-### `onCopyLimit` ()
+#### `onSelection` ()
+#### `onSelectionByProp` ()
+#### `onSelectionEnd` ()
+#### `onSelectionEndByProp` ()
+#### `onBeforeChange` ()
+>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: <ul><li>`changes` is a 2D array containing information about each of the edited cells `[ [row, prop, oldVal, newVal], ... ]`. You can disregard a single change by setting `changes[i][3]` to false, or cancel all edit by returning false.</li></ul>
+
+#### `onChange` ()
+#### `onCopyLimit` ()
 
 ## Done in 0.9
 
-### `beforeInit` ()
-### `beforeRender` ()
-### `beforeGet` ()
-### `beforeSet` ()
-### `beforeGetCellMeta` ()
-### `afterInit` ()
-### `afterLoadData` ()
-### `afterRender` ()
-### `afterGetCellMeta` ()
-### `afterGetColHeader` ()
-### `afterGetColWidth` ()
-### `afterDestroy` ()
+#### `beforeInit` ()
+#### `beforeRender` ()
+#### `beforeGet` ()
+#### `beforeSet` ()
+#### `beforeGetCellMeta` ()
+#### `afterInit` ()
+#### `afterLoadData` ()
+#### `afterRender` ()
+#### `afterGetCellMeta` ()
+#### `afterGetColHeader` ()
+#### `afterGetColWidth` ()
+#### `afterDestroy` ()
 
-### `onRemoveRow` ()
+#### `onRemoveRow` ()
 
-### `onRemoveCol` ()
+#### `onRemoveCol` ()
 
 ## To be done
 
-### `"onCreateRow"` (<span></span>_number_ `index`)
+#### `"onCreateRow"` (<span></span>_number_ `index`)
 
-`index` represents the index of newly created row in the data source array
+> `index` represents the index of newly created row in the data source array
 
 Related tickets: https://github.com/warpech/jquery-handsontable/pull/122
