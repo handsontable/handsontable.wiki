@@ -21,10 +21,10 @@ Events proposals are grouped into Milestones:
   <dt>onSelectionEnd ()</dt>
   <dd></dd>
 
-  <dt>onSelectionEndByProp (<code>r</code>, <code>p</code>, <code>r2</code>, <code>p2</code>)</dt>
+  <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
   <dd></dd>
   
-  <dt>onBeforeChange (<code>changes</code>, <code>source</code>)</dt>
+  <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
   <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
     <ul>
       <li>
@@ -80,7 +80,7 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow (<code>index</code>)</dt>
+  <dt>onCreateRow (<code>index: Number</code>)</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 </dl>
