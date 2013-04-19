@@ -50,11 +50,17 @@ Events proposals are grouped into Milestones:
     </ul>
   </dd>
   
-  <dt>onChange ()</dt>
-  <dd></dd>
+  <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
+  <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters: 
+    <ul>
+      <li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. </li>
+      <li><code>source</code> is one of the strings: <code>"alter"</code>, <code>"empty"</code>, <code>"edit"</code>, <code>"populateFromArray"</code>, <code>"loadData"</code>, <code>"autofill"</code>, <code>"paste"</code>.</li>
+    </ul>
+     <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
+   </dd>
   
-  <dt>onCopyLimit ()</dt>
-  <dd></dd>
+  <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
+  <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
 
 ## Done in 0.9
@@ -85,10 +91,20 @@ Events proposals are grouped into Milestones:
   <dt>afterDestroy ()</dt>
   <dd></dd>
 
-  <dt>onRemoveRow ()</dt>
-  <dd></dd>
-  <dt>onRemoveCol ()</dt>
-  <dd></dd>
+  <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+  <dd>Callback is fired when one or more rows are removed. Parameters: 
+    <ul>
+      <li><code>index</code> is an index of starter row.</li> 
+      <li><code>amount</code> is an anount of removed rows.</li>
+    </ul>
+  </dd>
+  <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+  <dd>Callback is fired when one or more columns are removed. Parameters: 
+    <ul>
+      <li><code>index</code> is an index of starter column.</li>
+      <li><code>amount</code> is an anount of removed columns.</li>
+    </ul>
+  </dd>
 </dl>
 
 ## To be done
