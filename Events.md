@@ -46,7 +46,7 @@ Events proposals are grouped into Milestones:
   <dd></dd>
   <dt>beforeGetCellMeta ()</dt>
   <dd></dd>
-  
+
   <dt>afterInit ()</dt>
   <dd></dd>
   <dt>afterLoadData ()</dt>
@@ -71,8 +71,7 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow ( _number_ <code>index</code> )</dt>
-  <dd><code>index</code> represents the index of newly created row in the data source array.
-  <br>
+  <dt>onCreateRow <smal>( <i>number<i> <code>index</code> )</smal></dt>
+  <dd><code>index</code> represents the index of newly created row in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 </dl>
