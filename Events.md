@@ -2,6 +2,13 @@
 
 This page is modelled after http://codemirror.net/doc/manual.html
 
+Events proposals are grouped into Milestones:
+
+ - https://github.com/warpech/jquery-handsontable/issues?milestone=3&state=open
+ - https://github.com/warpech/jquery-handsontable/issues?milestone=4&state=open
+ - https://github.com/warpech/jquery-handsontable/issues?milestone=12&state=open
+ - https://github.com/warpech/jquery-handsontable/issues?milestone=10&state=open
+
 ## Done in 0.9
 
 ## To be done
