@@ -94,15 +94,15 @@ Events proposals are grouped into Milestones:
   <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd>Callback is fired when one or more rows are removed. Parameters: 
     <ul>
-      <li><code>index</code> is an index of starter row.</li> 
-      <li><code>amount</code> is an anount of removed rows.</li>
+      <li><code>index</code> represents the index of first removed row in the data source array.</li> 
+      <li><code>amount</code> represents an amount of removed rows.</li>
     </ul>
   </dd>
   <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd>Callback is fired when one or more columns are removed. Parameters: 
     <ul>
-      <li><code>index</code> is an index of starter column.</li>
-      <li><code>amount</code> is an anount of removed columns.</li>
+      <li><code>index</code> represents the index of first removed column in the data source array.</li>
+      <li><code>amount</code> represents an amount of removed columns.</li>
     </ul>
   </dd>
 </dl>
