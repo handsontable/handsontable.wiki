@@ -13,100 +13,100 @@ Events proposals are grouped into Milestones:
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-  <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters: 
-    <ul>
-      <li><code>r</code> selection start row</li>
-      <li><code>c</code> selection start column</li>
-      <li><code>r2</code> selection end column</li>
-      <li><code>c2</code> selection end column</li>
-    </ul>
-  </dd>
+    <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters: 
+      <ul>
+        <li><code>r</code> selection start row</li>
+        <li><code>c</code> selection start column</li>
+        <li><code>r2</code> selection end column</li>
+        <li><code>c2</code> selection end column</li>
+      </ul>
+    </dd>
   
   <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-  <dd>The same as above, but data source object property name is used instead of the column number</dd>
+    <dd>The same as above, but data source object property name is used instead of the column number</dd>
   
   <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
-  <dd>Callback fired after one or more cells are selected (on mouse up). Parameters: 
-    <ul>
-      <li><code>r</code> selection start row</li>
-      <li><code>c</code> selection start column</li>
-      <li><code>r2</code> selection end column</li>
-      <li><code>c2</code> selection end column</li>
-    </ul>
-  </dd>
+    <dd>Callback fired after one or more cells are selected (on mouse up). Parameters: 
+      <ul>
+        <li><code>r</code> selection start row</li>
+        <li><code>c</code> selection start column</li>
+        <li><code>r2</code> selection end column</li>
+        <li><code>c2</code> selection end column</li>
+      </ul>
+    </dd>
 
   <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-  <dd>The same as above, but data source object property name is used instead of the column number</dd>
+    <dd>The same as above, but data source object property name is used instead of the column number</dd>
   
   <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-  <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
-    <ul>
-      <li>
-        <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.
-      </li>
-      <li>
-        <code>source</code> is the name of a source of changes.
-      </li>
-    </ul>
-  </dd>
+    <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
+      <ul>
+        <li>
+          <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.
+        </li>
+        <li>
+          <code>source</code> is the name of a source of changes.
+        </li>
+      </ul>
+    </dd>
   
   <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-  <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters: 
-    <ul>
-      <li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. </li>
-      <li><code>source</code> is one of the strings: <code>"alter"</code>, <code>"empty"</code>, <code>"edit"</code>, <code>"populateFromArray"</code>, <code>"loadData"</code>, <code>"autofill"</code>, <code>"paste"</code>.</li>
-    </ul>
-     <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
-   </dd>
+    <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters: 
+      <ul>
+        <li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. </li>
+        <li><code>source</code> is one of the strings: <code>"alter"</code>, <code>"empty"</code>, <code>"edit"</code>, <code>"populateFromArray"</code>, <code>"loadData"</code>, <code>"autofill"</code>, <code>"paste"</code>.</li>
+      </ul>
+       <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
+    </dd>
   
   <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
-  <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
+    <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
 
 ## Done in 0.9
 <dl>
   <dt>beforeInit ()</dt>
-  <dd>Callback fired before Handsontable instance is initiated.<br>
-    <b>Note:</b> this can be set only by global PluginHooks instance.
-  </dd>
+    <dd>Callback fired before Handsontable instance is initiated.<br>
+      <b>Note:</b> this can be set only by global PluginHooks instance.
+    </dd>
   <dt>beforeRender ()</dt>
-  <dd>Callback fired before Handsontable table is rendered.</dd>
+    <dd>Callback fired before Handsontable table is rendered.</dd>
   <dt>beforeGet (<code>var: Object</code>)</dt>
-  <dd>Callback fired before getting single value from the data source array.</dd>
+    <dd>Callback fired before getting single value from the data source array.</dd>
   <dt>beforeSet (<code>var: Object</code>)</dt>
-  <dd>Callback fired before setting single value from the data source array</dd>
+    <dd>Callback fired before setting single value from the data source array</dd>
   <dt>beforeGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
-  <dd>Callback fired before getting cell settings.</dd>
+    <dd>Callback fired before getting cell settings.</dd>
 
   <dt>afterInit ()</dt>
-  <dd>Callback fired after Handsontable instance is initiated.</dd>
+    <dd>Callback fired after Handsontable instance is initiated.</dd>
   <dt>afterLoadData ()</dt>
-  <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
+    <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
   <dt>afterRender ()</dt>
-  <dd>Callback fired before Handsontable table is rendered.</dd>
+    <dd>Callback fired before Handsontable table is rendered.</dd>
   <dt>afterGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
-  <dd>Callback fired after getting cell settings.</dd>
+    <dd>Callback fired after getting cell settings.</dd>
   <dt>afterGetColHeader (<code>col: Number</code>, <code>TH: DOM Node</code>)</dt>
-  <dd>Callback fired after getting info about column header.</dd>
+    <dd>Callback fired after getting info about column header.</dd>
   <dt>afterGetColWidth (<code>col: Number</code>, <code>response: Object</code>)</dt>
-  <dd>Callback fired after calculating column width.</dd>
+   <dd>Callback fired after calculating column width.</dd>
   <dt>afterDestroy ()</dt>
-  <dd>Callback fired after destroing Handsontable instance.</dd>
+   <dd>Callback fired after destroing Handsontable instance.</dd>
 
   <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-  <dd>Callback is fired when one or more rows are removed. Parameters: 
-    <ul>
-      <li><code>index</code> is an index of starter row.</li> 
-      <li><code>amount</code> is an anount of removed rows.</li>
-    </ul>
-  </dd>
+    <dd>Callback is fired when one or more rows are removed. Parameters: 
+      <ul>
+        <li><code>index</code> is an index of starter row.</li> 
+        <li><code>amount</code> is an anount of removed rows.</li>
+      </ul>
+    </dd>
   <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-  <dd>Callback is fired when one or more columns are removed. Parameters: 
-    <ul>
-      <li><code>index</code> is an index of starter column.</li>
-      <li><code>amount</code> is an anount of removed columns.</li>
-    </ul>
-  </dd>
+    <dd>Callback is fired when one or more columns are removed. Parameters: 
+      <ul>
+        <li><code>index</code> is an index of starter column.</li>
+        <li><code>amount</code> is an anount of removed columns.</li>
+      </ul>
+    </dd>
 </dl>
 
 ## To be done
