@@ -66,7 +66,7 @@ Events proposals are grouped into Milestones:
 ## Done in 0.9
 <dl>
   <dt>beforeInit ()</dt>
-  <dd>Callback fired before Handsontable instance is initiated.
+  <dd>Callback fired before Handsontable instance is initiated.<br>
     <b>Note:</b> this can be set only by global PluginHooks instance.
   </dd>
   <dt>beforeRender ()</dt>
@@ -114,5 +114,8 @@ Events proposals are grouped into Milestones:
 <dl>
   <dt>onCreateRow (<code>index: Number</code>)</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.<br>
+  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
+  <dt>onCreateCol (<code>index: Number</code>)</dt>
+  <dd><code>index</code> represents the index of newly created col in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 </dl>
