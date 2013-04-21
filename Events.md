@@ -86,12 +86,12 @@ Events proposals are grouped into Milestones:
   <dd>Callback fired before Handsontable table is rendered.</dd>
   <dt>afterGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
   <dd>Callback fired after getting cell settings.</dd>
-  <dt>afterGetColHeader ()</dt>
-  <dd></dd>
-  <dt>afterGetColWidth ()</dt>
-  <dd></dd>
+  <dt>afterGetColHeader (<code>col: Number</code>, <code>TH: DOM Node</code>)</dt>
+  <dd>Callback fired after getting info about column header.</dd>
+  <dt>afterGetColWidth (<code>col: Number</code>, <code>response: Object</code>)</dt>
+  <dd>Callback fired after calculating column width.</dd>
   <dt>afterDestroy ()</dt>
-  <dd></dd>
+  <dd>Callback fired after destroing Handsontable instance.</dd>
 
   <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd>Callback is fired when one or more rows are removed. Parameters: 
