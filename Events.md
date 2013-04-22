@@ -13,7 +13,7 @@ Events proposals are grouped into Milestones:
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-    <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters: 
+    <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
       <ul>
         <li><code>r</code> selection start row</li>
         <li><code>c</code> selection start column</li>
@@ -21,12 +21,12 @@ Events proposals are grouped into Milestones:
         <li><code>c2</code> selection end column</li>
       </ul>
     </dd>
-  
+
   <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
     <dd>The same as above, but data source object property name is used instead of the column number</dd>
-  
+
   <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
-    <dd>Callback fired after one or more cells are selected (on mouse up). Parameters: 
+    <dd>Callback fired after one or more cells are selected (on mouse up). Parameters:
       <ul>
         <li><code>r</code> selection start row</li>
         <li><code>c</code> selection start column</li>
@@ -37,9 +37,9 @@ Events proposals are grouped into Milestones:
 
   <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
     <dd>The same as above, but data source object property name is used instead of the column number</dd>
-  
+
   <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters: 
+    <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters:
       <ul>
         <li>
           <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i][3]</code> to false, or cancel all edit by returning false.
@@ -49,16 +49,16 @@ Events proposals are grouped into Milestones:
         </li>
       </ul>
     </dd>
-  
+
   <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters: 
+    <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters:
       <ul>
         <li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. </li>
         <li><code>source</code> is one of the strings: <code>"alter"</code>, <code>"empty"</code>, <code>"edit"</code>, <code>"populateFromArray"</code>, <code>"loadData"</code>, <code>"autofill"</code>, <code>"paste"</code>.</li>
       </ul>
        <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
     </dd>
-  
+
   <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
@@ -94,14 +94,14 @@ Events proposals are grouped into Milestones:
    <dd>Callback fired after destroing Handsontable instance.</dd>
 
   <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-    <dd>Callback is fired when one or more rows are removed. Parameters: 
+    <dd>Callback is fired when one or more rows are removed. Parameters:
       <ul>
-        <li><code>index</code> is an index of starter row.</li> 
+        <li><code>index</code> is an index of starter row.</li>
         <li><code>amount</code> is an anount of removed rows.</li>
       </ul>
     </dd>
   <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-    <dd>Callback is fired when one or more columns are removed. Parameters: 
+    <dd>Callback is fired when one or more columns are removed. Parameters:
       <ul>
         <li><code>index</code> is an index of starter column.</li>
         <li><code>amount</code> is an anount of removed columns.</li>
@@ -112,10 +112,22 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow (<code>index: Number</code>)</dt>
+  <dt>onCreateRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd><code>index</code> represents the index of newly created row in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
-  <dt>onCreateCol (<code>index: Number</code>)</dt>
+  <dt>onCreateCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
   <dd><code>index</code> represents the index of newly created col in the data source array.<br>
   Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
+  <dt>onColumnResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
+  <dd>
+  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/557">https://github.com/warpech/jquery-handsontable/pull/557</a></dd>
+  <dt>onColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
+  <dd>
+  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/557">https://github.com/warpech/jquery-handsontable/pull/557</a></dd>
+  <dt>onFillCell (<code>index: Number</code>, <code>value: String</code>)</dt>
+  <dd>
+  Related tickets: <br>
+  <a href="https://github.com/warpech/jquery-handsontable/issues/200">https://github.com/warpech/jquery-handsontable/issues/200</a> <br>
+  <a href="https://github.com/warpech/jquery-handsontable/issues/133">https://github.com/warpech/jquery-handsontable/issues/133</a> <br>
+  <a href="https://github.com/warpech/jquery-handsontable/issues/36">https://github.com/warpech/jquery-handsontable/issues/36</a></dd>
 </dl>
