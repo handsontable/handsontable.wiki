@@ -107,6 +107,20 @@ Events proposals are grouped into Milestones:
 
   <dt>afterDestroy ()</dt>
    <dd>Callback fired after destroing Handsontable instance.</dd>
+  
+  <dt>afterCreateRow (<code>index: Number</code>)</dt>
+    <dd>Callback is fired when a new row is created. 
+      <ul>
+        <li><code>index</code> represents the index of newly created row in the data source array.</li>
+      </ul>
+    </dd>
+
+  <dt>afterCreateCol (<code>index: Number</code>)</dt>
+    <dd>Callback is fired when a new column is created. 
+      <ul>
+        <li><code>index</code> represents the index of newly created column in the data source array.</li>
+      </ul>
+    </dd>
 
   <dt>afterRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when one or more rows are removed. Parameters:
@@ -128,13 +142,6 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-  <dt>onCreateRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-    <dd><code>index</code> represents the index of newly created row in the data source array.<br>
-  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
-
-  <dt>onCreateCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
-    <dd><code>index</code> represents the index of newly created col in the data source array.<br>
-  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/122">https://github.com/warpech/jquery-handsontable/pull/122</a></dd>
 
   <dt>onColumnResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
     <dd>
