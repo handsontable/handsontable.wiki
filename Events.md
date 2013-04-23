@@ -108,7 +108,7 @@ Events proposals are grouped into Milestones:
   <dt>afterDestroy ()</dt>
    <dd>Callback fired after destroing Handsontable instance.</dd>
 
-  <dt>onRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+  <dt>afterRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when one or more rows are removed. Parameters:
       <ul>
         <li><code>index</code> is an index of starter row.</li>
@@ -116,7 +116,7 @@ Events proposals are grouped into Milestones:
       </ul>
     </dd>
 
-  <dt>onRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+  <dt>afterRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when one or more columns are removed. Parameters:
       <ul>
         <li><code>index</code> is an index of starter column.</li>
