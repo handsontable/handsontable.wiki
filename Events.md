@@ -137,19 +137,18 @@ Events proposals are grouped into Milestones:
         <li><code>amount</code> is an anount of removed columns.</li>
       </ul>
     </dd>
+
+  <dt>afterColumnResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
+    <dd>Callback is fired after changing column size.</dd>
+
+  <dt>afterColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
+    <dd>Callback is fired after changing column placement.</dd>
+
 </dl>
 
 ## To be done
 
 <dl>
-
-  <dt>onColumnResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
-    <dd>
-  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/557">https://github.com/warpech/jquery-handsontable/pull/557</a></dd>
-
-  <dt>onColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-    <dd>
-  Related tickets: <a href="https://github.com/warpech/jquery-handsontable/pull/557">https://github.com/warpech/jquery-handsontable/pull/557</a></dd>
 
   <dt>onFillCell (<code>index: Number</code>, <code>value: String</code>)</dt>
     <dd>
