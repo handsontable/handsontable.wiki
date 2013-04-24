@@ -84,7 +84,7 @@ Events proposals are grouped into Milestones:
       <ul>
         <li><code>start</code> is an object containing information about first filled cell: <code>{ row : 0, col : 0 }</code>.</li>
         <li><code>end</code> is an object containing information about last filled cell: <code>{ row : 1, col : 1 }</code>.</li>
-        <li><code>data</code> is an 2D array containing information about fill pattern: <code>[["1", "Ted"], ["1", "John"]]</code>.</li>
+        <li><code>data</code> is an 2D array containing information about fill pattern: <code>[ ["1", "Ted"], ["1", "John"] ]</code>.</li>
       </ul>
     </dd>
 
