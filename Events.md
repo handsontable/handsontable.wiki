@@ -79,6 +79,9 @@ Events proposals are grouped into Milestones:
   <dt>beforeGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
     <dd>Callback fired before getting cell settings.</dd>
 
+  <dt>beforeAutofill (<code>start: Number</code>, <code>end: Number</code>, <code>data: Array</code>)</dt>
+    <dd>?</dd>
+
   <dt>afterInit ()</dt>
     <dd>Callback fired after Handsontable instance is initiated.</dd>
 
@@ -149,13 +152,6 @@ Events proposals are grouped into Milestones:
 ## To be done
 
 <dl>
-
-  <dt>onFillCell (<code>index: Number</code>, <code>value: String</code>)</dt>
-    <dd>
-  Related tickets: <br>
-  <a href="https://github.com/warpech/jquery-handsontable/issues/200">https://github.com/warpech/jquery-handsontable/issues/200</a> <br>
-  <a href="https://github.com/warpech/jquery-handsontable/issues/133">https://github.com/warpech/jquery-handsontable/issues/133</a> <br>
-  <a href="https://github.com/warpech/jquery-handsontable/issues/36">https://github.com/warpech/jquery-handsontable/issues/36</a></dd>
 
   <dt>onValidate ()</dt>
     <dd>?<br>https://github.com/warpech/jquery-handsontable/issues/451</dd>
