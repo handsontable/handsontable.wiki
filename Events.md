@@ -79,8 +79,14 @@ Events proposals are grouped into Milestones:
   <dt>beforeGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
     <dd>Callback fired before getting cell settings.</dd>
 
-  <dt>beforeAutofill (<code>start: Number</code>, <code>end: Number</code>, <code>data: Array</code>)</dt>
-    <dd>?</dd>
+  <dt>beforeAutofill (<code>start: Object</code>, <code>end: Object</code>, <code>data: Array</code>)</dt>
+    <dd>
+      <ul>
+        <li><code>start</code> is an object containing information about first filled cell: <code>{ row : 0, col : 0 }</code>.</li>
+        <li><code>end</code> is an object containing information about last filled cell: <code>{ row : 1, col : 1 }</code>.</li>
+        <li><code>data</code> is an 2D array containing information about fill pattern: <code>[["1", "Ted"], ["1", "John"]]</code>.</li>
+      </ul>
+    </dd>
 
   <dt>afterInit ()</dt>
     <dd>Callback fired after Handsontable instance is initiated.</dd>
