@@ -62,7 +62,11 @@ Events proposals are grouped into Milestones:
     <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters:
       <ul>
         <li>
-          <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. You can disregard a single change by setting <code>changes[i]</code> to <code>null</code>, or cancel all edit by setting is length to 0 (<code>changes.length = 0</code>).
+          <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>.
+<ul>
+          <li>To disregard a single change, set <code>changes[i]</code> to <code>null</code> or remove it from array using <code>changes.splice(i, 1)</code>.</li>
+          <li>To alter a single change, overwrite the desired value to <code>changes[i][3]</code>.</li>
+          <li>To cancel all edit, <code>return false</code> from the callback or set array length to 0 (<code>changes.length = 0</code>).</li></ul>
         </li>
         <li>
           <code>source</code> is the name of a source of changes.
