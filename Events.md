@@ -159,19 +159,17 @@ Events proposals are grouped into Milestones:
 
 </dl>
 
-## To be done
-
+## Proposed events
 <dl>
-
   <dt>onValidate ()</dt>
-    <dd>?<br>https://github.com/warpech/jquery-handsontable/issues/451</dd>
+    <dd>https://github.com/warpech/jquery-handsontable/issues/451</dd>
 
   <dt>onRowRender ()</dt>
-    <dd>?<br>https://github.com/warpech/jquery-handsontable/issues/346</dd>
+    <dd>https://github.com/warpech/jquery-handsontable/issues/346</dd>
 
   <dt>onColRender ()</dt>
-    <dd>?<br>https://github.com/warpech/jquery-handsontable/issues/346</dd>
+    <dd>https://github.com/warpech/jquery-handsontable/issues/346</dd>
   
   <dt>onContextMenu ()</dt>
-    <dd>?<br>https://github.com/warpech/jquery-handsontable/issues/265</dd>
+    <dd>https://github.com/warpech/jquery-handsontable/issues/265</dd>
 </dl>
