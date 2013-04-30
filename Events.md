@@ -1,4 +1,4 @@
-**This page is a proposal for changes in Handsontable. It is a draft that is likely to change in the future**
+**This page is a proposal for changes in Handsontable 0.9. It is a draft that is likely to change in the future**
 
 This page is modelled after http://codemirror.net/doc/manual.html
 
