@@ -6,6 +6,17 @@ This document was created in order to help people with migration from Handsontab
 
 ## New plugin hook architecture
 
-This code is now defunct:
+These events are now depracated, but will work until 1.0:
 
-- `this.$container.on("datachange.handsontable", function (event, changes) { /*...*/}))` - use `afterChange` event
+- `onBeforeChange` - use `beforeChange` event
+- `onChange` - use `afterChange` event
+
+This jQuery events are now defunct:
+
+- `this.$container.on("datachange.handsontable", function () { /*...*/}))` - use `afterChange` event
+- `this.$container.on("selection.handsontable", function () { /*...*/}))` - use `onSelection` callback
+- `this.$container.on("selectionbyprop.handsontable", function () { /*...*/}))` - use `onSelectionByProp ` callback
+- `this.$container.on("selectionend.handsontable", function () { /*...*/}))` - use `onSelectionEnd` callback
+- `this.$container.on("selectionendbyprop.handsontable", function () { /*...*/}))` - use `onSelectionEndByProp` callback
+
+deselect
