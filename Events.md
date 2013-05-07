@@ -1,4 +1,4 @@
-### This document describes configuration options of Handsontable 0.9
+### This document describes callbacks & plugin hooks in Handsontable 0.9
 
 Handsontable events are the common interface that function in 2 ways: as **callbacks** and as **plugin hooks**.
 
