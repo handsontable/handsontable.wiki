@@ -1,6 +1,22 @@
-**This page is a proposal for changes in Handsontable 0.9. It is a draft that is likely to change in the future**
+## Table of contents
 
-## Options
+On this page:
+- [Constructor options]
+- [Column options]
+- [Cell options]
+- [How does cascading configuration work]
+
+## Constructor options (Handsontable 0.9.x)
+
+Constructor options are applied using an object literal passed as a first argument to the Handsontable constructor. Example:
+
+```javascript
+$('div#example1').handsontable({
+ data: myArray,
+ width: 400,
+ height: 300
+})
+```
 
 The table below presents configuration options that are interpreted by `handsontable()` constructor:
 
@@ -45,29 +61,29 @@ The table below presents configuration options that are interpreted by `handsont
  `currentRowClassName`   | string                         | _undefined_      | Class name for all visible rows in current selection
  `currentColClassName`   | string                         | _undefined_      | Class name for all visible columns in current selection
 
-## How Options work
+## How does cascading configuration work
 
 Handsontable 0.9 is using *Cascading Configuration*, which is fast way to provide configuration options for whole table, its columns and particular cells.
 
 Consider the following example:
 
 ```js
-$('#example').handsontable({
-  cellClassName: "defaultCell",
+$('div#example1').handsontable({
+  readOnly: true,
   columns: [
-    {cellClassName: "firstColumnCell"},
+    {readOnly: false},
     {}
     {}
   ],
   cells: function (row, col, config) {
     if(row === 0 && col === 0) {
-      config.cellClassName = "cornerCell";
+      readOnly: true
     }
   }
 });
 ```
 
-The above notation will result in all TDs having `defaultCell` class name, except for first column TDs which will have `firstColumnCell` class name, except for the TD in top left corner which will have `cornerCell` class name.
+The above notation will result in all TDs being *read only*, except for first column TDs which will be *editable*, except for the TD in top left corner which will still be *read only*.
 
 ### The Cascading Configuration model
 
