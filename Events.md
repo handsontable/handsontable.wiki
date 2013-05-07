@@ -9,7 +9,7 @@ Events proposals are grouped into Milestones:
  - [Validation](https://github.com/warpech/jquery-handsontable/issues?milestone=12&state=open)
  - [Callbacks on row/col headers](https://github.com/warpech/jquery-handsontable/issues?milestone=10&state=open)
 
-## Done since 0.8
+## Available since 0.8
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
@@ -48,7 +48,7 @@ Events proposals are grouped into Milestones:
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
 
-## Done in 0.9
+## Available in 0.9
 <dl>
   <dt>beforeInit ()</dt>
     <dd>Callback fired before Handsontable instance is initiated.<br>
@@ -159,16 +159,16 @@ Events proposals are grouped into Milestones:
 
 </dl>
 
-## Proposed events
+## Proposed events in future versions.
 <dl>
   <dt>onValidate ()</dt>
-    <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/451">#451</a></dd>
+    <dd>Somewhat overlaps with "beforeChange". Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/451">#451</a></dd>
 
   <dt>onRowRender ()</dt>
-    <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
+    <dd>Somewhat overlaps with "afterCreateRow". Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
 
   <dt>onColRender ()</dt>
-    <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
+    <dd>Somewhat overlaps with "afterCreateCol". Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
   
   <dt>onContextMenu ()</dt>
     <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/265">#265</a></dd>
