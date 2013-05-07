@@ -159,7 +159,7 @@ Events proposals are grouped into Milestones:
 
 </dl>
 
-## Proposed events in future versions.
+## Proposed events in future versions
 <dl>
   <dt>onValidate ()</dt>
     <dd>Somewhat overlaps with "beforeChange". Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/451">#451</a></dd>
