@@ -10,14 +10,14 @@ $('div#example1').handsontable(options);
 
 //now, to use setDataAtCell method, you can either:
 
-//1. call the method using jQuery wrapper
-$('#example1').handsontable('setDataAtCell', 0, 0, 'new value');
-
-//2. or, get the instance using jQuery wrapper and then call method on the instance (recommended)
+//1. get the instance using jQuery wrapper and then call method on the instance (RECOMMENDED)
 var ht = $('#example1').handsontable('getInstance');
 ht.setDataAtCell(0, 0, 'new value');
 
-//3. or, get the instance using $.data and then call method on the instance (obsolete)
+//2. OR, call the method using jQuery wrapper (short but makes the code hard to read)
+$('#example1').handsontable('setDataAtCell', 0, 0, 'new value');
+
+//3. OR, get the instance using $.data and then call method on the instance (obsolete)
 var ht = $('#example1').data('handsontable');
 ht.setDataAtCell(0, 0, 'new value');
 ```
