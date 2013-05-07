@@ -1,12 +1,14 @@
+# This document describes configuration options of Handsontable 0.9
+
 ## Table of contents
 
 On this page:
-- [Constructor options]
-- [Column options]
-- [Cell options]
-- [How does cascading configuration work]
+- [Constructor options](#constructor-options)
+- [Column options](#column-options)
+- [Cell options](#cell-options)
+- [How does cascading configuration work](#how-does-cascading-configuration-work)
 
-## Constructor options (Handsontable 0.9.x)
+## Constructor options
 
 Constructor options are applied using an object literal passed as a first argument to the Handsontable constructor. Example:
 
@@ -34,9 +36,9 @@ The table below presents configuration options that are interpreted by `handsont
  `rowHeaders`            | boolean/array                  | false            | Defines if the row headers (1, 2, 3, ...) should be displayed. You can just set it to `true` or specify custom a array `["First", "Second", "Third", ...]`
  `colHeaders`            | boolean/array                  | false            | Defines if the column headers (A, B, C, ...) should be displayed. You can just set it to `true` or specify custom a array `["First Name", "Last Name", "Address", ...]`
  `colWidths`             | array                          | [50, ..]         | Defines if the column widths in pixels (array of numbers)
- `columns`               | array                          | _undefined_      | Defines the cell properties and data binding for certain columns. **Notice:** Using this option sets a fixed number of columns (options `startCols`, `minCols`, `maxCols` will be ignored). See [demo/datasources.html](https://github.com/warpech/jquery-handsontable/blob/reference/demo/datasources.html) for examples
+ `columns`               | array                          | _undefined_      | Defines the cell properties and data binding for certain columns. **Notice:** Using this option sets a fixed number of columns (options `startCols`, `minCols`, `maxCols` will be ignored). See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
  `cells`                 | function(`row`, `col`, `prop`) | _undefined_      | Defines the cell properties for given `row`, `col`, `prop` coordinates
- `dataSchema`            | object                         | _like first row_ | Defines the structure of a new row when data source is an object. See [demo/datasources.html](https://github.com/warpech/jquery-handsontable/blob/reference/demo/datasources.html) for examples
+ `dataSchema`            | object                         | _like first row_ | Defines the structure of a new row when data source is an object. See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
  `minSpareCols`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new column at the end of grid if there are no more empty columns
  `minSpareRows`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new row at the end of grid if there are no more empty rows
  `multiSelect`           | boolean                        | true             | If true, selection of multiple cells using keyboard or mouse is allowed
@@ -60,6 +62,10 @@ The table below presents configuration options that are interpreted by `handsont
  `columnSorting`         | boolean                        | false            | Turn on [Column sorting](http://handsontable.com/demo/sorting.html)
  `currentRowClassName`   | string                         | _undefined_      | Class name for all visible rows in current selection
  `currentColClassName`   | string                         | _undefined_      | Class name for all visible columns in current selection
+
+## Constructor options
+
+
 
 ## How does cascading configuration work
 
