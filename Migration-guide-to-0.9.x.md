@@ -18,5 +18,3 @@ This jQuery events are now defunct:
 - `this.$container.on("selectionbyprop.handsontable", function () { /*...*/}))` - use `onSelectionByProp ` callback
 - `this.$container.on("selectionend.handsontable", function () { /*...*/}))` - use `onSelectionEnd` callback
 - `this.$container.on("selectionendbyprop.handsontable", function () { /*...*/}))` - use `onSelectionEndByProp` callback
-
-deselect
