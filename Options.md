@@ -97,10 +97,12 @@ Any constructor or column option may be overwritten for a particular cell (row/c
 
 ```javascript
 $('div#example1').handsontable({
-  cells: function (row, col, config) {
+  cells: function (row, col, prop) {
+    var cellProperties = {}
     if(row === 0 && col === 0) {
-      readOnly: true
+      cellProperties.readOnly = true;
     }
+    return cellProperties;
   }
 })
 ```
@@ -119,10 +121,12 @@ $('div#example1').handsontable({
     {}
     {}
   ],
-  cells: function (row, col, config) {
+  cells: function (row, col, prop) {
+    var cellProperties = {}
     if(row === 0 && col === 0) {
-      readOnly: true
+      cellProperties.readOnly = true;
     }
+    return cellProperties;
   }
 });
 ```
@@ -141,7 +145,7 @@ Configuration options that are provided using second-level object `handsontable(
 
 ##### 3. Cells
 
-Configuration options that are provided using second-level function `handsontable({cells: function: (row, col, config){ /* ... */}})`
+Configuration options that are provided using second-level function `handsontable({cells: function: (row, col, prop){ /* ... */}})`
 
 ### Architecture performance
 
