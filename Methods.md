@@ -14,7 +14,7 @@ $('div#example1').handsontable(options);
 var ht = $('#example1').handsontable('getInstance');
 ht.setDataAtCell(0, 0, 'new value');
 
-//2. OR, call the method using jQuery wrapper (short but makes the code hard to read)
+//2. OR, call the method using jQuery wrapper (short but hard to read)
 $('#example1').handsontable('setDataAtCell', 0, 0, 'new value');
 
 //3. OR, get the instance using $.data and then call method on the instance (obsolete)
