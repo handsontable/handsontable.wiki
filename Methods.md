@@ -1,5 +1,7 @@
 ### This document describes public methods of Handsontable 0.9
 
+After Handsontable is constructed, you can modify the grid behavior using the available public methods.
+
 ## How to call methods
 
 These are 3 equal ways to call a Handsontable method:
