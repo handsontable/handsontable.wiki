@@ -3,10 +3,10 @@
 ## Table of contents
 
 On this page:
-- [Constructor options](#constructor-options)
-- [Column options](#column-options)
-- [Cell options](#cell-options)
-- [How does cascading configuration work](#how-does-cascading-configuration-work)
+- [Constructor options](Options#constructor-options)
+- [Column options](Options#column-options)
+- [Cell options](Options#cell-options)
+- [How does cascading configuration work](Options#how-does-cascading-configuration-work)
 
 ## Constructor options
 
