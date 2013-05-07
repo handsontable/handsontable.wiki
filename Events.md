@@ -162,14 +162,14 @@ Events proposals are grouped into Milestones:
 ## Proposed events
 <dl>
   <dt>onValidate ()</dt>
-    <dd>https://github.com/warpech/jquery-handsontable/issues/451</dd>
+    <dd>Please comment in ticket [#451](https://github.com/warpech/jquery-handsontable/issues/451)</dd>
 
   <dt>onRowRender ()</dt>
-    <dd>https://github.com/warpech/jquery-handsontable/issues/346</dd>
+    <dd>Please comment in ticket [#346](https://github.com/warpech/jquery-handsontable/issues/346)</dd>
 
   <dt>onColRender ()</dt>
-    <dd>https://github.com/warpech/jquery-handsontable/issues/346</dd>
+    <dd>Please comment in ticket [#346](https://github.com/warpech/jquery-handsontable/issues/346)</dd>
   
   <dt>onContextMenu ()</dt>
-    <dd>https://github.com/warpech/jquery-handsontable/issues/265</dd>
+    <dd>Please comment in ticket [#265](https://github.com/warpech/jquery-handsontable/issues/265)</dd>
 </dl>
