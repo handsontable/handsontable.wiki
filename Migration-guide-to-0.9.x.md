@@ -1,10 +1,8 @@
 # Migration guide to 0.9.x
 
-This document was created in order to help people with migration from Handsontable 0.8.x to 0.9.0 and newer.
+This document was created in order to help people with migration from Handsontable 0.8.x to 0.9.0+.
 
-## Prototypal settings
-
-## New plugin hook architecture
+## New event architecture
 
 These events are now depracated, but will work until 1.0:
 
