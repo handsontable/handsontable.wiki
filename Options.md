@@ -65,6 +65,32 @@ The table below presents configuration options that are interpreted by `handsont
 
 ## Column options
 
+Column options are applied as `columns` property passed to the Handsontable constructor. Example:
+
+```javascript
+$('div#example1').handsontable({
+  columns: [
+    {
+     //column options for the first column
+     type: 'numeric',
+     format: '0,0.00 $'
+    },
+    {
+     //column options for the second column
+     type: 'text',
+     readOnly: true
+    }
+  ]
+})
+```
+
+The table below presents some, but not all column options. Additional options may exist, depending on the cell renderer/editor:
+
+  Option                 | Type                           | Default          | Description
+-------------------------|--------------------------------|------------------|-------------
+ `type`                  | string                         | "text"           | Shortcut to define combination of cell renderer and editor for the column. Possible values: text, [numeric](http://handsontable.com/demo/numeric.html), [date](http://handsontable.com/demo/date.html), [checkbox](), [autocomplete](http://handsontable.com/demo/autocomplete.html), [handsontable](http://handsontable.com/demo/handsontable.html)
+ `readOnly`              | boolean                        | false            | Make cell read only ([demo](http://handsontable.com/demo/readonly.html))
+
 ## Cell options
 
 ## How does cascading configuration work
