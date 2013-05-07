@@ -4,7 +4,7 @@ Handsontable events are the common interface that function in 2 ways: as **callb
 
 Using events as callbacks (better example on pages [Callbacks](http://handsontable.com/demo/callbacks.html) and [Ajax](http://handsontable.com/demo/ajax.html)):
 
-```javascript:
+```javascript
 $('div#example1').handsontable({
   afterChange: function(changes, source) {
     $.ajax({
@@ -17,7 +17,7 @@ $('div#example1').handsontable({
 
 Using events as plugin hooks:
 
-```javascript:
+```javascript
 $('#example1').handsontable({
   'myPlugin': true
 });
