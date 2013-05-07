@@ -1,4 +1,4 @@
-# This document describes configuration options of Handsontable 0.9
+### This document describes configuration options of Handsontable 0.9
 
 ## Table of contents
 
