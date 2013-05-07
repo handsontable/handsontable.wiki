@@ -20,7 +20,7 @@ ht.setDataAtCell(0, 0, 'new value');
 //3. or, get the instance using $.data and then call method on the instance (obsolete)
 var ht = $('div#example1').data('handsontable');
 ht.setDataAtCell(0, 0, 'new value');
-``
+```
 
 ## Methods
 
