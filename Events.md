@@ -1,15 +1,47 @@
-**This page is a proposal for changes in Handsontable 0.9. It is a draft that is likely to change in the future**
+### This document describes configuration options of Handsontable 0.9
 
-This page is modelled after http://codemirror.net/doc/manual.html
+Handsontable events are the common interface that function in 2 ways: as **callbacks** and as **plugin hooks**.
 
-Events proposals are grouped into Milestones:
+Using events as callbacks (better example on pages [Callbacks](http://handsontable.com/demo/callbacks.html) and [Ajax](http://handsontable.com/demo/ajax.html)):
 
- - [Rework callbacks and plugin hooks](https://github.com/warpech/jquery-handsontable/issues?milestone=3&state=open)
- - [Callback for fillHandle](https://github.com/warpech/jquery-handsontable/issues?milestone=4&state=open)
- - [Validation](https://github.com/warpech/jquery-handsontable/issues?milestone=12&state=open)
- - [Callbacks on row/col headers](https://github.com/warpech/jquery-handsontable/issues?milestone=10&state=open)
+```javascript:
+$('div#example1').handsontable({
+  afterChange: function(changes, source) {
+    $.ajax({
+      url: "save.php",
+      data: change
+    });
+  }
+});
+```
 
-## Available since 0.8
+Using events as plugin hooks:
+
+```javascript:
+$('#example1').handsontable({
+  'myPlugin': true
+});
+
+$('#example2').handsontable({
+  'myPlugin': false
+});
+
+//global hook
+Handsontable.PluginHooks.addHook('afterChange', function() {
+  if(this.getSettings().myPlugin) {
+    //function body - will only run in #example1
+  }  
+});
+
+//local hook (has same effect as a callback)
+$('#example2').handsontable('getInstance').addHook('afterChange', function() {
+  //function body - will only run in #example2
+});
+```
+
+## Events
+
+### Available since 0.8
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
@@ -48,7 +80,7 @@ Events proposals are grouped into Milestones:
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
 
-## Available in 0.9
+### Available in 0.9
 <dl>
   <dt>beforeInit ()</dt>
     <dd>Callback fired before Handsontable instance is initiated.<br>
