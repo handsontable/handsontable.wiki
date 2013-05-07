@@ -3,9 +3,9 @@
 ## Table of contents
 
 On this page:
-- [Constructor options](#wiki-constructor-options)
-- [Column options](#wiki-column-options)
-- [Cell options](#wiki-cell-options)
+- [Constructor options](#constructor-options)
+- [Column options](#column-options)
+- [Cell options](#cell-options)
 - [How does cascading configuration work](#wiki-how-does-cascading-configuration-work)
 
 ## Constructor options
@@ -63,9 +63,9 @@ The table below presents configuration options that are interpreted by `handsont
  `currentRowClassName`   | string                         | _undefined_      | Class name for all visible rows in current selection
  `currentColClassName`   | string                         | _undefined_      | Class name for all visible columns in current selection
 
-## Constructor options
+## Column options
 
-
+## Cell options
 
 ## How does cascading configuration work
 
