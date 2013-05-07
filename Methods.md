@@ -1,4 +1,30 @@
-This is the list of available public methods as of Handsotable 0.9.0-beta1:
+### This document describes public methods of Handsontable 0.9
+
+## How to call methods
+
+These are the equal ways to call a Handsontable method:
+
+```javascript
+//all following examples assume that you constructed Handsontable like this
+$('div#example1').handsontable(options);
+
+//now, to use setDataAtCell method, you can either:
+
+//1. call the method using jQuery wrapper
+$('div#example1').handsontable('setDataAtCell', 0, 0, 'new value');
+
+//2. or, get the instance using jQuery wrapper and then call method on the instance (recommended)
+var ht = $('div#example1').handsontable('getInstance');
+ht.setDataAtCell(0, 0, 'new value');
+
+//3. or, get the instance using $.data and then call method on the instance (obsolete)
+var ht = $('div#example1').data('handsontable');
+ht.setDataAtCell(0, 0, 'new value');
+``
+
+## Methods
+
+This is the list of available public methods:
 
   Option                                                                               | Description
 ---------------------------------------------------------------------------------------|-------------
