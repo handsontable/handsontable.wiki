@@ -39,9 +39,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 });
 ```
 
-## Events
-
-### Available since 0.8
+## Events available since 0.8
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
@@ -80,7 +78,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 </dl>
 
-### Available in 0.9
+## Events available in 0.9
 <dl>
   <dt>beforeInit ()</dt>
     <dd>Callback fired before Handsontable instance is initiated.<br>
