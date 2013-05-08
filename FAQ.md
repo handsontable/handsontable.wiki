@@ -1,3 +1,5 @@
+## Frequently Asked Questions
+
 ### Table looks malformed in IE7
 
 Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode.
