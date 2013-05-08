@@ -43,30 +43,16 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-    <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
-      <ul>
-        <li><code>r</code> selection start row</li>
-        <li><code>c</code> selection start column</li>
-        <li><code>r2</code> selection end column</li>
-        <li><code>c2</code> selection end column</li>
-      </ul>
-    </dd>
+    <dd><b>Depracated!</b> Now event is called <code>afterSelection</code></dd>
 
   <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd>The same as above, but data source object property name is used instead of the column number</dd>
+    <dd><b>Depracated!</b> Now event is called <code>afterSelectionByProp</code></dd>
 
   <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
-    <dd>Callback fired after one or more cells are selected (on mouse up). Parameters:
-      <ul>
-        <li><code>r</code> selection start row</li>
-        <li><code>c</code> selection start column</li>
-        <li><code>r2</code> selection end column</li>
-        <li><code>c2</code> selection end column</li>
-      </ul>
-    </dd>
+    <dd><b>Depracated!</b> Now event is called <code>afterSelectionEnd</code></dd>
 
   <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd>The same as above, but data source object property name is used instead of the column number</dd>
+    <dd><b>Depracated!</b> Now event is called <code>afterSelectionEndByProp</code></dd>
 
   <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
     <dd><b>Depracated!</b> Now event is called <code>beforeChange</code></dd>
@@ -75,7 +61,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     <dd><b>Depracated!</b> Now event is called <code>afterChange</code>.</dd>
 
   <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
-    <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
+    <dd><b>Depracated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
 </dl>
 
 ## Events available in 0.9
@@ -127,6 +113,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
   <dt>afterLoadData ()</dt>
     <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
+
   <dt>afterRender ()</dt>
     <dd>Callback fired before Handsontable table is rendered.</dd>
 
@@ -138,6 +125,32 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
        <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
     </dd>
+
+  <dt>afterSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
+    <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
+      <ul>
+        <li><code>r</code> selection start row</li>
+        <li><code>c</code> selection start column</li>
+        <li><code>r2</code> selection end column</li>
+        <li><code>c2</code> selection end column</li>
+      </ul>
+    </dd>
+
+  <dt>afterSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+    <dd>The same as above, but data source object property name is used instead of the column number</dd>
+
+  <dt>afterSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
+    <dd>Callback fired after one or more cells are selected (on mouse up). Parameters:
+      <ul>
+        <li><code>r</code> selection start row</li>
+        <li><code>c</code> selection start column</li>
+        <li><code>r2</code> selection end column</li>
+        <li><code>c2</code> selection end column</li>
+      </ul>
+    </dd>
+
+  <dt>afterSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+    <dd>The same as above, but data source object property name is used instead of the column number</dd>
 
   <dt>afterGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
     <dd>Callback fired after getting cell settings.</dd>
@@ -186,6 +199,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
   <dt>afterColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
     <dd>Callback is fired after changing column placement.</dd>
+
+  <dt>afterCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
+    <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 
 </dl>
 
