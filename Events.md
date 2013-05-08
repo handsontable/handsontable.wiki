@@ -136,7 +136,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
     </dd>
 
-  <dt>afterSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+  <dt>afterSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
     <dd>The same as above, but data source object property name is used instead of the column number</dd>
 
   <dt>afterSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
@@ -151,6 +151,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
   <dt>afterSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
     <dd>The same as above, but data source object property name is used instead of the column number</dd>
+
+  <dt>afterDeselect ()</dt>
+    <dd>Event called when current cell is deselected.</dd>
 
   <dt>afterGetCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>cellProperties: Object</code>)</dt>
     <dd>Callback fired after getting cell settings.</dd>
