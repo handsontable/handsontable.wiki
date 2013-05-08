@@ -221,4 +221,8 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   
   <dt>onContextMenu ()</dt>
     <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/265">#265</a></dd>
+
+  <dt>onEditBegin ()</dt>
+    <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/628">#628</a></dd>
+
 </dl>
