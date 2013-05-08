@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+## Frequently Asked Questions about Handsotable
 
 ### Table looks malformed in IE7
 
