@@ -18,7 +18,7 @@ This jQuery events are now defunct:
 
 - `this.$container.on("datachange.handsontable", function () { /*...*/}))` - use `afterChange` event
 - `this.$container.on("deselect.handsontable", function () { /*...*/}))` - use `afterDeselect` event
-- `this.$container.on("selection.handsontable", function () { /*...*/}))` - use `afterSelection` callback
-- `this.$container.on("selectionbyprop.handsontable", function () { /*...*/}))` - use `afterSelectionByProp` callback
-- `this.$container.on("selectionend.handsontable", function () { /*...*/}))` - use `afterSelectionEnd` callback
-- `this.$container.on("selectionendbyprop.handsontable", function () { /*...*/}))` - use `afterSelectionEndByProp` callback
+- `this.$container.on("selection.handsontable", function () { /*...*/}))` - use `afterSelection` event
+- `this.$container.on("selectionbyprop.handsontable", function () { /*...*/}))` - use `afterSelectionByProp` event
+- `this.$container.on("selectionend.handsontable", function () { /*...*/}))` - use `afterSelectionEnd` event
+- `this.$container.on("selectionendbyprop.handsontable", function () { /*...*/}))` - use `afterSelectionEndByProp` event
