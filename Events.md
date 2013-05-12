@@ -123,7 +123,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
         <li><code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>. </li>
         <li><code>source</code> is one of the strings: <code>"alter"</code>, <code>"empty"</code>, <code>"edit"</code>, <code>"populateFromArray"</code>, <code>"loadData"</code>, <code>"autofill"</code>, <code>"paste"</code>.</li>
       </ul>
-       <b>Note:</b> for performance reasone, the <code>changes</code> array is null for <code>"loadData"</code> source.
+       <b>Note:</b> for performance reasons, the <code>changes</code> array is null for <code>"loadData"</code> source.
     </dd>
 
   <dt>afterSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
