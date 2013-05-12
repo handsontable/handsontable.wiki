@@ -1,4 +1,4 @@
-## Frequently Asked Questions about Handsotable
+## Frequently Asked Questions about Handsontable
 
 ### Does Handsontable render whole table after cell edit
 
