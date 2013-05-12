@@ -4,6 +4,10 @@ Welcome to the **jquery-handsontable** wiki! It will be edited with how-to and u
 
 To see the list of recent changes, see the [Changelog](https://github.com/warpech/jquery-handsontable/blob/master/CHANGELOG.md) page
 
+## Questions
+
+Before you open a new [Issue](https://github.com/warpech/jquery-handsontable/issues), please check out the [Frequently Asked Questions](https://github.com/warpech/jquery-handsontable/wiki/FAQ).
+
 ## Migration guide
 
 See the [Migration guide to 0.8.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.8.x) if you are upgrading from earlier versions
