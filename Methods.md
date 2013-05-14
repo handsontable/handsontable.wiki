@@ -26,120 +26,150 @@ ht.setDataAtCell(0, 0, 'new value');
 
 ## Methods
 
-This is the list of available public methods:
+This is the list of available public methods, grouped by their functionality:
+
+### General methods
 
 <dl>
   <dt>updateSettings (<code>options: Object</code>)</dt>
     <dd>Use it if you need to change configuration after initialization</dd>
-		
+
   <dt>loadData (<code>data: Array</code>)</dt>
     <dd>Reset all cells in the grid to contain data from the <code>data</code> array</dd>
-		
+
   <dt>render ()</dt>
     <dd>Rerender the table</dd>
-		
-  <dt>setDataAtCell (<code>row: Number</code>, <code>col: Number</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)</dt>
-  <dt>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[[row, col, value], ...]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
-		
-  <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)</dt>
-  <dt>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
-		
-  <dt>getDataAtCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
-    <dd>Return cell value at <code>row</code>, <code>col</code>. Col is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used)</dd>
-		
-  <dt>getDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>)</dt>
-    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>'first.name'</code>)</dd>
-		
-  <dt>countRows ()</dt>
-    <dd>Return total number of rows in the grid</dd>
-		
-  <dt>countCols ()</dt>
-    <dd>Return total number of columns in the grid</dd>	
-		
-  <dt>rowOffset ()</dt>
-    <dd>Return index of first visible row</dd>
-		
-  <dt>colOffset ()</dt>
-    <dd>Return index of first visible column</dd>	
-		
-  <dt>countVisibleRows ()</dt>
-    <dd>Return number of visible rows</dd>
-		
-  <dt>countVisibleCols ()</dt>
-    <dd>Return number of visible columns</dd>	
-		
-  <dt>clear ()</dt>
-    <dd>Empty all cells</dd>
-		
-  <dt>clearUndo ()</dt>
-    <dd>Clear undo history</dd>	
-		
-  <dt>getData ()</dt>
-  <dt>getData (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>)</dt>
-    <dd>Return the current data object (the same that was passed by <code>data</code> configuration option or <code>loadData</code> method). Optionally you can provide cell range <code>row</code>, <code>col</code>, <code>row2</code>, <code>col2</code> to get only a fragment of grid data</dd>
-		
-  <dt>alter (<code>'insert_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Insert new row(s) above the row at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new row will be added after the current last row. Default <code>amount</code> equals 1</dd>
-		
-  <dt>alter (<code>'insert_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Insert new column(s) before the column at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new column will be added after the current last column. Default <code>amount</code> equals 1</dd>
-		
-  <dt>alter (<code>'remove_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Remove the row(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
-		
-  <dt>alter (<code>'remove_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Remove the column(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
-		
-  <dt>getCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
-    <dd>Return &lt;td&gt; element for given <code>row</code>, <code>col</code></dd>
-		
-  <dt>getCellMeta (<code>row: Number</code>, <code>col: Number</code>)</dt>
-    <dd>Return cell properties for given <code>row</code>, <code>col</code> coordinates</dd>
-		
-  <dt>selectCell (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>, <code>scrollToSelection: Boolean (Optional)</code>)</dt>
-    <dd>Select cell <code>row</code>, <code>col</code> or range finishing at <code>row2</code>, <code>col2</code>. By default, viewport will be scrolled to selection</dd>	
-		
-  <dt>deselectCell ()</dt>
-    <dd>Deselect current selection</dd>	
-		
-  <dt>getSelected ()</dt>
-    <dd>Return index of the currently selected cells as an array <code>[startRow, startCol, endRow, endCol]</code>. Start row and start col are the coordinates of the active cell (where the selection was started).</dd>	
-		
-  <dt>destroyEditor (<code>revertOriginal: Boolean (Optional)</code>)</dt>
-    <dd>Destroys current editor, renders and selects current cell. If revertOriginal == false, edited data is saved. Otherwise previous value is restored</dd>		
-		
-  <dt>getRowHeader (<code>row: Number</code>)</dt>
-    <dd>Return array of row headers (if they are enabled). If param <code>row</code> given, return header at given row as string</dd>
-		
-  <dt>getColHeader (<code>col: Number</code>)</dt>
-    <dd>Return array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
-		
+
   <dt>destroy ()</dt>
     <dd>Remove grid from DOM</dd>
-		
-  <dt>isUndoAvailable ()</dt>
-    <dd>Return true if undo can be performed, false otherwise</dd>
-		
-  <dt>isRedoAvailable ()</dt>
-    <dd>Return true if redo can be performed, false otherwise</dd>
-		
-  <dt>undo ()</dt>
-    <dd>Undo last edit</dd>
-		
-  <dt>redo ()</dt>
-    <dd>Redo edit (used to reverse an undo)</dd>
-		
+</dl>
+
+### Get data methods
+
+<dl>
+  <dt>getData ()
+      <br>getData (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>)</dt>
+    <dd>Return the current data object (the same that was passed by <code>data</code> configuration option or <code>loadData</code> method). Optionally you can provide cell range <code>row</code>, <code>col</code>, <code>row2</code>, <code>col2</code> to get only a fragment of grid data</dd>
+
+  <dt>getDataAtCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return cell value at <code>row</code>, <code>col</code>. Col is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used)</dd>
+
+  <dt>getDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>)</dt>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>'first.name'</code>)</dd>
+</dl>
+
+### Set data methods
+
+<dl>
+  <dt>setDataAtCell (<code>row: Number</code>, <code>col: Number</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
+    <br>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[[row, col, value], ...]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
+
+  <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
+    <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
+
+  <dt>clear ()</dt>
+    <dd>Empty all cells</dd>
+</dl>
+
+### Alter grid (create, remove rows and columns)
+
+<dl>
+  <dt>alter (<code>'insert_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Insert new row(s) above the row at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new row will be added after the current last row. Default <code>amount</code> equals 1</dd>
+
+  <dt>alter (<code>'insert_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Insert new column(s) before the column at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new column will be added after the current last column. Default <code>amount</code> equals 1</dd>
+
+  <dt>alter (<code>'remove_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Remove the row(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
+
+  <dt>alter (<code>'remove_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Remove the column(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
+</dl>
+
+### Cell methods
+
+<dl>
+  <dt>getCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return &lt;td&gt; element for given <code>row</code>, <code>col</code></dd>
+
+  <dt>getCellMeta (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return cell properties for given <code>row</code>, <code>col</code> coordinates</dd>
+
+  <dt>destroyEditor (<code>revertOriginal: Boolean (Optional)</code>)</dt>
+    <dd>Destroys current editor, renders and selects current cell. If revertOriginal == false, edited data is saved. Otherwise previous value is restored</dd>
+</dl>
+
+### Selection methods
+
+<dl>
+  <dt>selectCell (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>, <code>scrollToSelection: Boolean (Optional)</code>)</dt>
+    <dd>Select cell <code>row</code>, <code>col</code> or range finishing at <code>row2</code>, <code>col2</code>. By default, viewport will be scrolled to selection</dd>
+
+  <dt>deselectCell ()</dt>
+    <dd>Deselect current selection</dd>
+
+  <dt>getSelected ()</dt>
+    <dd>Return index of the currently selected cells as an array <code>[startRow, startCol, endRow, endCol]</code>. Start row and start col are the coordinates of the active cell (where the selection was started).</dd>
+</dl>
+
+### Grid information methods
+
+<dl>
+  <dt>countRows ()</dt>
+    <dd>Return total number of rows in the grid</dd>
+
+  <dt>countCols ()</dt>
+    <dd>Return total number of columns in the grid</dd>
+
+  <dt>rowOffset ()</dt>
+    <dd>Return index of first visible row</dd>
+
+  <dt>colOffset ()</dt>
+    <dd>Return index of first visible column</dd>
+
+  <dt>countVisibleRows ()</dt>
+    <dd>Return number of visible rows</dd>
+
+  <dt>countVisibleCols ()</dt>
+    <dd>Return number of visible columns</dd>
+
   <dt>countEmptyRows (<code>ending: Boolean (Optional)</code>)</dt>
     <dd>Returns number of empty rows. If the optional <code>ending</code> parameter is true, returns number of empty rows at the bottom of the table</dd>
-		
+
   <dt>countEmptyCols (<code>ending: Boolean (Optional)</code>)</dt>
     <dd>Returns number of empty columns. If the optional <code>ending</code> parameter is true, returns number of empty columns at right hand edge of the table</dd>
-		
+
   <dt>isEmptyRow (<code>row: Number</code>)</dt>
     <dd>Return true if the row at the given index is empty, false otherwise</dd>
-		
+
   <dt>isEmptyCol (<code>col: Number</code>)</dt>
     <dd>Return true if the column at the given index is empty, false otherwise</dd>
+
+  <dt>getRowHeader (<code>row: Number</code>)</dt>
+    <dd>Return array of row headers (if they are enabled). If param <code>row</code> given, return header at given row as string</dd>
+
+  <dt>getColHeader (<code>col: Number</code>)</dt>
+    <dd>Return array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
+</dl>
+
+### Undo/redo methods
+
+<dl>
+  <dt>clearUndo ()</dt>
+    <dd>Clear undo history</dd>
+
+  <dt>isUndoAvailable ()</dt>
+    <dd>Return true if undo can be performed, false otherwise</dd>
+
+  <dt>isRedoAvailable ()</dt>
+    <dd>Return true if redo can be performed, false otherwise</dd>
+
+  <dt>undo ()</dt>
+    <dd>Undo last edit</dd>
+
+  <dt>redo ()</dt>
+    <dd>Redo edit (used to reverse an undo)</dd>
 </dl>
