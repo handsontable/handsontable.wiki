@@ -55,22 +55,43 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Return cell value at <code>row</code>, <code>col</code>. Col is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used)</dd>
 
   <dt>getDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>)</dt>
-    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>'first.name'</code>)</dd>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (e.g. <code>'first.name'</code>)</dd>
+
+  <dt>getDataAtRow (<code>row: Number</code>)</dt>
+    <dd>Returns a single row from the data source (array or object, depending on what you have).
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
+
+  <dt>getDataAtCol (<code>col: Number</code>)</dt>
+    <dd>Returns array of column values from the data source.
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
+
+  <dt>getDataAtProp (<code>prop: String</code>)</dt>
+    <dd>Given the object property name (e.g. <code>'first.name'</code>), returns array of column values from the data source.
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
 </dl>
 
 ### Set data methods
 
 <dl>
   <dt>setDataAtCell (<code>row: Number</code>, <code>col: Number</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
-    <br>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+      <br>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
     <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[[row, col, value], ...]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
 
   <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
-    <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+      <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
     <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
 
-  <dt>clear ()</dt>
-    <dd>Empty all cells</dd>
+  <dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Populate cells at position with 2D array. Use <code>endRow</code>, <code>endCol</code> when you want to cut input when certain row is reached. Optional <code>source</code> parameter (default value "populateFromArray") is used to identify this call in the resulting events (beforeChange, afterChange).
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
+
+  <dt>spliceCol (<code>col: Number</code>, <code>index: Number</code>, <code>amount: Number</code>, <code>element1: Mixed</code>, ..., <code>elementN: Mixed</code>)</dt>
+    <dd>Adds/removes data from the column. This function works is modelled after <a href="https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/splice">Array.splice</a>. Parameter <code>col</code> is the index of column in which do you want to do splice. Parameter <code>index</code> is the row index at which to start changing the array. If negative, will begin that many elements from the end. Parameter <code>amount</code>, is the number of old array elements to remove. If the amount is 0, no elements are removed. Fourth and further parameters are the <code>elements</code> to add to the array. If you don't specify any elements, spliceCol simply removes elements from the array.
+	<br><small>version added: 0.9-beta2</small></dd>
 </dl>
 
 ### Alter grid (create, remove rows and columns)
