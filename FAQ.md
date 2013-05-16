@@ -19,4 +19,10 @@ Related tickets: [#631](https://github.com/warpech/jquery-handsontable/issues/63
 ### I need a demo how to...
 - put checkbox in the column header that switches all the cell checkboxes: http://jsfiddle.net/warpech/wpWMJ/ ([source](http://www.webdeveloper.com/forum/showthread.php?277523-How-to-add-a-checkbox-column-in-Handsontable&daysprune=30))
 
+### How to change the number of options in autocomplete
+
+To provide different number of maximum visible options, add `options : { items : 10 }` (or another number) to column configuration. You can even set `options : { items : Infinity }` if you wish. Last example in [Autocomplete demo page](http://handsontable.com/demo/autocomplete.html) shows this in action.
+
+Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669)
+
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
