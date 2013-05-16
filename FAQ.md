@@ -14,7 +14,7 @@ If you need to enforce cell rerendering (you shoudn't have to if you use cell re
 
 Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode.
 
-Related tickets: [#631](https://github.com/warpech/jquery-handsontable/issues/631)
+Related tickets: <small>[#631](https://github.com/warpech/jquery-handsontable/issues/631)</small>
 
 ### I need a demo how to...
 - put checkbox in the column header that switches all the cell checkboxes: http://jsfiddle.net/warpech/wpWMJ/ ([source](http://www.webdeveloper.com/forum/showthread.php?277523-How-to-add-a-checkbox-column-in-Handsontable&daysprune=30))
@@ -23,6 +23,6 @@ Related tickets: [#631](https://github.com/warpech/jquery-handsontable/issues/63
 
 To provide different number of maximum visible options, add `options : { items : 10 }` (or another number) to column configuration. You can even set `options : { items : Infinity }` if you wish. Last example in [Autocomplete demo page](http://handsontable.com/demo/autocomplete.html) shows this in action.
 
-Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669)
+<small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669)</small>
 
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
