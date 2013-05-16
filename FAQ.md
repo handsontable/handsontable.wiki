@@ -24,6 +24,6 @@ This example shows a checkbox in the column header that switches all the cell ch
 
 To provide different number of maximum visible options, add `options : { items : 10 }` (or another number) to column configuration. You can even set `options : { items : Infinity }` if you wish. Last example in [Autocomplete demo page](http://handsontable.com/demo/autocomplete.html) shows this in action.
 
-<small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669)</small>
+<small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/242)</small>
 
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
