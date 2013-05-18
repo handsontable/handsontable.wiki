@@ -86,11 +86,14 @@ $('div#example1').handsontable({
 
 The table below presents some, but not all column options. Additional options may exist, depending on the cell renderer/editor:
 
-  Option                 | Type                           | Default          | Description
--------------------------|--------------------------------|------------------|-------------
- `type`                  | string                         | "text"           | Shortcut to define combination of cell renderer and editor for the column. Possible values: text, [numeric](http://handsontable.com/demo/numeric.html), [date](http://handsontable.com/demo/date.html), [checkbox](), [autocomplete](http://handsontable.com/demo/autocomplete.html), [handsontable](http://handsontable.com/demo/handsontable.html)
- `readOnly`              | boolean                        | false            | Make cell [read only](http://handsontable.com/demo/readonly.html)
-
+<dl>
+  <dt>type <small>: String|Object (default <code>"text"</code>)</small>
+    <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.</dd>
+	
+  <dt>readOnly : Boolean (default <code>false</code>)
+    <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
+</dl>
+ 
 ## Cell options
 
 Any constructor or column option may be overwritten for a particular cell (row/column combination), using `cells` function property to the Handsontable constructor. Example:
