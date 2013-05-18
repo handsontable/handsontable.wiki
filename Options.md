@@ -87,8 +87,23 @@ $('div#example1').handsontable({
 The table below presents some, but not all column options. Additional options may exist, depending on the cell renderer/editor:
 
 <dl>
-  <dt>type <small>: String|Object (default <code>"text"</code>)</small>
-    <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.</dd>
+  <dt>type : String (default <code>"text"</code>)
+    <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.
+	</dd>
+	
+  <dt>renderer : String|Function (default <code>"text"</code>)
+    <dd>String or rendering function. 
+	<br>String may be one of the following predefined values: autocomplete, checkbox, text, numeric.
+	<br>Function will receive the following arguments: <code>function(instance, TD, row, col, prop, value, cellProperties) {}</code>
+	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myRenderer = myRenderer</code>
+	</dd>
+	
+  <dt>editor : String|Function (default <code>"text"</code>)
+    <dd>String or rendering function. 
+	<br>String may be one of the following predefined values: autocomplete, checkbox, text, date, handsontable.
+	<br>Function will receive the following arguments: <code>function(instance, td, row, col, prop, value, cellProperties) {}</code>
+	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myEditor = myEditor</code>
+	</dd>
 	
   <dt>readOnly : Boolean (default <code>false</code>)
     <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
