@@ -1,155 +1,196 @@
-### This document describes configuration options of Handsontable 0.9
+### This document describes public methods of Handsontable 0.9
 
-## Table of contents
+After Handsontable is constructed, you can modify the grid behavior using the available public methods.
 
-On this page:
-- [Constructor options](Options#constructor-options)
-- [Column options](Options#column-options)
-- [Cell options](Options#cell-options)
-- [How does cascading configuration work](Options#how-does-cascading-configuration-work)
+## How to call methods
 
-## Constructor options
-
-Constructor options are applied using an object literal passed as a first argument to the Handsontable constructor. Example:
+These are 3 equal ways to call a Handsontable method:
 
 ```javascript
-$('div#example1').handsontable({
- data: myArray,
- width: 400,
- height: 300
-})
+//all following examples assume that you constructed Handsontable like this
+$('div#example1').handsontable(options);
+
+//now, to use setDataAtCell method, you can either:
+
+//1. get the instance using jQuery wrapper and then call method on the instance (RECOMMENDED)
+var ht = $('#example1').handsontable('getInstance');
+ht.setDataAtCell(0, 0, 'new value');
+
+//2. OR, call the method using jQuery wrapper (short but hard to read)
+$('#example1').handsontable('setDataAtCell', 0, 0, 'new value');
+
+//3. OR, get the instance using $.data and then call method on the instance (obsolete)
+var ht = $('#example1').data('handsontable');
+ht.setDataAtCell(0, 0, 'new value');
 ```
 
-The table below presents configuration options that are interpreted by `handsontable()` constructor:
+## Methods
 
-  Option                 | Type                           | Default          | Description
--------------------------|--------------------------------|------------------|-------------
- `data`                  | array/object/function          | []               | Initial data source that will be bound to the data grid **by reference** (editing data grid alters the data source. See [Understanding binding as reference](http://handsontable.com/demo/understanding_reference.html))
- `width`                 | number/function                | _undefined_      | Height of the grid. Can be a number or a function that returns a number
- `height`                | number/function                | _undefined_      | Width of the grid. Can be a number or a function that returns a number
- `minRows`               | number                         | 0                | Minimum number of rows. At least that many of rows will be created during initialization
- `minCols`               | number                         | 0                | Minimum number of columns. At least that many of columns will be created during initialization
- `maxRows`               | number                         | _Infinity_       | Maximum number of rows
- `maxCols`               | number                         | _Infinity_       | Maximum number of columns
- `startRows`             | number                         | 5                | Initial number of rows. **Notice:** This option only has effect in Handsontable constructor and only if `data` is not provided
- `startCols`             | number                         | 5                | Initial number of columns. **Notice:** This option only has effect in Handsontable constructor and only if `data` is not provided
- `rowHeaders`            | boolean/array                  | false            | Defines if the row headers (1, 2, 3, ...) should be displayed. You can just set it to `true` or specify custom a array `["First", "Second", "Third", ...]`
- `colHeaders`            | boolean/array                  | false            | Defines if the column headers (A, B, C, ...) should be displayed. You can just set it to `true` or specify custom a array `["First Name", "Last Name", "Address", ...]`
- `colWidths`             | array                          | [50, ..]         | Defines if the column widths in pixels (array of numbers)
- `columns`               | array                          | _undefined_      | Defines the cell properties and data binding for certain columns. **Notice:** Using this option sets a fixed number of columns (options `startCols`, `minCols`, `maxCols` will be ignored). See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
- `cells`                 | function(`row`, `col`, `prop`) | _undefined_      | Defines the cell properties for given `row`, `col`, `prop` coordinates
- `dataSchema`            | object                         | _like first row_ | Defines the structure of a new row when data source is an object. See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
- `minSpareCols`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new column at the end of grid if there are no more empty columns
- `minSpareRows`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new row at the end of grid if there are no more empty rows
- `multiSelect`           | boolean                        | true             | If true, selection of multiple cells using keyboard or mouse is allowed
- `fillHandle`            | boolean/string                 | true             | Defines if the fill handle (drag-down and copy-down) functionality should be enabled. Possible values: `true` (to enable in all directions), `"vertical"` or `"horizontal"` (to enable in one direction), `false` (to disable completely).
- `contextMenu`           | boolean/array                  | false            | Defines if the right-click context menu should be enabled. Context menu allows to create new row or column at any place in the grid. Possible values: `true` (to enable basic options), `false` (to disable completely) or array of available strings: `row_above`, `row_below`, `col_left`, `col_right`, `remove_row`, `remove_col`, `undo`, `redo`, `sep1`, `sep2`, `sep3`.
- `undo`                  | boolean                        | true             | If true, undo/redo functionality is enabled
- `outsideClickDeselects` | boolean                        | true             | If true, mouse click outside the grid will deselect the current selection
- `enterBeginsEditing`    | boolean                        | true             | If true, ENTER begins editing mode (like Google Docs). If false, ENTER moves to next row (like Excel) and adds new row if necessary. TAB adds new column if necessary.
- `enterMoves`            | object/function                | {row: 1, col: 0} | Defines cursor move after Enter is pressed (Shift+Enter uses negative vector). Can be an object or a function that returns an object
- `tabMoves`              | object/function                | {row: 0, col: 1} | Defines cursor move after Tab is pressed (Shift+Tab uses negative vector). Can be an object or a function that returns an object
- `autoWrapRow`           | boolean                        | false            | If true, pressing TAB or right arrow in the last column will move to first column in next row
- `autoWrapCol`           | boolean                        | false            | If true, pressing ENTER or down arrow in the last row will move to first row in next column
- `autoComplete`          | array                          | _undefined_      | Autocomplete definitions. See **Defining autocomplete**
- `copyRowsLimit`         | number                         | 1000             | Maximum number of rows than can be copied to clipboard using CTRL+C
- `copyColsLimit`         | number                         | 1000             | Maximum number of columns than can be copied to clipboard using CTRL+C
- `stretchH`              | string                         | hybrid           | [Column stretching](http://handsontable.com/demo/scroll.html) mode. Possible values: `none, hybrid, last, all`. Hybrid mode works as `none` where there is no horizontal scrollbar, and as `last` when the horizontal scrollbar is present.
- `isEmptyRow`            | function(`r`)                  | _undefined_      | Lets you overwrite the default `isEmptyRow` method
- `isEmptyCol`            | function(`c`)                  | _undefined_      | Lets you overwrite the default `isEmptyCol` method
- `manualColumnResize`    | boolean                        | false            | Turn on [Manual column resize](http://handsontable.com/demo/column_resize.html)
- `manualColumnMove`      | boolean                        | false            | Turn on [Manual column move](http://handsontable.com/demo/column_move.html)
- `columnSorting`         | boolean                        | false            | Turn on [Column sorting](http://handsontable.com/demo/sorting.html)
- `currentRowClassName`   | string                         | _undefined_      | Class name for all visible rows in current selection
- `currentColClassName`   | string                         | _undefined_      | Class name for all visible columns in current selection
+This is the list of available public methods, grouped by their functionality:
 
-## Column options
-
-Column options are applied as `columns` property passed to the Handsontable constructor. Example:
-
-```javascript
-$('div#example1').handsontable({
-  columns: [
-    {
-     //column options for the first column
-     type: 'numeric',
-     format: '0,0.00 $'
-    },
-    {
-     //column options for the second column
-     type: 'text',
-     readOnly: true
-    }
-  ]
-})
-```
-
-The table below presents some, but not all column options. Additional options may exist, depending on the cell renderer/editor:
+### General methods
 
 <dl>
-  <dt><code>type</code> : String|Object (default <code>"text"</code>)
-    <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.</dd>
-	
-  <dt><code>readOnly</code> : Boolean (default <code>false</code>)
-    <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
+  <dt>updateSettings (<code>options: Object</code>)</dt>
+    <dd>Use it if you need to change configuration after initialization</dd>
+
+  <dt>loadData (<code>data: Array</code>)</dt>
+    <dd>Reset all cells in the grid to contain data from the <code>data</code> array</dd>
+
+  <dt>render ()</dt>
+    <dd>Rerender the table</dd>
+
+  <dt>destroy ()</dt>
+    <dd>Remove grid from DOM</dd>
 </dl>
- 
-## Cell options
 
-Any constructor or column option may be overwritten for a particular cell (row/column combination), using `cells` function property to the Handsontable constructor. Example:
+### Get data methods
 
-```javascript
-$('div#example1').handsontable({
-  cells: function (row, col, prop) {
-    var cellProperties = {}
-    if(row === 0 && col === 0) {
-      cellProperties.readOnly = true;
-    }
-    return cellProperties;
-  }
-})
-```
+<dl>
+  <dt>getData ()
+      <br>getData (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>)</dt>
+    <dd>Return the current data object (the same that was passed by <code>data</code> configuration option or <code>loadData</code> method). Optionally you can provide cell range <code>row</code>, <code>col</code>, <code>row2</code>, <code>col2</code> to get only a fragment of grid data</dd>
 
-## How does cascading configuration work
+  <dt>getDataAtCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return cell value at <code>row</code>, <code>col</code>. Col is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used)</dd>
 
-Handsontable 0.9 is using *Cascading Configuration*, which is fast way to provide configuration options for whole table, its columns and particular cells.
+  <dt>getDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>)</dt>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (e.g. <code>'first.name'</code>)</dd>
 
-Consider the following example:
+  <dt>getDataAtRow (<code>row: Number</code>)</dt>
+    <dd>Returns a single row from the data source (array or object, depending on what you have).
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
 
-```js
-$('div#example1').handsontable({
-  readOnly: true,
-  columns: [
-    {readOnly: false},
-    {}
-    {}
-  ],
-  cells: function (row, col, prop) {
-    var cellProperties = {}
-    if(row === 0 && col === 0) {
-      cellProperties.readOnly = true;
-    }
-    return cellProperties;
-  }
-});
-```
+  <dt>getDataAtCol (<code>col: Number</code>)</dt>
+    <dd>Returns array of column values from the data source.
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
 
-The above notation will result in all TDs being *read only*, except for first column TDs which will be *editable*, except for the TD in top left corner which will still be *read only*.
+  <dt>getDataAtProp (<code>prop: String</code>)</dt>
+    <dd>Given the object property name (e.g. <code>'first.name'</code>), returns array of column values from the data source.
+	<br><small>version added: 0.9-beta2</small>
+	</dd>
+</dl>
 
-### The Cascading Configuration model
+### Set data methods
 
-##### 1. Constructor
+<dl>
+  <dt>setDataAtCell (<code>row: Number</code>, <code>col: Number</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
+      <br>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[[row, col, value], ...]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
 
-Configuration options that are provided using first-level `handsontable({option: "value"})` and `updateSettings` method.
+  <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
+      <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
 
-##### 2. Columns
+  <!--<dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Populate cells at position with 2D array. Use <code>endRow</code>, <code>endCol</code> when you want to cut input when certain row is reached. Optional <code>source</code> parameter (default value "populateFromArray") is used to identify this call in the resulting events (beforeChange, afterChange).
+	<br><small>version added: 0.9-beta2</small>
+	</dd>-->
 
-Configuration options that are provided using second-level object `handsontable({columns: {option: "value"}]})`
+  <dt>spliceCol (<code>col: Number</code>, <code>index: Number</code>, <code>amount: Number</code>, <code>element1: Mixed</code>, ..., <code>elementN: Mixed</code>)</dt>
+    <dd>Adds/removes data from the column. This function works is modelled after <a href="https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/splice">Array.splice</a>. Parameter <code>col</code> is the index of column in which do you want to do splice. Parameter <code>index</code> is the row index at which to start changing the array. If negative, will begin that many elements from the end. Parameter <code>amount</code>, is the number of old array elements to remove. If the amount is 0, no elements are removed. Fourth and further parameters are the <code>elements</code> to add to the array. If you don't specify any elements, spliceCol simply removes elements from the array.
+	<br><small>version added: 0.9-beta2</small></dd>
+</dl>
 
-##### 3. Cells
+### Alter grid (create, remove rows and columns)
 
-Configuration options that are provided using second-level function `handsontable({cells: function: (row, col, prop){ /* ... */}})`
+<dl>
+  <dt>alter (<code>'insert_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Insert new row(s) above the row at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new row will be added after the current last row. Default <code>amount</code> equals 1</dd>
 
-### Architecture performance
+  <dt>alter (<code>'insert_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Insert new column(s) before the column at given <code>index</code>. If index is <code>null</code> or <code>undefined</code>, the new column will be added after the current last column. Default <code>amount</code> equals 1</dd>
 
-The Cascading Configuration model is based on prototypal inheritance. It is much faster and memory efficient compared to the previous model that used jQuery extend. See: http://jsperf.com/extending-settings
+  <dt>alter (<code>'remove_row'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Remove the row(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
+
+  <dt>alter (<code>'remove_col'</code>, <code>index: Number</code>, <code>amount: Number (Optional)</code>, <code>source: String (Optional)</code>)</dt>
+    <dd>Remove the column(s) at given <code>index</code>. Default <code>amount</code> equals 1</dd>
+</dl>
+
+### Cell methods
+
+<dl>
+  <dt>getCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return &lt;td&gt; element for given <code>row</code>, <code>col</code></dd>
+
+  <dt>getCellMeta (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Return cell properties for given <code>row</code>, <code>col</code> coordinates</dd>
+
+  <dt>destroyEditor (<code>revertOriginal: Boolean (Optional)</code>)</dt>
+    <dd>Destroys current editor, renders and selects current cell. If revertOriginal == false, edited data is saved. Otherwise previous value is restored</dd>
+</dl>
+
+### Selection methods
+
+<dl>
+  <dt>selectCell (<code>row: Number</code>, <code>col: Number</code>, <code>row2: Number</code>, <code>col2: Number</code>, <code>scrollToSelection: Boolean (Optional)</code>)</dt>
+    <dd>Select cell <code>row</code>, <code>col</code> or range finishing at <code>row2</code>, <code>col2</code>. By default, viewport will be scrolled to selection</dd>
+
+  <dt>deselectCell ()</dt>
+    <dd>Deselect current selection</dd>
+
+  <dt>getSelected ()</dt>
+    <dd>Return index of the currently selected cells as an array <code>[startRow, startCol, endRow, endCol]</code>. Start row and start col are the coordinates of the active cell (where the selection was started).</dd>
+</dl>
+
+### Grid information methods
+
+<dl>
+  <dt>countRows ()</dt>
+    <dd>Return total number of rows in the grid</dd>
+
+  <dt>countCols ()</dt>
+    <dd>Return total number of columns in the grid</dd>
+
+  <dt>rowOffset ()</dt>
+    <dd>Return index of first visible row</dd>
+
+  <dt>colOffset ()</dt>
+    <dd>Return index of first visible column</dd>
+
+  <dt>countVisibleRows ()</dt>
+    <dd>Return number of visible rows</dd>
+
+  <dt>countVisibleCols ()</dt>
+    <dd>Return number of visible columns</dd>
+
+  <dt>countEmptyRows (<code>ending: Boolean (Optional)</code>)</dt>
+    <dd>Returns number of empty rows. If the optional <code>ending</code> parameter is true, returns number of empty rows at the bottom of the table</dd>
+
+  <dt>countEmptyCols (<code>ending: Boolean (Optional)</code>)</dt>
+    <dd>Returns number of empty columns. If the optional <code>ending</code> parameter is true, returns number of empty columns at right hand edge of the table</dd>
+
+  <dt>isEmptyRow (<code>row: Number</code>)</dt>
+    <dd>Return true if the row at the given index is empty, false otherwise</dd>
+
+  <dt>isEmptyCol (<code>col: Number</code>)</dt>
+    <dd>Return true if the column at the given index is empty, false otherwise</dd>
+
+  <dt>getRowHeader (<code>row: Number</code>)</dt>
+    <dd>Return array of row headers (if they are enabled). If param <code>row</code> given, return header at given row as string</dd>
+
+  <dt>getColHeader (<code>col: Number</code>)</dt>
+    <dd>Return array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
+</dl>
+
+### Undo/redo methods
+
+<dl>
+  <dt>clearUndo ()</dt>
+    <dd>Clear undo history</dd>
+
+  <dt>isUndoAvailable ()</dt>
+    <dd>Return true if undo can be performed, false otherwise</dd>
+
+  <dt>isRedoAvailable ()</dt>
+    <dd>Return true if redo can be performed, false otherwise</dd>
+
+  <dt>undo ()</dt>
+    <dd>Undo last edit</dd>
+
+  <dt>redo ()</dt>
+    <dd>Redo edit (used to reverse an undo)</dd>
+</dl>
