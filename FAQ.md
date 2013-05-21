@@ -12,7 +12,7 @@ If you need to enforce cell rerendering (you shoudn't have to if you use cell re
 
 ### Table looks malformed in IE7
 
-Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode.
+Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode. It may not work correctly with XHTML and Transitional doctypes.
 
 <small>Related tickets: [#631](https://github.com/warpech/jquery-handsontable/issues/631)</small>
 
