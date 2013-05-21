@@ -118,7 +118,7 @@ This is the list of available public methods, grouped by their functionality:
 <dl>
   <dt>getCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
     <dd>
-	  Returns &lt;TD&gt; element for given <code>row</code>, <code>col</code> if it is rendered on screen.
+	  Returns TD element for given <code>row</code>, <code>col</code> if it is rendered on screen.
 	  <br>Returns <code>null</code> if the TD is not rendered on screen (probably because that part of table is not visible).
 	</dd>
 
