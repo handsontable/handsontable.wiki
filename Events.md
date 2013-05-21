@@ -110,7 +110,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     </dd>
 	
   <dt>beforeKeyDown (<code>event: Object</code>)</dt>
-    <dd>Callback fired before keydown event is handled. It can be used to overwrite default key bindings. Caution - in your `beforeKeyDown` handler you need to call `event.stopImmediatePropagation()` to prevent default key behavior.
+    <dd>Callback fired before keydown event is handled. It can be used to overwrite default key bindings. Caution - in your <code>beforeKeyDown</code> handler you need to call <code>event.stopImmediatePropagation()</code> to prevent default key behavior.
 	<br><small>version added: 0.9.0</small></dd>
 
   <dt>afterInit ()</dt>
