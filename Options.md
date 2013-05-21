@@ -24,7 +24,7 @@ List of options that are interpreted by `handsontable()` constructor:
 
 <dl>
   <dt>
-    data : Array of Arrays (default <code>[ [ ] ]</code>)
+    data : Array of Arrays (default <code>[ [] ]</code>)
     <br>data : Array of Objects
     <br>data : Function
   </dt>
