@@ -82,7 +82,7 @@ This is the list of available public methods, grouped by their functionality:
 
   <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
       <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
+    <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (e.g. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
 
   <dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>, <code>populateMethod: String (Optional)</code>)</dt>
     <dd>Populate cells at position with 2D <code>input</code> array (e.g. <code>[ [1, 2], [3, 4] ]</code>). 
