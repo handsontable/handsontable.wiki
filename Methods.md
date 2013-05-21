@@ -78,14 +78,14 @@ This is the list of available public methods, grouped by their functionality:
 <dl>
   <dt>setDataAtCell (<code>row: Number</code>, <code>col: Number</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
       <br>setDataAtCell (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[[row, col, value], ...]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
+    <dd>Set new value to a cell. To change many cells at once, pass an array of <code>changes</code> in format <code>[ [row, col, value], ... ]</code> as the only parameter. <code>col</code> is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used). <code>source</code> is a flag for before/afterChange events. If you pass only array of changes then <code>source</code> could be set as second parameter.</dd>
 
   <dt>setDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>, <code>value: Mixed</code>, <code>source: String (Optional)</code>)
       <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
     <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
 
   <dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>)</dt>
-    <dd>Populate cells at position with 2D <code>input</code> array (e.g. <code>[[1, 2], [3, 4]]</code>). 
+    <dd>Populate cells at position with 2D <code>input</code> array (e.g. <code>[ [1, 2], [3, 4] ]</code>). 
 	<br>Use <code>endRow</code>, <code>endCol</code> when you want to cut input when certain row is reached. Optional <code>source</code> parameter (default value "populateFromArray") is used to identify this call in the resulting events (beforeChange, afterChange).
 	<br><small>version added: 0.9.0</small>
 	</dd>
