@@ -250,6 +250,15 @@ List of options that are interpreted by `handsontable()` constructor:
     </dd>
   
   <dt>
+    pasteMode : String (default <code>"overwrite"</code>)
+  </dt>
+    <dd>
+      Defines paste (CTRL+V) behavior. Default value <code>"overwrite"</code> will paste clipboard value over current selection. 
+	  <br>When set to <code>"shift_down"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved down.
+	  <br>When set to <code>"shift_right"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved right.
+    </dd>
+  
+  <dt>
     stretchH : String (default <code>"hybrid"</code>)
   </dt>
     <dd>
