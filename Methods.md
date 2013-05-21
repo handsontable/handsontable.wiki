@@ -84,9 +84,11 @@ This is the list of available public methods, grouped by their functionality:
       <br>setDataAtRowProp (<code>changes: Array</code>, <code>source: String (Optional)</code>)</dt>
     <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (eq. <code>[0, 'first.name', 'Jennifer']</code>).</dd>
 
-  <dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>)</dt>
+  <dt>populateFromArray (<code>row: Number</code>, <code>col: Number</code>, <code>input: Array</code>, <code>endRow: Number</code>, <code>endCol: Number</code>, <code>source: String (Optional)</code>, <code>populateMethod: String (Optional)</code>)</dt>
     <dd>Populate cells at position with 2D <code>input</code> array (e.g. <code>[ [1, 2], [3, 4] ]</code>). 
-	<br>Use <code>endRow</code>, <code>endCol</code> when you want to cut input when certain row is reached. Optional <code>source</code> parameter (default value "populateFromArray") is used to identify this call in the resulting events (beforeChange, afterChange).
+	<br>Use <code>endRow</code>, <code>endCol</code> when you want to cut input when certain row is reached. 
+	<br>Optional <code>source</code> parameter (default value "populateFromArray") is used to identify this call in the resulting events (beforeChange, afterChange).
+	<br>Optional <code>populateMethod</code> parameter (default value "overwrite", possible values "shift_down" and "shift_right") has the same effect as pasteMethod option (see <a href="https://github.com/warpech/jquery-handsontable/wiki/Options">Options</a> page)
 	<br><small>version added: 0.9.0</small>
 	</dd>
 
