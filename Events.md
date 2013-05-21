@@ -79,10 +79,11 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       <ul>
         <li>
           <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>.
-<ul>
-          <li>To disregard a single change, set <code>changes[i]</code> to <code>null</code> or remove it from array using <code>changes.splice(i, 1)</code>.</li>
-          <li>To alter a single change, overwrite the desired value to <code>changes[i][3]</code>.</li>
-          <li>To cancel all edit, <code>return false</code> from the callback or set array length to 0 (<code>changes.length = 0</code>).</li></ul>
+          <ul>
+            <li>To disregard a single change, set <code>changes[i]</code> to <code>null</code> or remove it from array using <code>changes.splice(i, 1)</code>.</li>
+            <li>To alter a single change, overwrite the desired value to <code>changes[i][3]</code>.</li>
+           <li>To cancel all edit, <code>return false</code> from the callback or set array length to 0 (<code>changes.length = 0</code>).</li>
+          </ul>
         </li>
         <li>
           <code>source</code> is the name of a source of changes.
@@ -107,6 +108,10 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
         <li><code>data</code> is an 2D array containing information about fill pattern: <code>[ ["1", "Ted"], ["1", "John"] ]</code>.</li>
       </ul>
     </dd>
+	
+  <dt>beforeKeyDown (<code>event: Object</code>)</dt>
+    <dd>Callback fired before keydown event is handled. It can be used to overwrite default key bindings. Caution - in your `beforeKeyDown` handler you need to call `event.stopImmediatePropagation()` to prevent default key behavior.
+	<br><small>version added: 0.9.0</small></dd>
 
   <dt>afterInit ()</dt>
     <dd>Callback fired after Handsontable instance is initiated.</dd>
