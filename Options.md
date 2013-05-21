@@ -20,48 +20,291 @@ $('div#example1').handsontable({
 })
 ```
 
-The table below presents configuration options that are interpreted by `handsontable()` constructor:
+List of options that are interpreted by `handsontable()` constructor:
 
-  Option                 | Type                           | Default          | Description
--------------------------|--------------------------------|------------------|-------------
- `data`                  | array/object/function          | []               | Initial data source that will be bound to the data grid **by reference** (editing data grid alters the data source. See [Understanding binding as reference](http://handsontable.com/demo/understanding_reference.html))
- `width`                 | number/function                | _undefined_      | Height of the grid. Can be a number or a function that returns a number
- `height`                | number/function                | _undefined_      | Width of the grid. Can be a number or a function that returns a number
- `minRows`               | number                         | 0                | Minimum number of rows. At least that many of rows will be created during initialization
- `minCols`               | number                         | 0                | Minimum number of columns. At least that many of columns will be created during initialization
- `maxRows`               | number                         | _Infinity_       | Maximum number of rows
- `maxCols`               | number                         | _Infinity_       | Maximum number of columns
- `startRows`             | number                         | 5                | Initial number of rows. **Notice:** This option only has effect in Handsontable constructor and only if `data` is not provided
- `startCols`             | number                         | 5                | Initial number of columns. **Notice:** This option only has effect in Handsontable constructor and only if `data` is not provided
- `rowHeaders`            | boolean/array                  | false            | Defines if the row headers (1, 2, 3, ...) should be displayed. You can just set it to `true` or specify custom a array `["First", "Second", "Third", ...]`
- `colHeaders`            | boolean/array                  | false            | Defines if the column headers (A, B, C, ...) should be displayed. You can just set it to `true` or specify custom a array `["First Name", "Last Name", "Address", ...]`
- `colWidths`             | array                          | [50, ..]         | Defines if the column widths in pixels (array of numbers)
- `columns`               | array                          | _undefined_      | Defines the cell properties and data binding for certain columns. **Notice:** Using this option sets a fixed number of columns (options `startCols`, `minCols`, `maxCols` will be ignored). See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
- `cells`                 | function(`row`, `col`, `prop`) | _undefined_      | Defines the cell properties for given `row`, `col`, `prop` coordinates
- `dataSchema`            | object                         | _like first row_ | Defines the structure of a new row when data source is an object. See [demo/datasources.html](http://handsontable.com/demo/datasources.html) for examples
- `minSpareCols`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new column at the end of grid if there are no more empty columns
- `minSpareRows`          | number                         | 0                | When set to 1 (or more), Handsontable will add a new row at the end of grid if there are no more empty rows
- `multiSelect`           | boolean                        | true             | If true, selection of multiple cells using keyboard or mouse is allowed
- `fillHandle`            | boolean/string                 | true             | Defines if the fill handle (drag-down and copy-down) functionality should be enabled. Possible values: `true` (to enable in all directions), `"vertical"` or `"horizontal"` (to enable in one direction), `false` (to disable completely).
- `contextMenu`           | boolean/array                  | false            | Defines if the right-click context menu should be enabled. Context menu allows to create new row or column at any place in the grid. Possible values: `true` (to enable basic options), `false` (to disable completely) or array of available strings: `row_above`, `row_below`, `col_left`, `col_right`, `remove_row`, `remove_col`, `undo`, `redo`, `sep1`, `sep2`, `sep3`.
- `undo`                  | boolean                        | true             | If true, undo/redo functionality is enabled
- `outsideClickDeselects` | boolean                        | true             | If true, mouse click outside the grid will deselect the current selection
- `enterBeginsEditing`    | boolean                        | true             | If true, ENTER begins editing mode (like Google Docs). If false, ENTER moves to next row (like Excel) and adds new row if necessary. TAB adds new column if necessary.
- `enterMoves`            | object/function                | {row: 1, col: 0} | Defines cursor move after Enter is pressed (Shift+Enter uses negative vector). Can be an object or a function that returns an object
- `tabMoves`              | object/function                | {row: 0, col: 1} | Defines cursor move after Tab is pressed (Shift+Tab uses negative vector). Can be an object or a function that returns an object
- `autoWrapRow`           | boolean                        | false            | If true, pressing TAB or right arrow in the last column will move to first column in next row
- `autoWrapCol`           | boolean                        | false            | If true, pressing ENTER or down arrow in the last row will move to first row in next column
- `autoComplete`          | array                          | _undefined_      | Autocomplete definitions. See **Defining autocomplete**
- `copyRowsLimit`         | number                         | 1000             | Maximum number of rows than can be copied to clipboard using CTRL+C
- `copyColsLimit`         | number                         | 1000             | Maximum number of columns than can be copied to clipboard using CTRL+C
- `stretchH`              | string                         | hybrid           | [Column stretching](http://handsontable.com/demo/scroll.html) mode. Possible values: `none, hybrid, last, all`. Hybrid mode works as `none` where there is no horizontal scrollbar, and as `last` when the horizontal scrollbar is present.
- `isEmptyRow`            | function(`r`)                  | _undefined_      | Lets you overwrite the default `isEmptyRow` method
- `isEmptyCol`            | function(`c`)                  | _undefined_      | Lets you overwrite the default `isEmptyCol` method
- `manualColumnResize`    | boolean                        | false            | Turn on [Manual column resize](http://handsontable.com/demo/column_resize.html)
- `manualColumnMove`      | boolean                        | false            | Turn on [Manual column move](http://handsontable.com/demo/column_move.html)
- `columnSorting`         | boolean                        | false            | Turn on [Column sorting](http://handsontable.com/demo/sorting.html)
- `currentRowClassName`   | string                         | _undefined_      | Class name for all visible rows in current selection
- `currentColClassName`   | string                         | _undefined_      | Class name for all visible columns in current selection
+<dl>
+  <dt>
+    data : Array of Arrays (default <code>[[ ]]</code>)
+    <br>data : Array of Objects
+    <br>data : Function
+  </dt>
+    <dd>
+      Initial data source that will be bound to the data grid <strong>by reference</strong> (editing data grid alters the data source. 
+      See <a href="http://handsontable.com/demo/understanding_reference.html">Understanding binding as reference</a>
+    </dd>
+  
+  <dt>
+    width : Number (default <code>undefined</code>)
+    <br>width : Function
+  </dt>
+    <dd>
+      Width of the grid. Can be a number or a function that returns a number
+    </dd>
+  
+  <dt>
+    height : Number (default <code>undefined</code>)
+    <br>height : Function
+  </dt>
+    <dd>
+      Height of the grid. Can be a number or a function that returns a number
+    </dd>
+  
+  <dt>
+    minRows : Number (default <code>0</code>)
+  </dt>
+    <dd>
+      Minimum number of rows. At least that many of rows will be created during initialization
+    </dd>
+  
+  <dt>
+    minCols : Number (default <code>0</code>)
+  </dt>
+    <dd>
+      Minimum number of columns. At least that many of columns will be created during initialization
+    </dd>
+  
+  <dt>
+    maxRows : Number (default <code>Infinity</code>)
+  </dt>
+    <dd>
+      Maximum number of rows
+    </dd>
+  
+  <dt>
+    maxCols : Number (default <code>Infinity</code>)
+  </dt>
+    <dd>
+      Maximum number of columns
+    </dd>
+  
+  <dt>
+    startRows : Number (default <code>5</code>)
+  </dt>
+    <dd>
+      Initial number of rows. <strong>Notice:</strong> This option only has effect in Handsontable constructor and only if <code>data</code> option is not provided
+    </dd>
+  
+  <dt>
+    startCols : Number (default <code>5</code>)
+  </dt>
+    <dd>
+      Initial number of rows. <strong>Notice:</strong> This option only has effect in Handsontable constructor and only if <code>data</code> option is not provided
+    </dd>
+  
+  <dt>
+    rowHeaders : Boolean (default <code>false</code>)
+    <br>rowHeaders : Array
+  </dt>
+    <dd>
+      Defines if the row headers (1, 2, 3, ...) should be displayed. You can just set it to <code>true</code> or specify custom a array <code>["First", "Second", "Third", ...]</code>
+    </dd>
+  
+  <dt>
+    colHeaders : Boolean (default <code>false</code>)
+    <br>colHeaders : Array
+  </dt>
+    <dd>
+      Defines if the column headers (A, B, C, ...) should be displayed. You can just set it to <code>true</code> or specify custom a array <code>["First Name", "Last Name", "Address", ...]</code>
+    </dd>
+  
+  <dt>
+    colWidths : Array (default <code>[50, ..]</code>)
+  </dt>
+    <dd>
+      Defines if the column widths in pixels (array of numbers)
+    </dd>
+  
+  <dt>
+    columns : Array (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Defines the cell properties and data binding for certain columns. <strong>Notice:</strong> Using this option sets a fixed number of columns (options <code>startCols</code>, <code>minCols</code>, <code>maxCols</code> will be ignored). 
+	  <br>See <strong>Options</strong> section below for more detailed explanation
+	  <br>See <a href="http://handsontable.com/demo/datasources.html">demo/datasources.html</a> for examples
+    </dd>
+  
+  <dt>
+    cells : Function(row, col, prop) (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Defines the cell properties for given <code>row</code>, <code>col</code>, <code>prop</code> coordinates
+	  <br>See <strong>Cells</strong> section below for more detailed explanation
+    </dd>
+  
+  <dt>
+    dataSchema : Object (default like the first data row - Array or Object)
+  </dt>
+    <dd>
+      Defines the structure of a new row when data source is an object. See <a href="http://handsontable.com/demo/datasources.html">demo/datasources.html</a> for examples
+    </dd>
+  
+  <dt>
+    minSpareRows : Number (default <code>0</code>)
+  </dt>
+    <dd>
+      When set to 1 (or more), Handsontable will add a new row at the end of grid if there are no more empty rows
+    </dd>
+  
+  <dt>
+    minSpareCols : Number (default <code>0</code>)
+  </dt>
+    <dd>
+      When set to 1 (or more), Handsontable will add a new column at the end of grid if there are no more empty columns
+    </dd>
+  
+  <dt>
+    multiSelect : Boolean (default <code>true</code>)
+  </dt>
+    <dd>
+      If true, selection of multiple cells using keyboard or mouse is allowed
+    </dd>
+  
+  <dt>
+    fillHandle : Boolean (default <code>true</code>)
+    <br>fillHandle : String
+  </dt>
+    <dd>
+      Defines if the fill handle (drag-down and copy-down) functionality should be enabled. Possible values: <code>true</code> (to enable in all directions), <code>"vertical"</code> or <code>"horizontal"</code> (to enable in one direction), <code>false</code> (to disable completely).
+    </dd>
+  
+  <dt>
+    contextMenu : Boolean (default <code>false</code>)
+    <br>contextMenu : Array
+  </dt>
+    <dd>
+      Defines if the right-click context menu should be enabled. Context menu allows to create new row or column at any place in the grid. Possible values: <code>true</code> (to enable basic options), <code>false</code> (to disable completely) or array of any available strings: <code>["row_above", "row_below", "col_left", "col_right", "remove_row", "remove_col", "undo", "redo", "sep1", "sep2", "sep3"]</code>.
+	  <br>See <a href="http://handsontable.com/demo/contextmenu.html">demo/contextmenu.html</a> for examples
+    </dd>
+  
+  <dt>
+    undo : Boolean (default <code>true</code>)
+  </dt>
+    <dd>
+      If true, undo/redo functionality is enabled
+    </dd>
+  
+  <dt>
+    outsideClickDeselects : Boolean (default <code>true</code>)
+  </dt>
+    <dd>
+      If true, mouse click outside the grid will deselect the current selection
+    </dd>
+  
+  <dt>
+    enterBeginsEditing : Boolean (default <code>true</code>)
+  </dt>
+    <dd>
+      If true, ENTER begins editing mode (like Google Docs). If false, ENTER moves to next row (like Excel) and adds new row if necessary. TAB adds new column if necessary.
+    </dd>
+  
+  <dt>
+    enterMoves : Object (default <code>{row: 1, col: 0}</code>)
+    <br>enterMoves : Function
+  </dt>
+    <dd>
+      Defines cursor move after Enter is pressed (Shift+Enter uses negative vector). Can be an object or a function that returns an object
+    </dd>
+  
+  <dt>
+    tabMoves : Object (default <code>{row: 0, col: 1}</code>)
+    <br>tabMoves : Function
+  </dt>
+    <dd>
+      Defines cursor move after Tab is pressed (Shift+Tab uses negative vector). Can be an object or a function that returns an object
+    </dd>
+  
+  <dt>
+    autoWrapRow : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+      If true, pressing TAB or right arrow in the last column will move to first column in next row
+    </dd>
+  
+  <dt>
+    autoWrapCol : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+      If true, pressing ENTER or down arrow in the last row will move to first row in next column
+    </dd>
+  
+  <dt>
+    autoComplete : Array (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Autocomplete definitions.
+	  <br>See <a href="http://handsontable.com/demo/autocomplete.html">demo/autocomplete.html</a> for examples and definitions.
+    </dd>
+  
+  <dt>
+    copyRowsLimit : Number (default <code>1000</code>)
+  </dt>
+    <dd>
+      Maximum number of rows than can be copied to clipboard using CTRL+C
+    </dd>
+  
+  <dt>
+    copyColsLimit : Number (default <code>1000</code>)
+  </dt>
+    <dd>
+      Maximum number of columns than can be copied to clipboard using CTRL+C
+    </dd>
+  
+  <dt>
+    stretchH : String (default <code>"hybrid"</code>)
+  </dt>
+    <dd>
+      <a href="http://handsontable.com/demo/scroll.html">Column stretching</a> mode. Possible values: <code>"none"</code>, <code>"hybrid"</code>, <code>"last"</code>, <code>"all"</code>. Hybrid mode works as <code>"none"</code> where there is no horizontal scrollbar, and as `last` when the horizontal scrollbar is present.
+    </dd>
+  
+  <dt>
+    isEmptyRow : Function(row) (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Lets you overwrite the default <code>isEmptyRow</code> method
+    </dd>
+  
+  <dt>
+    isEmptyCol : Function(col) (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Lets you overwrite the default <code>isEmptyCol</code> method
+    </dd>
+  
+  <dt>
+    manualColumnResize : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+      Turn on <a href="http://handsontable.com/demo/column_resize.html">Manual column resize</a>
+    </dd>
+  
+  <dt>
+    manualColumnMove : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+      Turn on <a href="http://handsontable.com/demo/column_move.html">Manual column move</a>
+    </dd>
+  
+  <dt>
+    columnSorting : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+      Turn on <a href="http://handsontable.com/demo/sorting.html">Column sorting</a>
+    </dd>
+  
+  <dt>
+    currentRowClassName : String (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Class name for all visible rows in current selection
+    </dd>
+  
+  <dt>
+    currentColClassName : String (default <code>undefined</code>)
+  </dt>
+    <dd>
+      Class name for all visible columns in current selection
+    </dd>
+</dl>
 
 ## Column options
 
@@ -87,25 +330,25 @@ $('div#example1').handsontable({
 The table below presents some, but not all column options. Additional options may exist, depending on the cell renderer/editor:
 
 <dl>
-  <dt>type : String (default <code>"text"</code>)
+  <dt>type : String (default <code>"text"</code>)</dt>
     <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.
 	</dd>
 	
-  <dt>renderer : String|Function (default <code>"text"</code>)
+  <dt>renderer : String|Function (default <code>"text"</code>)</dt>
     <dd>String or rendering function. 
 	<br>String may be one of the following predefined values: autocomplete, checkbox, text, numeric.
 	<br>Function will receive the following arguments: <code>function(instance, TD, row, col, prop, value, cellProperties) {}</code>
 	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myRenderer = myRenderer</code>
 	</dd>
 	
-  <dt>editor : String|Function (default <code>"text"</code>)
+  <dt>editor : String|Function (default <code>"text"</code>)</dt>
     <dd>String or rendering function. 
 	<br>String may be one of the following predefined values: autocomplete, checkbox, text, date, handsontable.
 	<br>Function will receive the following arguments: <code>function(instance, td, row, col, prop, value, cellProperties) {}</code>
 	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myEditor = myEditor</code>
 	</dd>
 	
-  <dt>readOnly : Boolean (default <code>false</code>)
+  <dt>readOnly : Boolean (default <code>false</code>)</dt>
     <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
 </dl>
  
