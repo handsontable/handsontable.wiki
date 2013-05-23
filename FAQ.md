@@ -1,10 +1,18 @@
 ## Frequently Asked Questions about Handsontable
 
-### Does Handsontable render whole table after cell edit
+### Does Handsontable render whole table after cell edit?
 
 Yes, currently Handsontable renders whole table after each cell edit. If you use internal scrollbars (see [Scroll demo](http://handsontable.com/demo/scroll.html)), only the visible part of the table is rendered.
 
-### I need to set custom style on `<TD>`
+### I cannot find `<TD>` element for a cell
+
+Handsontable only renders visible part of the table. If the cell is outside of the viewport, the `<TD>` element does not exist for it.
+
+For more information, see docs about [getCell method](https://github.com/warpech/jquery-handsontable/wiki/Methods)
+
+<small>Related tickets: [#679](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/679)</small>
+
+### I loose changes done to `<TD>` elements. How do I set custom style on `<TD>`?
 
 Use cell renderers for that. See [Renderer demo](http://handsontable.com/demo/renderers.html). 
 
