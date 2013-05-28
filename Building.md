@@ -4,8 +4,8 @@ The build process is done using **[Grunt](http://gruntjs.com/)** tool and bunch 
 
 During the build process, the source files located in directory `src/*` are transformed into output files:
 
- - `./jquery.handsontable.js`
- - `./jquery.handsontable.css`
+ - `./dist/jquery.handsontable.js`
+ - `./dist/jquery.handsontable.css`
  - `./dist/jquery.handsontable.full.js`
  - `./dist/jquery.handsontable.full.css` (more info about dist packages [here](https://github.com/warpech/jquery-handsontable/tree/master/dist))
 
