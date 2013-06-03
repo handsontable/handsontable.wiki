@@ -120,7 +120,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
 
   <dt>afterRender ()</dt>
-    <dd>Callback fired before Handsontable table is rendered.</dd>
+    <dd>Callback fired after Handsontable table is rendered.</dd>
 
   <dt>afterChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
     <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters:
