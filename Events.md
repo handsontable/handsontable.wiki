@@ -136,7 +136,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       <ul>
         <li><code>r</code> selection start row</li>
         <li><code>c</code> selection start column</li>
-        <li><code>r2</code> selection end column</li>
+        <li><code>r2</code> selection end row</li>
         <li><code>c2</code> selection end column</li>
       </ul>
     </dd>
@@ -149,7 +149,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       <ul>
         <li><code>r</code> selection start row</li>
         <li><code>c</code> selection start column</li>
-        <li><code>r2</code> selection end column</li>
+        <li><code>r2</code> selection end row</li>
         <li><code>c2</code> selection end column</li>
       </ul>
     </dd>
