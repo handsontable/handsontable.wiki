@@ -364,6 +364,10 @@ The table below presents some, but not all column options. Additional options ma
     execution.
     <br><small>version added: 0.9.5</small>
     </dd>
+
+  <dt>allowInvalid: Boolean (default <code>true</code>)</dt>
+    <dd>If set to true, cells will accept value that is marked as invalid by cell <code>validator</code>, with a background color automatically applied using CSS class <code>htInvalid</code>.
+<br>If set to false, cells will not accept invalid value.</dd>
     
   <dt>readOnly : Boolean (default <code>false</code>)</dt>
     <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
