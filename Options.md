@@ -358,7 +358,7 @@ The table below presents some, but not all column options. Additional options ma
     </dd>
     
   <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)
-    <br>validator RegExp string</dt>
+    <br>validator: RegExp Object</dt>
     <dd>A usually small function or regular expression that validates the input. After you determine if the
     input is valid, execute <code>callback(true)</code> or <code>callback(false)</code> to proceed with the
     execution.
