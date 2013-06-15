@@ -362,6 +362,7 @@ The table below presents some, but not all column options. Additional options ma
     <dd>A usually small function or regular expression that validates the input. After you determine if the
     input is valid, execute <code>callback(true)</code> or <code>callback(false)</code> to proceed with the
     execution.
+	<br>In function, <code>this</code> binds to cellProperties.
     <br><small>version added: 0.9.5</small>
     </dd>
 
