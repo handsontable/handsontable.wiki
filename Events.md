@@ -74,8 +74,8 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <dt>beforeRender ()</dt>
     <dd>Callback fired before Handsontable table is rendered.</dd>
 
-  <dt>beforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd>Callback fired before one or more cells is changed. Its main purpose is to validate the input. Parameters:
+   <dt>beforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
+    <dd>Callback fired before one or more cells is changed. Its main purpose is to alter changes silently before input. Parameters:
       <ul>
         <li>
           <code>changes</code> is a 2D array containing information about each of the edited cells <code>[ [row, prop, oldVal, newVal], ... ]</code>.
@@ -211,6 +211,19 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <dt>afterCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 
+  <dt>beforeValidate (<code>value: Mixed</code>, <code>row: Number</code>, <code>prop: String</code>, <code>source:
+    String</code>)
+    </dt>
+    <dd>A plugin hook executed before validator function, only if validator function is defined.
+      <br><small>version added: 0.9.5</small>
+    </dd>
+
+  <dt>afterValidate (<code>isValid: Boolean</code>, <code>value: Mixed</code>, <code>row: Number</code>,
+    <code>prop: String</code>, <code>source: String</code>)
+    </dt>
+    <dd>A plugin hook executed after validator function, only if validator function is defined. Validation result is the first parameter.
+	  <br><small>version added: 0.9.5</small>
+    </dd>           
 </dl>
 
 ## Proposed events in future versions
