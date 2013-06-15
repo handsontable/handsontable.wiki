@@ -358,14 +358,14 @@ The table below presents some, but not all column options. Additional options ma
     </dd>
     
   <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)
-    <br>validator: RegExp Object</dt>
+    <br>validator : RegExp Object</dt>
     <dd>A usually small function or regular expression that validates the input. After you determine if the
     input is valid, execute <code>callback(true)</code> or <code>callback(false)</code> to proceed with the
     execution.
     <br><small>version added: 0.9.5</small>
     </dd>
 
-  <dt>allowInvalid: Boolean (default <code>true</code>)</dt>
+  <dt>allowInvalid : Boolean (default <code>true</code>)</dt>
     <dd>If set to true, cells will accept value that is marked as invalid by cell <code>validator</code>, with a background color automatically applied using CSS class <code>htInvalid</code>.
 <br>If set to false, cells will not accept invalid value.
     <br><small>version added: 0.9.5</small></dd>
