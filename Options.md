@@ -119,8 +119,8 @@ List of options that are interpreted by `handsontable()` constructor:
   </dt>
     <dd>
       Defines the cell properties and data binding for certain columns. <strong>Notice:</strong> Using this option sets a fixed number of columns (options <code>startCols</code>, <code>minCols</code>, <code>maxCols</code> will be ignored). 
-	  <br>See <strong>Options</strong> section below for more detailed explanation
-	  <br>See <a href="http://handsontable.com/demo/datasources.html">demo/datasources.html</a> for examples
+      <br>See <strong>Options</strong> section below for more detailed explanation
+      <br>See <a href="http://handsontable.com/demo/datasources.html">demo/datasources.html</a> for examples
     </dd>
   
   <dt>
@@ -128,7 +128,7 @@ List of options that are interpreted by `handsontable()` constructor:
   </dt>
     <dd>
       Defines the cell properties for given <code>row</code>, <code>col</code>, <code>prop</code> coordinates
-	  <br>See <strong>Cells</strong> section below for more detailed explanation
+      <br>See <strong>Cells</strong> section below for more detailed explanation
     </dd>
   
   <dt>
@@ -173,7 +173,7 @@ List of options that are interpreted by `handsontable()` constructor:
   </dt>
     <dd>
       Defines if the right-click context menu should be enabled. Context menu allows to create new row or column at any place in the grid. Possible values: <code>true</code> (to enable basic options), <code>false</code> (to disable completely) or array of any available strings: <code>["row_above", "row_below", "col_left", "col_right", "remove_row", "remove_col", "undo", "redo", "sep1", "sep2", "sep3"]</code>.
-	  <br>See <a href="http://handsontable.com/demo/contextmenu.html">demo/contextmenu.html</a> for examples
+      <br>See <a href="http://handsontable.com/demo/contextmenu.html">demo/contextmenu.html</a> for examples
     </dd>
   
   <dt>
@@ -232,7 +232,7 @@ List of options that are interpreted by `handsontable()` constructor:
   </dt>
     <dd>
       Autocomplete definitions.
-	  <br>See <a href="http://handsontable.com/demo/autocomplete.html">demo/autocomplete.html</a> for examples and definitions.
+      <br>See <a href="http://handsontable.com/demo/autocomplete.html">demo/autocomplete.html</a> for examples and definitions.
     </dd>
   
   <dt>
@@ -254,8 +254,8 @@ List of options that are interpreted by `handsontable()` constructor:
   </dt>
     <dd>
       Defines paste (CTRL+V) behavior. Default value <code>"overwrite"</code> will paste clipboard value over current selection. 
-	  <br>When set to <code>"shift_down"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved down.
-	  <br>When set to <code>"shift_right"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved right.
+      <br>When set to <code>"shift_down"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved down.
+      <br>When set to <code>"shift_right"</code>, clipboard data will be pasted in place of current selection, while all selected cells are moved right.
     </dd>
   
   <dt>
@@ -341,22 +341,29 @@ The table below presents some, but not all column options. Additional options ma
 <dl>
   <dt>type : String (default <code>"text"</code>)</dt>
     <dd>Shortcut to define combination of cell renderer and editor for the column. Possible values: text, <a href="http://handsontable.com/demo/numeric.html">numeric</a>, <a href="http://handsontable.com/demo/date.html">date</a>, <a href="http://handsontable.com/demo/checkbox.html">checkbox</a>, <a href="http://handsontable.com/demo/autocomplete.html">autocomplete</a>, <a href="http://handsontable.com/demo/handsontable.html">handsontable</a>.
-	</dd>
-	
+    </dd>
+    
   <dt>renderer : String|Function (default <code>"text"</code>)</dt>
     <dd>String or rendering function. 
-	<br>String may be one of the following predefined values: autocomplete, checkbox, text, numeric.
-	<br>Function will receive the following arguments: <code>function(instance, TD, row, col, prop, value, cellProperties) {}</code>
-	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myRenderer = myRenderer</code>
-	</dd>
-	
+    <br>String may be one of the following predefined values: autocomplete, checkbox, text, numeric.
+    <br>Function will receive the following arguments: <code>function(instance, TD, row, col, prop, value, cellProperties) {}</code>
+    <br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myRenderer = myRenderer</code>
+    </dd>
+    
   <dt>editor : String|Function (default <code>"text"</code>)</dt>
     <dd>String or rendering function. 
-	<br>String may be one of the following predefined values: autocomplete, checkbox, text, date, handsontable.
-	<br>Function will receive the following arguments: <code>function(instance, td, row, col, prop, value, cellProperties) {}</code>
-	<br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myEditor = myEditor</code>
-	</dd>
-	
+    <br>String may be one of the following predefined values: autocomplete, checkbox, text, date, handsontable.
+    <br>Function will receive the following arguments: <code>function(instance, td, row, col, prop, value, cellProperties) {}</code>
+    <br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myEditor = myEditor</code>
+    </dd>
+    
+  <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)</dt>
+    <dt>validator RegExp string</dt>
+    <dd>A usually small function or regular expression that validates the input. After you determine if the
+    input is valid, execute <code>callback(true)</code> or <code>callback(false)</code> to proceed with the
+    execution.
+    </dd>
+    
   <dt>readOnly : Boolean (default <code>false</code>)</dt>
     <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
 </dl>
