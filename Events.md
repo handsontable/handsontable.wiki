@@ -113,6 +113,13 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     <dd>Callback fired before keydown event is handled. It can be used to overwrite default key bindings. Caution - in your <code>beforeKeyDown</code> handler you need to call <code>event.stopImmediatePropagation()</code> to prevent default key behavior.
 	<br><small>version added: 0.9.0</small></dd>
 
+  <dt>beforeValidate (<code>value: Mixed</code>, <code>row: Number</code>, <code>prop: String</code>, <code>source:
+    String</code>)
+    </dt>
+    <dd>A plugin hook executed before validator function, only if validator function is defined. This can be used to manipulate value of changed cell before it is applied to the validator function. <b>NOTICE:</b> this  will not affect values of changes. This will change value ONLY for validation!
+      <br><small>version added: 0.9.5</small>
+    </dd>
+
   <dt>afterInit ()</dt>
     <dd>Callback fired after Handsontable instance is initiated.</dd>
 
@@ -211,17 +218,10 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <dt>afterCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
     <dd>Callback fired if <code>copyRowsLimit</code> or <code>copyColumnsLimit</code> was reached.</dd>
 
-  <dt>beforeValidate (<code>value: Mixed</code>, <code>row: Number</code>, <code>prop: String</code>, <code>source:
-    String</code>)
-    </dt>
-    <dd>A plugin hook executed before validator function, only if validator function is defined.
-      <br><small>version added: 0.9.5</small>
-    </dd>
-
   <dt>afterValidate (<code>isValid: Boolean</code>, <code>value: Mixed</code>, <code>row: Number</code>,
     <code>prop: String</code>, <code>source: String</code>)
     </dt>
-    <dd>A plugin hook executed after validator function, only if validator function is defined. Validation result is the first parameter.
+    <dd>A plugin hook executed after validator function, only if validator function is defined. Validation result is the first parameter. This can be used to determinate if validation passed successfully or not. <b>You can cancel current change by returning false.</b>
 	  <br><small>version added: 0.9.5</small>
     </dd>           
 </dl>
