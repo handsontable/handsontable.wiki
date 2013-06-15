@@ -357,7 +357,7 @@ The table below presents some, but not all column options. Additional options ma
     <br>You can map your own function to a string like this: <code>Handsontable.cellLookup.renderer.myEditor = myEditor</code>
     </dd>
     
-  <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)</dt>
+  <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)
     <br>validator RegExp string</dt>
     <dd>A usually small function or regular expression that validates the input. After you determine if the
     input is valid, execute <code>callback(true)</code> or <code>callback(false)</code> to proceed with the
