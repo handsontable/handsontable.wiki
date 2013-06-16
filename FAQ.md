@@ -4,6 +4,17 @@
 
 Yes, currently Handsontable renders whole table after each cell edit. If you use internal scrollbars (see [Scroll demo](http://handsontable.com/demo/scroll.html)), only the visible part of the table is rendered.
 
+### Handsontable seems slow
+
+Perhaps you run default configuration, which does a lot of slow things for best compatibility. To make it faster:
+
+1. define a scrollable viewport (`height`, `width` options)
+2. define column widths (`colWidths` option)
+
+See [Options wiki page](https://github.com/warpech/jquery-handsontable/wiki/Options) for description.
+
+All grids on [Scroll demo page](http://handsontable.com/demo/scroll.html) are configured like that and they efficiently render data source of 100k rows.
+
 ### I cannot find `<TD>` element for a cell
 
 Handsontable only renders visible part of the table. If the cell is outside of the viewport, the `<TD>` element does not exist for it.
