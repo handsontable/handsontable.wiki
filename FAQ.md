@@ -45,4 +45,9 @@ To provide different number of maximum visible options, add `options : { items :
 
 <small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/242)</small>
 
+### Have you maybe more complex demo?
+
+This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/7/
+
+#### Did you not find your question here?
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
