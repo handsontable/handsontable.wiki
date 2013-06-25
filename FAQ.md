@@ -29,6 +29,13 @@ Use cell renderers for that. See [Renderer demo](http://handsontable.com/demo/re
 
 If you need to enforce cell rerendering (you shoudn't have to if you use cell renderers), then you can always use the provided [`render`](https://github.com/warpech/jquery-handsontable/wiki/Methods) method.
 
+### I get InfinityLoop when change value in other cell using before/afterChange
+
+You need to add `source` flag into your methods call.
+
+In most cases it is a last parameter passed to a method (for more info see [Methods page](https://github.com/warpech/jquery-handsontable/wiki/Methods#set-data-methods)). 
+`source` is a second parameter in `beforeChange` & `afterChange` events. You need add simple if statement, for example: `if (source === 'my_source') return;`
+
 ### Table looks malformed in IE7
 
 Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode. It may not work correctly with XHTML and Transitional doctypes.
@@ -44,14 +51,6 @@ This example shows a checkbox in the column header that switches all the cell ch
 To provide different number of maximum visible options, add `options : { items : 10 }` (or another number) to column configuration. You can even set `options : { items : Infinity }` if you wish. Last example in [Autocomplete demo page](http://handsontable.com/demo/autocomplete.html) shows this in action.
 
 <small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/242)</small>
-
-### Why I get Infinity Loop when I change values in other cell in before/afterChange
-
-You need to add `source` flag into your methods call.
-
-In most cases it is a last parameter passed to a method (for more info see [Methods page](https://github.com/warpech/jquery-handsontable/wiki/Methods#set-data-methods)). 
-`source` is a second parameter in `beforeChange` & `afterChange` events. You need add simple if statement, for example: 
-`if (source === 'my_source') return;`
 
 ### Have you maybe more complex demo
 
