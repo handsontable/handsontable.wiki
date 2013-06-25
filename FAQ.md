@@ -49,5 +49,9 @@ To provide different number of maximum visible options, add `options : { items :
 
 This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/7/
 
+### Why I get into infinity loop when I want to change values in other cells using before/afterChange
+
+You need to add `source` flag into your methods call. In most cases it is a last parameter passed to a method (for more info see [Methods page](https://github.com/warpech/jquery-handsontable/wiki/Methods#set-data-methods)). `source` is a second parameter in `beforeChange` & `afterChange` events. You need add simple if statement, for example: `if (source === 'my_source') return;`
+
 #### Did you not find your question here?
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
