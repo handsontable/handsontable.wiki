@@ -402,7 +402,7 @@ $('div#example1').handsontable({
   readOnly: true,
   columns: [
     {readOnly: false},
-    {}
+    {},
     {}
   ],
   cells: function (row, col, prop) {
