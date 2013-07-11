@@ -27,14 +27,14 @@ $('#example2').handsontable({
 });
 
 //global hook
-Handsontable.PluginHooks.addHook('afterChange', function() {
+Handsontable.PluginHooks.add('afterChange', function() {
   if(this.getSettings().myPlugin) {
     //function body - will only run in #example1
   }  
 });
 
 //local hook (has same effect as a callback)
-$('#example2').handsontable('getInstance').addHook('afterChange', function() {
+$('#example2').handsontable('getInstance').add('afterChange', function() {
   //function body - will only run in #example2
 });
 ```
