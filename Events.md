@@ -138,7 +138,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
        <b>Note:</b> for performance reasons, the <code>changes</code> array is null for <code>"loadData"</code> source.
     </dd>
 
-  <dt>afterSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
+  <dt>afterSelection (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
     <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
       <ul>
         <li><code>r</code> selection start row</li>
