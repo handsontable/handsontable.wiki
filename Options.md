@@ -444,7 +444,7 @@ The Cascading Configuration model is based on prototypal inheritance. It is much
 
 ## How to save data locally.
 
-You can save any sort of data in local storge in to preserve table state between page reloads. In order to enable data storage mechanism, `persistantState` option must be set to `true` (you can set it either during Handsontable's initialization or using the `updateSettings` method). When `persistentState` is enabled it exposes 3 hooks:
+You can save any sort of data in local storge in to preserve table state between page reloads. In order to enable data storage mechanism, `persistantState` option must be set to `true` (you can set it either during Handsontable initialization or using the `updateSettings` method). When `persistentState` is enabled it exposes 3 hooks:
 <dl>
   <dt>persistentStateSave (<code>key: String</code>, <code>value: Mixed</code>)</dt>
   <dd>Saves <code>value</code> under given <code>key</code> in browser local storage.</dd>
@@ -457,7 +457,7 @@ You can save any sort of data in local storge in to preserve table state between
 </dl>
 
 ### Why should I use `persistentState` rather than regular LocalStorage API?
-The main reason behind using `persistentState` hooks rather than regular LocalStorage API is that it ensures separation of data stored by multiple HandsonTable instances. In other words, if you have two (or more) instaces of HandsonTable on one page, data saved by one instace won't be accessible by the second instance. Those two instances can store data under the same key and no data would be overwritten.
+The main reason behind using `persistentState` hooks rather than regular LocalStorage API is that it ensures separation of data stored by multiple Handsontable instances. In other words, if you have two (or more) instances of Handsontable on one page, data saved by one instance won't be accessible by the second instance. Those two instances can store data under the same key and no data would be overwritten.
 
-**Important notice**: In order for the data separation to work properly, make sure that each instance of HandsonTable has a unique `id`.
+**Important notice**: In order for the data separation to work properly, make sure that each instance of Handsontable has a unique `id`.
  
