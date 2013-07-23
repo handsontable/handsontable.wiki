@@ -7,6 +7,7 @@ On this page:
 - [Column options](Options#column-options)
 - [Cell options](Options#cell-options)
 - [How does cascading configuration work](Options#how-does-cascading-configuration-work)
+- [How to save data localy](Options#how-to-save-data-locally)
 
 ## Constructor options
 
@@ -303,7 +304,7 @@ List of options that are interpreted by `handsontable()` constructor:
    persistentState : Boolean (default <code>false</code>)
   </dt>
     <dd>
-     Turn on saving the state of column sorting, columns positions and columns sizes in local storage.
+     Turn on saving the state of column sorting, columns positions and columns sizes in local storage. For more information see <a href="#how-to-save-data-locally">How to save data localy</a>.
     </dd>
 
   <dt>
@@ -440,3 +441,23 @@ Configuration options that are provided using second-level function `handsontabl
 ### Architecture performance
 
 The Cascading Configuration model is based on prototypal inheritance. It is much faster and memory efficient compared to the previous model that used jQuery extend. See: http://jsperf.com/extending-settings
+
+## How to save data locally.
+
+You can save any sort of data in local storge in to preserve table state between page reloads. In order to enable data storage mechanism, `persistantState` option must be set to `true` (you can set it either during Handsontable's initialization or using the `updateSettings` method). When `persistentState` is enabled it exposes 3 hooks:
+<dl>
+  <dt>persistentStateSave (<code>key: String</code>, <code>value: Mixed</code>)</dt>
+  <dd>Saves <code>value</code> under given <code>key</code> in browser local storage.</dd>
+
+  <dt>persistentStateLoad (<code>key: String</code>, <code>valuePlaceholder: Object</code>)</dt>
+  <dd>Loads <code>value</code>, saved under given <code>key</code>, form browser local storage. The loaded <code>value</code> will be saved in <code>valuePlaceholder.value</code> (this is due to specific behaviour of <code>PluginHooks.execute()</code> method). If no value have been saved under <code>key</code> <code>valuePlaceholder.value</code> will be <code>undefined</code>.</dd>
+
+  <dt>persistentStateReset (<code>key: String</code>)</dt>
+  <dd>Clears the value saved under <code>key</code>. If no <code>key</code> is given, all values associated with table will be cleared.</dd>
+</dl>
+
+### Why should I use `persistentState` rather than regular LocalStorage API?
+The main reason behind using `persistentState` hooks rather than regular LocalStorage API is that it ensures separation of data stored by multiple HandsonTable instances. In other words, if you have two (or more) instaces of HandsonTable on one page, data saved by one instace won't be accessible by the second instance. Those two instances can store data under the same key and no data would be overwritten.
+
+**Important notice**: In order for the data separation to work properly, make sure that each instance of HandsonTable has a unique `id`.
+ 
