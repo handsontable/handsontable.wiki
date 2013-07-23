@@ -299,7 +299,13 @@ List of options that are interpreted by `handsontable()` constructor:
     <dd>
       Turn on <a href="http://handsontable.com/demo/sorting.html">Column sorting</a>
     </dd>
-  
+  <dt>
+   persistentState : Boolean (default <code>false</code>)
+  </dt>
+    <dd>
+     Turn on saving the state of column sorting, columns positions and columns sizes in local storage.
+    </dd>
+
   <dt>
     currentRowClassName : String (default <code>undefined</code>)
   </dt>
