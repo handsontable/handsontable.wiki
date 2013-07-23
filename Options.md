@@ -304,7 +304,7 @@ List of options that are interpreted by `handsontable()` constructor:
    persistentState : Boolean (default <code>false</code>)
   </dt>
     <dd>
-     Turn on saving the state of column sorting, columns positions and columns sizes in local storage. For more information see <a href="#how-to-save-data-locally">How to save data localy</a>.
+     Turn on saving the state of column sorting, columns positions and columns sizes in local storage. For more information see <a href="https://github.com/warpech/jquery-handsontable/wiki/Options#how-to-save-data-locally">How to save data localy</a>.
     </dd>
 
   <dt>
