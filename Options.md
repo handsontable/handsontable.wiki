@@ -200,10 +200,10 @@ List of options that are interpreted by `handsontable()` constructor:
   
   <dt>
     enterMoves : Object (default <code>{row: 1, col: 0}</code>)
-    <br>enterMoves : Function
+    <br>enterMoves : Function(event)
   </dt>
     <dd>
-      Defines cursor move after Enter is pressed (Shift+Enter uses negative vector). Can be an object or a function that returns an object
+      Defines cursor move after <kbd>ENTER</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>ENTER</kbd> uses negative vector). Can be an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code> object received after a <kbd>ENTER</kbd> key has been pressed. This <code>event</code> object can be used to check whether user pressed <kbd>ENETR</kbd> or <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>.  
     </dd>
   
   <dt>
@@ -211,7 +211,7 @@ List of options that are interpreted by `handsontable()` constructor:
     <br>tabMoves : Function
   </dt>
     <dd>
-      Defines cursor move after Tab is pressed (Shift+Tab uses negative vector). Can be an object or a function that returns an object
+      Defines cursor move after <kbd>TAB</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>TAB</kbd> uses negative vector). Can be an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code> object received after a <kbd>TAB</kbd> key has been pressed. This <code>event</code> object can be used to check whether user pressed <kbd>TAB</kbd> or <kbd>SHIFT</kbd> + <kbd>TAB</kbd>.
     </dd>
   
   <dt>
