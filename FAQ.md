@@ -52,6 +52,19 @@ To provide different number of maximum visible options, add `options : { items :
 
 <small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/242)</small>
 
+### How to truncate text of cell
+
+Why just don't use CSS?
+```css
+  .handsontable table th, .handsontable table td {
+     overflow: hidden;
+     text-overflow: ellipsis;
+     white-space: nowrap;
+  }
+```
+
+But this will work only when you have specified `colWidths` options or if you define `width / max-width` in your CSS for table cell (add it to code above).
+
 ### Have you maybe more complex demo
 
 This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/7/
