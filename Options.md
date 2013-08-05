@@ -112,7 +112,7 @@ List of options that are interpreted by `handsontable()` constructor:
     colWidths : Array (default <code>[50, ..]</code>)
   </dt>
     <dd>
-      Defines if the column widths in pixels (array of numbers)
+      Defines column widths in pixels (array of numbers)
     </dd>
   
   <dt>
