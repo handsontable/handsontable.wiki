@@ -91,6 +91,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
     </dd>
 
+    <dt>beforeColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
+    <dd>Callback fired before sorting the table.</dd>
+
   <dt>beforeGet (<code>var: Object</code>)</dt>
     <dd>Callback fired before getting single value from the data source array.</dd>
 
@@ -137,6 +140,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
        <b>Note:</b> for performance reasons, the <code>changes</code> array is null for <code>"loadData"</code> source.
     </dd>
+
+    <dt>afterColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
+    <dd>Callback fired after sorting the table.</dd>
 
   <dt>afterSelection (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
     <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
