@@ -200,3 +200,17 @@ This is the list of available public methods, grouped by their functionality:
   <dt>redo ()</dt>
     <dd>Redo edit (used to reverse an undo)</dd>
 </dl>
+
+### Plugin specific methods
+
+<dl>
+  <dt>sort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
+    <dd>Sorts table content by cell values in given <code>column</code>, using <code>order</code>. <code>column</code> is a zero-based column index. Order of sorting can be either ascending (<code>order</code> = <code>true</code>) or descending (<code>order</code> = <code>false</code>).
+
+<p>
+<strong>Note</strong>: This method is only available when <code>coulmnSorting</code> plugin is enabled. See <a href="http://handsontable.com/demo/sorting.html">column sorting demo</a> for details. 
+</p>
+
+</dd>
+
+</dl>
