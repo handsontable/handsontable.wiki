@@ -146,22 +146,25 @@ This is the list of available public methods, grouped by their functionality:
 
 <dl>
   <dt>countRows ()</dt>
-    <dd>Return total number of rows in the grid</dd>
+    <dd>Returns total number of rows in the grid</dd>
 
   <dt>countCols ()</dt>
-    <dd>Return total number of columns in the grid</dd>
+    <dd>Returns total number of columns in the grid</dd>
+  
+  <dt>colToProp (<code>column: Number</code>)</dt>
+    <dd>Returns property name that corresponds with the given column index</dd>
 
   <dt>rowOffset ()</dt>
-    <dd>Return index of first visible row</dd>
+    <dd>Returns index of first visible row</dd>
 
   <dt>colOffset ()</dt>
-    <dd>Return index of first visible column</dd>
+    <dd>Returns index of first visible column</dd>
 
   <dt>countVisibleRows ()</dt>
-    <dd>Return number of visible rows</dd>
+    <dd>Returns number of visible rows</dd>
 
   <dt>countVisibleCols ()</dt>
-    <dd>Return number of visible columns</dd>
+    <dd>Returns number of visible columns</dd>
 
   <dt>countEmptyRows (<code>ending: Boolean (Optional)</code>)</dt>
     <dd>Returns number of empty rows. If the optional <code>ending</code> parameter is true, returns number of empty rows at the bottom of the table</dd>
@@ -170,17 +173,22 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Returns number of empty columns. If the optional <code>ending</code> parameter is true, returns number of empty columns at right hand edge of the table</dd>
 
   <dt>isEmptyRow (<code>row: Number</code>)</dt>
-    <dd>Return true if the row at the given index is empty, false otherwise</dd>
+    <dd>Returns true if the row at the given index is empty, false otherwise</dd>
 
   <dt>isEmptyCol (<code>col: Number</code>)</dt>
-    <dd>Return true if the column at the given index is empty, false otherwise</dd>
+    <dd>Returns true if the column at the given index is empty, false otherwise</dd>
 
   <dt>getRowHeader (<code>row: Number</code>)</dt>
-    <dd>Return array of row headers (if they are enabled). If param <code>row</code> given, return header at given row as string</dd>
+    <dd>Returns array of row headers (if they are enabled). If param <code>row</code> given, return header at given row as string</dd>
 
   <dt>getColHeader (<code>col: Number</code>)</dt>
-    <dd>Return array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
+    <dd>Returns array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
+
+  <dt>propToCol (<code>property: String</code>)</dt>
+    <dd>Returns column index that corresponds with the given property</dd>
+
 </dl>
+
 
 ### Undo/redo methods
 
