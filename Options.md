@@ -110,9 +110,12 @@ List of options that are interpreted by `handsontable()` constructor:
   
   <dt>
     colWidths : Array (default <code>[50, ..]</code>)
+    <br>colWidths : Function (index)
+    <br>colWidths : Number
+    <br>colWidths : String
   </dt>
     <dd>
-      Defines column widths in pixels (array of numbers)
+      Defines column widths in pixels. Accepts number, string (that will be converted to number), array of numbers (if you want to define column width separately for each column) or a function (if you want to set column width dynamically on each render)
     </dd>
   
   <dt>
