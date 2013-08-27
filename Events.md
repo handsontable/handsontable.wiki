@@ -198,12 +198,27 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
         <li><code>index</code> represents the index of newly created column in the data source array.</li>
       </ul>
     </dd>
+      <dt>beforeRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+    <dd>Callback is fired when one or more rows are about to be removed. Parameters:
+      <ul>
+        <li><code>index</code> is an index of starter row.</li>
+        <li><code>amount</code> is an anount of rows to be removed.</li>
+      </ul>
+    </dd>
 
   <dt>afterRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when one or more rows are removed. Parameters:
       <ul>
         <li><code>index</code> is an index of starter row.</li>
         <li><code>amount</code> is an anount of removed rows.</li>
+      </ul>
+    </dd>
+
+    <dt>beforeRemoveCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
+    <dd>Callback is fired when one or more columns are about to be removed. Parameters:
+      <ul>
+        <li><code>index</code> is an index of starter column.</li>
+        <li><code>amount</code> is an anount of columns to be removed.</li>
       </ul>
     </dd>
 
