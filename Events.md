@@ -185,17 +185,19 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <dt>afterDestroy ()</dt>
    <dd>Callback fired after destroing Handsontable instance.</dd>
   
-  <dt>afterCreateRow (<code>index: Number</code>)</dt>
+  <dt>afterCreateRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when a new row is created. 
       <ul>
-        <li><code>index</code> represents the index of newly created row in the data source array.</li>
+        <li><code>index</code> represents the index of first newly created row in the data source array.</li>
+        <li><code>amount</code> number of newly created rows in the data source array.</li>
       </ul>
     </dd>
 
-  <dt>afterCreateCol (<code>index: Number</code>)</dt>
+  <dt>afterCreateCol (<code>index: Number</code>, <code>amount: Number</code>)</dt>
     <dd>Callback is fired when a new column is created. 
       <ul>
-        <li><code>index</code> represents the index of newly created column in the data source array.</li>
+        <li><code>index</code> represents the index of first newly created column in the data source array.</li>
+        <li><code>amount</code> number of newly created columns in the data source array.</li>
       </ul>
     </dd>
       <dt>beforeRemoveRow (<code>index: Number</code>, <code>amount: Number</code>)</dt>
