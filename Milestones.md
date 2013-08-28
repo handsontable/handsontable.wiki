@@ -2,6 +2,7 @@ From version 0.8.15+, we plan to release minor version biweekly (<strong>Tuesday
 
 Plans for **1.0**:
 
+- bugfixes *(of course)*
 - performance improvement
 - easier API for creating custom editors
 - possibility to use single page scrollbar with virtually rendered table
@@ -9,10 +10,9 @@ Plans for **1.0**:
 - jQuery no longer required as dependency (though still possible to use as jQuery plugin)
 - replace Bootstrap Typeahead with Handsontable in Handsontable for `autocomplete` field
 
-Plans for future versions:
+Plans for **future** versions:
 
-- bugfixes *(of course)*
-- integrate formula support (http://stoic.com/formula)
+- integrate formula support through a plugin (http://stoic.com/formula)
 - merged cells
 
 **Your comments and contributions are very welcome.** Contact us via the [Issues](https://github.com/warpech/jquery-handsontable/issues) board, email or Twitter ([@handsontable](http://twitter.com/handsontable)).
