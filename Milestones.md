@@ -1,6 +1,6 @@
 From version 0.8.15+, we plan to release minor version biweekly (<strong>Tuesdays</strong> and **Fridays**). But don't take this too literally. We will see what future brings.
 
-Plans for *1.0*:
+Plans for **1.0**:
 
 - performance improvement
 - easier API for creating custom editors
