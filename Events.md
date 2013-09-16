@@ -43,25 +43,25 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
 <dl>
   <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterSelection</code></dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelection</code></dd>
 
   <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterSelectionByProp</code></dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionByProp</code></dd>
 
   <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterSelectionEnd</code></dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEnd</code></dd>
 
   <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterSelectionEndByProp</code></dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEndByProp</code></dd>
 
   <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>beforeChange</code></dd>
+    <dd><b>Deprecated!</b> Now event is called <code>beforeChange</code></dd>
 
   <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterChange</code>.</dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterChange</code>.</dd>
 
   <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
-    <dd><b>Depracated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
+    <dd><b>Deprecated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
 </dl>
 
 ## Events available in 0.9
