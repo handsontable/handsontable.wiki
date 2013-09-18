@@ -94,18 +94,11 @@ List of options that are interpreted by `handsontable()` constructor:
   
   <dt>
     rowHeaders : Boolean (default <code>false</code>)
-    <br>rowHeaders : Array
+    <br>rowHeaders : Array <code>[1, 2, 3, ...]</code>
+    <br>rowHeaders : Function <code>function(index) { return ... }</code>
   </dt>
     <dd>
-      Defines if the row headers (1, 2, 3, ...) should be displayed. You can just set it to <code>true</code> or specify custom a array <code>["First", "Second", "Third", ...]</code>
-    </dd>
-  
-  <dt>
-    colHeaders : Boolean (default <code>false</code>)
-    <br>colHeaders : Array
-  </dt>
-    <dd>
-      Defines if the column headers (A, B, C, ...) should be displayed. You can just set it to <code>true</code> or specify custom a array <code>["First Name", "Last Name", "Address", ...]</code>
+      Setting <code>true</code> or <code>false</code> will enable or disable the default column headers (A, B, C). You can also define an array <code>['One', 'Two', 'Three', ...]</code> or a function to define the headers. If a function is set the index of the column is passed as a parameter.
     </dd>
   
   <dt>
