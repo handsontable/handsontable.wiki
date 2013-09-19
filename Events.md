@@ -71,8 +71,12 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       <b>Note:</b> this can be set only by global PluginHooks instance.
     </dd>
 
-  <dt>beforeRender ()</dt>
-    <dd>Callback fired before Handsontable table is rendered.</dd>
+  <dt>beforeRender (<code>isForced: Boolean</code>)</dt>
+    <dd>Callback fired before Handsontable table is rendered. Parameters:
+      <ul>
+        <li><code>isForced</code> is <code>true</code> if rendering was triggered by a change of settings or data; or <code>false</code> if rendering was triggered by scrolling or moving selection.</li>
+      </ul>
+    </dd>
 
    <dt>beforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
     <dd>Callback fired before one or more cells is changed. Its main purpose is to alter changes silently before input. Parameters:
@@ -129,8 +133,12 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <dt>afterLoadData ()</dt>
     <dd>Callback fired after new data is loaded (by <code>loadData</code> method) into the data source array.</dd>
 
-  <dt>afterRender ()</dt>
-    <dd>Callback fired after Handsontable table is rendered.</dd>
+  <dt>afterRender (<code>isForced: Boolean</code>)</dt>
+    <dd>Callback fired after Handsontable table is rendered. Parameters:
+      <ul>
+        <li><code>isForced</code> is <code>true</code> if rendering was triggered by a change of settings or data; or <code>false</code> if rendering was triggered by scrolling or moving selection.</li>
+      </ul>
+    </dd>
 
   <dt>afterChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
     <dd>Callback fired after one or more cells is changed. Its main use case is to save the input. Parameters:
