@@ -98,6 +98,15 @@ List of options that are interpreted by `handsontable()` constructor:
     <br>rowHeaders : Function <code>function(index) { return ... }</code>
   </dt>
     <dd>
+      Setting <code>true</code> or <code>false</code> will enable or disable the default row headers (1, 2, 3). You can also define an array <code>['One', 'Two', 'Three', ...]</code> or a function to define the headers. If a function is set the index of the rowis passed as a parameter.
+    </dd>
+
+  <dt>
+    colHeaders: Boolean (default <code>false</code>)
+    <br>colHeaders : Array <code>[A, B, C, ...]</code>
+    <br>colHeaders : Function <code>function(index) { return ... }</code>
+  </dt>
+    <dd>
       Setting <code>true</code> or <code>false</code> will enable or disable the default column headers (A, B, C). You can also define an array <code>['One', 'Two', 'Three', ...]</code> or a function to define the headers. If a function is set the index of the column is passed as a parameter.
     </dd>
   
