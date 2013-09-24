@@ -118,17 +118,15 @@ Calls `open()` method internally.
 
 Returns: `undefined`
 
-#### finishEditing(revertToOriginal: 'Boolean' *[optional]*, ctrlDown: `Boolean` *[optional]* )
+#### finishEditing(revertToOriginal: 'Boolean' *[optional]*, ctrlDown: `Boolean` *[optional]*, callback: `Function`)
 Tries to finish cell edition. Calls `saveValue()` and `discardEditor()` internally.
 If `revertToOriginal` is set to `true` cell value is being set to its original value (from before the edition).
 `ctrlDown` value is passed to `saveValue()` as the second argument.
 
-Returns: `jQuery Promise` - if new value is valid or `allowInvalid` property is set to true the promise is *resolved*,
-otherwise the promise is *rejected*.
+Callback function contains a boolean parameter - if new value is valid or `allowInvalid` parameter is `true`,
+otherwise the parameter is `false`.
 
-For more information about jQuery Promises see [jQuerry deffered object documentation](http://api.jquery.com/category/deferred-object/)
-
-#### discardEditor(deferred: `jQuery Deferred`, validationResult: `Boolean`)
+#### discardEditor(validationResult: `Boolean`)
 Called when cell validation ends. If new value is saved successfully (`validationResult` is set to `true` or `allowInvalid` property is `true`)
 it calls `close()` method, otherwise calls `focus()` method and keeps editor opened.
 
