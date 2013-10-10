@@ -22,8 +22,8 @@ behaviour of `Handsontable.EditorManager`, more on that later.
 
 * selecting proper editor for an active cell
 * preparing editor to be displayed
-* displaying editor (based on user behaviour)
-* closing editor (based on user behaviour).
+* displaying editor (based on user behavior)
+* closing editor (based on user behavior).
 
 We will discuss each of those tasks in detail.
 
