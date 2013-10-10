@@ -37,7 +37,7 @@ individually. For more details see [How cascading configuration works](https://g
 The value of `editor` property can be either a string representing an editor (such as 'text', 'autocomplete', 'checkbox' etc.),
 or an editor class. `EditorManager` will then get an instance of editor class and the first very important thing to remember is:
 **there is always one instance of certain editor class in a single table**, in other words each editor class object
- **is a singleton** within a single table, which means that it's constructor will be invoked only once per table.
+ **is a singleton** within a single table, which means that its constructor will be invoked only once per table.
  If you have 3 tables on a page, each table will have its own instance of editor class.
  This has some important implications that you have to consider creating your own editor.
 
