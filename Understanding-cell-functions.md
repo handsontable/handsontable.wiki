@@ -51,3 +51,51 @@ Contrary to `renderer` and `editor` functions, the `validator` function doesn't 
 
 
 ## Cell type
+As we mentioned before, there are 3 functions associated with every table cell: `renderer`, `editor` and (optionally) `validator`. Most of the time, those function are strongly connected to each other. For example if you want to store a date in a cell, you will most likely use a renderer which will display the date using appropriate formatting (`dd/mm/yyy`, `yyy-mm-dd` etc.). You will also use an editor, which will display a calendar instead of the default text input, so user could easily pick the right date. Finally, you might want to check if the value entered by a user is valid.
+
+Manually defining those functions for cells or columns would be tedious, so to simplify the configuration, Handsontable introduced *cell types*.
+
+Cell type is represented by a string i.e. `"text"`, `"numeric"`, `"date"`. Each string is internally mapped to functions associated with this type. For example `"numeric"` type is associated with functions:
+* `Handsontable.NumericRenderer`
+* `Handsontable.editors.TextEditor`
+* `Handsontable.NumericValidator`
+
+so instead of writing
+```javascript
+$('#container').handsontable({
+  columns: [
+    {
+      renderer: Handsontable.NumericRenderer,
+      editor: Handsontable.editors.TextEditor,
+      validator: Handsontable.NumericValidator
+    }
+  ]
+})
+```
+you can simply write
+```javascript
+$('#container').handsontable({
+  columns: [
+    {
+      type: 'numeric'
+    }
+  ]
+})
+```
+When Handsontable encounters a cell with `type` option defined, it checks to which cell functions this type refers and use them.
+
+###Native types
+Handsontable comes with 9 types:
+* `text`
+* `numeric`
+* `date`
+* `checkbox`
+* `password`
+* `select`
+* `dropdown`
+* `autocomplete`
+* `handsontable` 
+
+`text` cell type is the default type.
+
+###Precedence 
