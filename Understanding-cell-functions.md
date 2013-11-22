@@ -42,7 +42,7 @@ Cell renderers are called separately for every displayed cell, during every tabl
 //TODO: write about cellProperty.rendererTemplate
   
 ## Editor
-Cell editors are the most complex cell functions. Cell editor function should be constructor function. We prepared a [[separate page|Custom-cell-editor]] explaining how cell edit works and how to write your own cell editor.
+Cell editors are the most complex cell functions. We have prepared a [[separate page|Custom-cell-editor]] explaining how cell edit works and how to write your own cell editor.
 
 ## Validator
 ## Cell type
