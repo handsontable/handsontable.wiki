@@ -182,9 +182,9 @@ cellProperties.editor;    //undefined
 cellProperties.validator; //undefined
 cellProperties.type;      //"numeric"
 ```
-To the actual cell function use *cell function getter*:
+To get the actual cell function use appropriate *cell function getter*:
 * `getCellRenderer(row, col)`
 * `getCellEditor(row, col)`
 * `getCellValidator(row, col)`
-Those function will always return an appropriate value, regardless of whether cell functions has been defined directly or using cell type.
+Those functions will always return an appropriate value, regardless of whether cell functions have been defined directly or using a cell type.
 
