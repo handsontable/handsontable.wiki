@@ -6,6 +6,41 @@ With every cell in the Handsontable there are 3 associated functions:
 Each of those functions is responsible for a different cell behavior. You can define them separately or use a *cell type* to define all three at once. We will now discuss the purpose of the aforementioned functions in details. 
 
 ## Renderer
+Handsontable does not display the values stored in the datasource directly. Instead, every time a value from data source needs to be displayed in a table cell, it is passed to the cell `renderer` function together with the table cell object of type `HTMLTableCellElement` (DOM node) and a few other useful information.
+
+`Renderer` is expected to format the passed value and place it as a content of the cell object. `Renderer` can also alter the cell class list, i.e. it can add a `htInvalid` class to let the user know, that the displayed value is invalid. 
+
+### Native cell renderers
+Handsontable comes with 5 predefined renderers that you can extend, when writing your own renderers. 
+* `TextRenderer`
+* `NumericRenderer`
+* `AutocompleteRenderer`
+* `CheckboxRenderer`
+* `PasswordRenderer`
+
+`TextRenderer` is the default renderer for all cells. If you write your own renderer, you will most likely want run this renderer at some point, as it handles things like marking cell as *read only* or *invalid*, however calling `TextRenderer` is not obligatory.
+
+### Adding event listeners in cell renderer function
+If you are writing an advanced cell renderer and you want to add some custom behavior after a certain user action (i.e. after user hover a mouse pointer over a cell) you might be tempted to add an event listener directly to table cell node passed as an argument to the `renderer` function. Unfortunately, this will almost always cause you trouble and you will end up with either performance issues or having the listeners attached to the wrong cell.
+
+This is because Handsontable:
+* calls `renderer` functions multiple times per cell - this can lead to having multiple copies of the same event listener attached to a cell
+* reuses table cell nodes during table scrolling and adding/removing new rows/columns - this can lead to having event listeners attached to the wrong cell
+
+Before deciding to attach an event listener in cell renderer make sure, that there is no [Handsontable event](https://github.com/warpech/jquery-handsontable/wiki/Events) that suits your needs. Using *Handsontable events* system is the safest way to respond to user actions.
+
+If you did't find a suitable *Handsontable event* put the cell content into a wrapping `<div>`, attach the event listener to the wrapper and then put it into the table cell.
+
+//TODO: example 
+
+
+### Performance
+Cell renderers are called separately for every displayed cell, during every table render. Table can be rendered multiple times during its lifetime (after table scroll, after table sorting, after cell edit etc.), therefore you should keep your `renderer` functions as simple and fast as possible or you might experience a performance drop, especially when dealing with large sets of data.
+
+
+### Renerer templates
+//TODO: write about cellProperty.rendererTemplate
+  
 ## Editor
 ## Validator
 ## Cell type
