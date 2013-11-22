@@ -134,7 +134,7 @@ $('#container').handsontable({
   ]
 })
 ```
-We take advantage of the [cascade configuration](https://github.com/warpech/jquery-handsontable/wiki/Options#how-does-cascading-configuration-work) we define a table with two columns, with `validator` set to `customValidator` function. However, we set `type` of the first column to `password`. `Password` cell type does not define a validator function:
+We take advantage of the [cascade configuration](https://github.com/warpech/jquery-handsontable/wiki/Options#how-does-cascading-configuration-work) and define a table with two columns, with `validator` set to `customValidator` function. We also set `type` of the first column to `password`. `Password` cell type does not define a validator function:
 ```javascript
 renderer: Handsontable.PasswordRenderer,
 editor: Handsontable.editors.PasswordEditor,
