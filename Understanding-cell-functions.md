@@ -99,3 +99,26 @@ Handsontable comes with 9 types:
 `text` cell type is the default type.
 
 ###Precedence 
+It is possible to define the `type` option together with options such as `renderer`, `editor` or `validator`. Lets look at this example:
+```javascript
+$('#container').handsontable({
+  columns: [
+    {
+      type: 'numeric',
+      validator: customValidator //validator function defined elsewhere
+    }
+  ]
+})
+```
+We defined the `type` for all cells in a column to be `numeric`. Besides that, we also defined a validator function directly. In Handsontable cell functions defined directly always take precedence over functions associated with cell type, so the above configuration is equivalent to:
+```javascript
+$('#container').handsontable({
+  columns: [
+    {
+      renderer: Handsontable.NumericRenderer,
+      editor: Handsontable.editors.TextEditor,
+      validator: customValidator
+    }
+  ]
+})
+```
