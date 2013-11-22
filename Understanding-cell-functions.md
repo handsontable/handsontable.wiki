@@ -157,3 +157,34 @@ $('#container').handsontable({
   ]
 })
 ```
+
+##Cell functions getters
+If, for some reason, you have to get the `renderer`, `editor` or `validator` function of specific cell you can use standard `getCellMeta(row, col)` method to get all properties of particular cell and then refer to cell functions like so:
+```javascript
+var cellProperties = $('#container').handsontable('getCellMeta', 0, 0) //get cell properties for cell [0, 0]
+cellProperties.renderer;  //get cell renderer
+cellProperties.editor;    //get cell editor
+cellProperties.validator; //get cell validator
+```
+However, you have to remember that `getCellMeta()` return cell properties "as they are", which means that if you use cell type to set cell functions, instead of defining functions directly those cell functions will be `undefined`:
+```javascript
+$('#container').handsontable({
+  columns: [
+    {
+      type: 'numeric'
+    }
+  ]
+});
+
+var cellProperties = $('#container').handsontable('getCellMeta', 0, 0) //get cell properties for cell [0, 0]
+cellProperties.renderer;  //undefined
+cellProperties.editor;    //undefined
+cellProperties.validator; //undefined
+cellProperties.type;      //"numeric"
+```
+To the actual cell function use *cell function getter*:
+* `getCellRenderer(row, col)`
+* `getCellEditor(row, col)`
+* `getCellValidator(row, col)`
+Those function will always return an appropriate value, regardless of whether cell functions has been defined directly or using cell type.
+
