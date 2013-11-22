@@ -110,13 +110,48 @@ $('#container').handsontable({
   ]
 })
 ```
-We defined the `type` for all cells in a column to be `numeric`. Besides that, we also defined a validator function directly. In Handsontable cell functions defined directly always take precedence over functions associated with cell type, so the above configuration is equivalent to:
+We defined the `type` for all cells in a column to be `numeric`. Besides that, we also defined a validator function directly. In Handsontable, cell functions defined directly always take precedence over functions associated with cell type, so the above configuration is equivalent to:
 ```javascript
 $('#container').handsontable({
   columns: [
     {
       renderer: Handsontable.NumericRenderer,
       editor: Handsontable.editors.TextEditor,
+      validator: customValidator
+    }
+  ]
+})
+```
+There is one more case you can define the configuration using types:
+```javascript
+$('#container').handsontable({
+  validator: customValidator, //validator function defined elsewhere
+  columns: [
+    {
+      type: 'password'
+    },
+    {}
+  ]
+})
+```
+We take advantage of the [cascade configuration](https://github.com/warpech/jquery-handsontable/wiki/Options#how-does-cascading-configuration-work) we define a table with two columns, with `validator` set to `customValidator` function. However, we set `type` of the first column to `password`. `Password` cell type does not define a validator function:
+```javascript
+renderer: Handsontable.PasswordRenderer,
+editor: Handsontable.editors.PasswordEditor,
+validator: undefined
+```
+Because ```type: 'password'``` is a more specific configuration for the cells in the first column, than the ```validator: customValidator```, cell functions associated with the `password` type takes precedence over the functions defined on the higher level of configuration. Therefore, the equivalent configuration is:
+```javascript
+$('#container').handsontable({
+  columns: [
+   {
+      renderer: Handsontable.PasswordRenderer,
+      editor: Handsontable.editors.PasswordEditor,
+      validator: undefined
+    }
+    {
+      renderer: Handsontable.TextRenderer,    //text cell type is the default one
+      editor: Handsontable.editors.TextEditor,//text cell type is the default one
       validator: customValidator
     }
   ]
