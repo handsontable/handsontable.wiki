@@ -186,5 +186,6 @@ To get the actual cell function use appropriate *cell function getter*:
 * `getCellRenderer(row, col)`
 * `getCellEditor(row, col)`
 * `getCellValidator(row, col)`
+
 Those functions will always return an appropriate value, regardless of whether cell functions have been defined directly or using a cell type.
 
