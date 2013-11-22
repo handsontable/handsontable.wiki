@@ -122,7 +122,7 @@ $('#container').handsontable({
   ]
 })
 ```
-There is one more case you can define the configuration using types:
+There is one more way you can define the configuration using types:
 ```javascript
 $('#container').handsontable({
   validator: customValidator, //validator function defined elsewhere
