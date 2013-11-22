@@ -3,7 +3,7 @@ With every cell in the Handsontable there are 3 associated functions:
 * editor
 * validator
 
-Each of those functions is responsible for a different cell behavior. You can define them separately or use a *cell type* to define all three at once. We will now discuss the purpose of the aforementioned functions in details. 
+Each of those functions is responsible for a different cell behavior. You can define them separately or use a [cell type](#cell-type) to define all three at once. We will now discuss the purpose of the aforementioned functions in details. 
 
 ## Renderer
 Handsontable does not display the values stored in the datasource directly. Instead, every time a value from data source needs to be displayed in a table cell, it is passed to the cell `renderer` function together with the table cell object of type `HTMLTableCellElement` (DOM node) and a few other useful information.
