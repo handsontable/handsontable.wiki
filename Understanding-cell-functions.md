@@ -45,4 +45,9 @@ Cell renderers are called separately for every displayed cell, during every tabl
 Cell editors are the most complex cell functions. We have prepared a [[separate page|Custom-cell-editor]] explaining how cell edit works and how to write your own cell editor.
 
 ## Validator
+Cell validator can be either a function or a regular expression. A cell is considered valid, when the validator function calls a `callback` (passed as one of the `validator` arguments) with `true` or the validation regex [test()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test) method returns `true`. Because the validity of a value is determined only by the argument that is passed to `callback`, `validator` function can be synchronous or asynchronous.
+
+Contrary to `renderer` and `editor` functions, the `validator` function doesn't have to be defined for each cell. If the `validator` function is not defined, then a cell value is always valid.
+
+
 ## Cell type
