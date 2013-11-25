@@ -177,24 +177,23 @@ during editor's lifecycle. The most common operation is creating HTML structure 
 
 Method does not need to return any value.
 
-#### val(newValue: 'Mixed' *[optional]* )
-If invoked without any arguments, method should act like a getter, returning the current editor value, that is value that
-should be saved as a new cell value.
+#### getValue()
+Method should act return the current editor value, that is value that should be saved as a new cell value.
 
-If invoked with `newValue` argument, method should act like a setter and set editor value to `newValue`.
-When acting like setter, method does not need to return any value.
+#### setValue(newValue: 'Mixed')
+Method should set editor value to `newValue`.
 
 **Example**
 Let's say we are implementing a DateEditor, which helps selecting date, by displaying a calendar.
-`val()` method could work like so:
+`getValue()` and `setValue()` method could work like so:
 
 ```javascript
-CalendarEditor.prototype.val = function(newValue){
-    if(typeof newValue == 'undefined'){
-      return calendar.getDate(); //returns currently selected date, for example "2013/09/15"
-    } else {
-      calendar.highlightDate(newValue); //highlights given date on calendar
-    }
+CalendarEditor.prototype.getValue = function(){
+  return calendar.getDate(); //returns currently selected date, for example "2013/09/15"
+}
+
+CalendarEditor.prototype.setValue = function(newValue){
+  calendar.highlightDate(newValue); //highlights given date on calendar
 }
 ```
 #### open()
@@ -338,7 +337,8 @@ Things to do:
 1. Add function creating `<select>` input and attaching to DOM.
 1. Add function that populate `<select>` with options array passed in cell properties.
 1. Implement methods:
-    * `val()`
+    * `getValue()`
+    * `setValue()`
     * `open()`
     * `close()`
     * `focus()`
@@ -496,14 +496,12 @@ Most of the work is done. Now we just need to implement all the editor specific 
 so those methods will be only few lines of code.
 
 ```javascript
-SelectEditor.prototype.val = function (value) {
-     if ( typeof value == 'undefined' ) {
-       //if invoked without arguments, act like getter
-       return this.select.val();
-     } else {
-       // otherwise act like setter
-       this.select.val(value);
-     }
+SelectEditor.prototype.getValue = function () {
+   return this.select.val();
+};
+
+SelectEditor.prototype.setValue = function (value) {
+   this.select.val(value);
 };
 
 SelectEditor.prototype.open = function () {
@@ -526,7 +524,7 @@ SelectEditor.prototype.close = function () {
 
 ```
 
-The implementations of `val()` and `close()` are self-explanatory, but `open()` requires a few words of comment. First of all,
+The implementations of `getValue()`, `setValue()` and `close()` are self-explanatory, but `open()` requires a few words of comment. First of all,
 the implementation assumes that code responsible for populating the list with options is placed in `prepare()`. Secondly, before
  displaying the list, we sets its `height` and `min-width` so that it matches the size of corresponding cell.
  It's an optional step, but without it the editor will have different sizes depending on the browser. Probably a good idea
