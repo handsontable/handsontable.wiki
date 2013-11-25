@@ -1,4 +1,3 @@
-# Handsontable Editors
 Handsontable separates the process of displaying the cell value from the process of changing the value.
 Renderers are responsible for presenting the data and Editors helps altering it. As render has only one simple task:
 *get actual value of the cell and return its representation as a HTML code* they can be a single function.
