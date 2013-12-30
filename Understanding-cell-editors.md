@@ -781,5 +781,5 @@ Handsontable.editors.CustomEditor = CustomEditor;
 //Register alias
 Handsontable.editors.registerEditor('theBestEditor', CustomEditor);
 
-}(Handsontable);
+})(Handsontable);
 ```
