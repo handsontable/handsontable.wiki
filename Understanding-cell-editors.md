@@ -711,7 +711,7 @@ var CustomEditor = Handsontable.editors.BaseEditor.prototype.extend();
 
 //...rest of the editor code
 
-}(Handsontable);
+})(Handsontable);
 ```
 
 Passing `Handsontable` namespace as argument is optional (as it is defined globally), but it's a good practice to use as
@@ -732,7 +732,7 @@ var CustomEditor = Handsontable.editors.BaseEditor.prototype.extend();
 //And at the end
 Handsontable.editors.CustomEditor = CustomEditor;
 
-}(Handsontable);
+})(Handsontable);
 ```
 
 From now on, you can use `CustomEditor` like so:
