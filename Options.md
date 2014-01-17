@@ -385,6 +385,10 @@ The table below presents some, but not all column options. Additional options ma
     
   <dt>readOnly : Boolean (default <code>false</code>)</dt>
     <dd>Make cell <a href="http://handsontable.com/demo/readonly.html">read only</a>.</dd>
+    
+  <dt>copyable : Boolean (default <code>true</code>)</dt>
+    <dd>Make cell copyable (pressing CTRL+C on your keyboard moves its value to system clipboard).
+<br>Note: this setting is `false` by default for cell with type `password`.</dd>
 </dl>
  
 ## Cell options
