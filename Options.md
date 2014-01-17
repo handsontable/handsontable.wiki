@@ -388,7 +388,8 @@ The table below presents some, but not all column options. Additional options ma
     
   <dt>copyable : Boolean (default <code>true</code>)</dt>
     <dd>Make cell copyable (pressing CTRL+C on your keyboard moves its value to system clipboard).
-<br>Note: this setting is `false` by default for cell with type `password`.</dd>
+<br>Note: this setting is <code>false</code> by default for cells with type <code>password</code>.
+    <br><small>version added: 0.10.2</small></dd>
 </dl>
  
 ## Cell options
