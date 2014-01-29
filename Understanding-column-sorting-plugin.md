@@ -66,5 +66,25 @@ function isSorted(hotInstance){
 ```
 
 ### How to sort a table
+There are 3 ways you can sort a table:
+* using `columnSorting` property
+* by clicking on the table header
+* invoking the `sort()` method
 
-### Triggering sorting programicaly 
+The first possibility has been discussed in <a href="#how-to-enable-the-plugin">How to enable the plugin</a> section.
+
+The second option is probably the most popular one. If the plugin is enabled, clicking on column header causes table to be sorted by the corresponding values in ascending order. As usual, if you click the header again, the order will switch to descending.
+
+The last recommended way of sorting the table is using the `sort()` method. When `columnSorting` plugin is enabled, it exposes a new method in Handsontable instance, called `sort()`. The method accepts 2 arguments: `column` and `order`. 
+* `column : Number` - argument is the index of column, by which you want to sorter the table. This argument is required.
+* `order: Boolean` - defines the order of sorting (`true` for ascending, `false` for descending). This arguments is optional. If it's not specified, the default order is ascending.
+
+Example:
+```javascript
+var hot = $('#example').handsontable('getInstance');
+
+if (hot.sortingEnabled) {
+  hot.sort(0, false); //will sort table using values from the first column in descending order
+}
+
+```
