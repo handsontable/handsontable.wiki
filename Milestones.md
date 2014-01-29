@@ -1,6 +1,6 @@
-Patch versions (e.g. 0.10.1) about every 2 weeks. 
-Minor versions (e.g. 0.10) are released every few months.
-Major version (e.g. 1.0) has not been released yet. But the software can (and is) used in production, of you feel it satisties your needs.
+Patch versions (e.g. 0.10.1) about every 2 weeks.  
+Minor versions (e.g. 0.10) are released every few months.  
+Major version (e.g. 1.0) has not been released yet. But the software can (and is) used in production, if you feel it satisfties your needs.
 
 Current minor version: **0.10**
 
