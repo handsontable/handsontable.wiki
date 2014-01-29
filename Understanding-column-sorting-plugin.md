@@ -7,7 +7,64 @@ Column sorting plugin works as a proxy between the datasource and the Handsontab
 
 This simple mechanism gives you a lot of flexibility, but it also introduces a few pitfalls if the developer is not full aware of the way plugin works.
 
-## How to determine if sorting is enabled
+### How to enable the plugin
+The property which is responsible for enabling and configuring the column sorting is called `columnSorting` (pretty unexpected, huh :P ). The value of this property can be either a `Boolean` or an `Object`. 
 
+If the `columnSorting` is of type `Boolean`, then `true` means the plugin is enabled and `false` means the plugin is disabled. The important thing to remember is that enabling the plugin using `true` does not sort the table content right away. The table has to be sorted either by a user or programmatically.
+
+If the `columnSorting` is an `Object`, then it means that the plugin is enabled and configured according to the properties passed in the `configObject`. The `configObject` can be used to set the initial sorting parameters, which are: 
+* `column : Number` - this index of column, by which you want to sorter the table.
+* `sortOrder : Boolean`  - defines the order of sorting (`true` for ascending, `false` for descending). This arguments is optional. If it's not specified, the default order is ascending.
+
+As all settings, `columnSorting` can be altered during the lifetime of a table, using `updateSettings()` method.
+
+Examples:
+```javascript
+//enables the plugin, but does not sort the table
+$('#example').handosntable({
+	columnSorting: true 		
+});
+
+//enables the plugin and sort the table by the values from the first column in ascending order
+$('#example').handosntable({
+	columnSorting: { 	 	
+		column: 0
+	}
+});
+
+//enables the plugin and sort the table by the values from the first column in descending order
+$('#example').handosntable({
+	columnSorting: { 	 	
+		column: 0
+		sortOrder: false
+	}
+});
+
+var hot = $('#example').handsontable('getInstance');
+
+//diables plugin
+hot.updateSettings({
+	columnSorting: false	
+});
+``` 
+
+### How to determine if sorting is enabled
+To check whether sorting has been enabled for a particular Handsontable instance, use `sortingEnabled` property.
+
+```javascript
+$('#example').handsontable('getInstance').sortingEnabled ? doSomething() : doSomethingElse();
+```
+
+The fact that column sorting has been enabled, does not imply, that the table content is sorted. To check whether a table has been sorted you can check the `sortColumn` property. If table instance has this property defined then it has been sorted. The value of `sortColumn` is the index of a column by which the table has been sorted. Additionally, you can check sorting order using `sortOrder` property. If `sortOrder` is `true`, then the order is ascending, otherwise, the order is descending.
+
+Simple function, which checks whether the table has been sorted could look like this:
+
+```javascript
+function isSorted(hotInstance){
+  return hotInstance.sortingEnabled && typeof hotInstance.sortColumn != 'undefined';
+}
+```
+
+### How to sort a table
 
 ### Triggering sorting programicaly 
