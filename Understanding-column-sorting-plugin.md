@@ -92,7 +92,7 @@ if (hot.sortingEnabled) {
 ### Rows indices translation
 The main task of column sorting plugin is mapping the data source rows indices to displayed rows indices and vice versa. The indices of displayed rows are called *logical indices* and the indices in datasource array are called *physical indices*. In general, every logical index has a corresponding physical index. 
 
-Most of the time, this all mapping logic takes place under the hood and you don't have to bother even remembering it, because a vast majority of important operations and functions is interested only in physical indices. For example, if the cell value changes, the `afterChange` event is triggered. All event listeners will receive a row index of the row, where the change took place. This will be the physical index of the modified row. Same scheme applies to other events. 
+Most of the time, this whole mapping logic takes place under the hood and you don't have to bother even remembering it, because a vast majority of important operations and functions is interested only in physical indices. For example, if the cell value changes, the `afterChange` event is triggered. All event listeners will receive a row index of the row, where the change took place. This will be the physical index of the modified row. Same scheme applies to other events. 
 
 On the other hand, each time a cell renderer is invoked, the row index that is being passed to the renderer function is always a logical row index, because the logic of the renderer should correspond to parameters of the displayed row, instead of the parameters of the actual row in datasource.
 
