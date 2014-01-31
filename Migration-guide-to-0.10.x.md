@@ -6,6 +6,8 @@ The value of `type` option can only be a string (use `{renderer: someFunction}` 
 
 The legacy way of using an object literal for the `type` property is not supported anymore.
 
+This is the solution for `Error: Cell type must be a string`
+
 ### Autocomplete syntax
 
 Support for old style `{autoComplete: /*...*/}` syntax (deprecated since 0.7.1) has been removed.
