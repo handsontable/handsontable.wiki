@@ -14,7 +14,8 @@ Before you open a new [Issue](https://github.com/warpech/jquery-handsontable/iss
 
 ## Migration guide
 
-See the [Migration guide to 0.9.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.9.x) if you are upgrading from 0.8.x to the current version  
+See the [Migration guide to 0.10.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.10.x) if you are upgrading from 0.9.x to the current version
+See the [Migration guide to 0.9.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.9.x) if you are upgrading from 0.8.x to 0.9.x 
 See the [Migration guide to 0.8.x](https://github.com/warpech/jquery-handsontable/wiki/Migration-guide-to-0.8.x) if you are upgrading from earlier versions
 
 ## Development
