@@ -454,7 +454,7 @@ The Cascading Configuration model is based on prototypal inheritance. It is much
 
 ## How to save data locally.
 
-You can save any sort of data in local storge in to preserve table state between page reloads. In order to enable data storage mechanism, `persistantState` option must be set to `true` (you can set it either during Handsontable initialization or using the `updateSettings` method). When `persistentState` is enabled it exposes 3 hooks:
+You can save any sort of data in local storage in to preserve table state between page reloads. In order to enable data storage mechanism, `persistantState` option must be set to `true` (you can set it either during Handsontable initialization or using the `updateSettings` method). When `persistentState` is enabled it exposes 3 hooks:
 <dl>
   <dt>persistentStateSave (<code>key: String</code>, <code>value: Mixed</code>)</dt>
   <dd>Saves <code>value</code> under given <code>key</code> in browser local storage.</dd>
