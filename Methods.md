@@ -42,6 +42,9 @@ This is the list of available public methods, grouped by their functionality:
 
   <dt>destroy ()</dt>
     <dd>Remove grid from DOM</dd>
+    
+  <dt>validateCells (<code>callback: Function</code>)</dt>
+    <dd>Validates all cells using their validator functions and calls callback when finished. Does not render the view.</dd>  
 </dl>
 
 ### Get data methods
