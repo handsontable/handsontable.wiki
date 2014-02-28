@@ -96,7 +96,10 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     </dd>
 
     <dt>beforeColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
-    <dd>Callback fired before sorting the table.</dd>
+    	<dd>
+    		Callback fired before sorting the table. The <code>column</code> argument is a relative (displayed) index of a column that is about to be sorted. To get the absolute column index, just add the current column offset. You can get the offset by using <code>colOffset()</code> method.
+
+	</dd>
 
   <dt>beforeGet (<code>var: Object</code>)</dt>
     <dd>Callback fired before getting single value from the data source array.</dd>
@@ -150,7 +153,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     </dd>
 
     <dt>afterColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
-    <dd>Callback fired after sorting the table.</dd>
+    <dd>Callback fired after sorting the table. The <code>column</code> argument is a relative (displayed) index of a column that is about to be sorted. To get the absolute column index, just add the current column offset. You can get the offset by using <code>colOffset()</code> method.</dd>
 
   <dt>afterSelection (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
     <dd>Callback fired while one or more cells are being selected (on mouse move). Parameters:
