@@ -2,7 +2,7 @@ Search plugin provides an easy interface to perform data search across Handsonta
 
 First thing you should do, is enabling the plugin by setting the <code>search</code> option to <code>true</code>. When enabled, <code>searchPlugin</code> exposes a new method <code>query(queryStr)</code>, where <code>queryStr</code> is a string to find within the table. By default, the search is case insensitive.
 
-###<code>query()</code> method
+###<code>query(queryStr, [callback, [queryMethod]])</code> method
 <code>query</code> method does 2 things. First of all, it returns an array of search results. Every element is an objects containing 3 properties:
  <ul>
      <li><code>row</code> &ndash; index of the row where the value has been found</li>
@@ -33,5 +33,22 @@ Handsontable.Search.DEFAULT_QUERY_METHOD = function (query, value) {
 };
 ```
 
-If you want to change the <code>queryMethod</code>, use <code>queryMethod</code> option. To change the <code>queryMethod</code> globally, use <code>Handsontable.Search.global.setDefaultQueryMethod(queryMethod)</code>. 
+If you want to change the <code>queryMethod</code>, use <code>queryMethod</code> option. You can also pass the <code>queryMethod</code> as the third argument of <code>query()</code> method. To change the <code>queryMethod</code> globally, use <code>Handsontable.Search.global.setDefaultQueryMethod(queryMethod)</code>.
+
+[See demo]() 
 ###Custom result callback
+After calling <code>queryMethod</code> <code>searchPlugin</code> calls <code>callback(instance, rowIndex, colIndex, cellData, testResult)</code> for every cell. 
+
+Just as the <code>queryMethod</code>, you can override this callback globally, using <code>Handsontable.Search.global.setDefaultCallback()</code>, you can set different callbacks for particular Handsontable instances using <code>callback</code> option, or pass the <code>callback</code> as the second argument of <code>query()</code> method.
+
+The default <code>callback</code> is responsible for setting the <code>isSearchResult</code> property, so if you want to preserve this functionality, be sure to invoke <code>Handsontable.Search.DEFAULT_CALLBACK</code> inside your custom <code>callback</code>.
+```javascript
+ Handsontable.Search.DEFAULT_CALLBACK = function (instance, row, col, data, testResult) {
+   instance.getCellMeta(row, col).isSearchResult = testResult;
+ };  Handsontable.Search.DEFAULT_CALLBACK = function (instance, row, col, data, testResult) {
+   instance.getCellMeta(row, col).isSearchResult = testResult;
+ };
+```
+
+
+[See demo]()
