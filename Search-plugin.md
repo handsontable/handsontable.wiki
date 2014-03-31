@@ -42,6 +42,7 @@ After calling <code>queryMethod</code> <code>searchPlugin</code> calls <code>cal
 Just as the <code>queryMethod</code>, you can override this callback globally, using <code>Handsontable.Search.global.setDefaultCallback()</code>, you can set different callbacks for particular Handsontable instances using <code>callback</code> option, or pass the <code>callback</code> as the second argument of <code>query()</code> method.
 
 The default <code>callback</code> is responsible for setting the <code>isSearchResult</code> property, so if you want to preserve this functionality, be sure to invoke <code>Handsontable.Search.DEFAULT_CALLBACK</code> inside your custom <code>callback</code>.
+
 ```javascript
  Handsontable.Search.DEFAULT_CALLBACK = function (instance, row, col, data, testResult) {
    instance.getCellMeta(row, col).isSearchResult = testResult;
@@ -49,6 +50,5 @@ The default <code>callback</code> is responsible for setting the <code>isSearchR
    instance.getCellMeta(row, col).isSearchResult = testResult;
  };
 ```
-
 
 [See demo]()
