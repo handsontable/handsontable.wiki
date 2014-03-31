@@ -15,7 +15,12 @@ This technique cannot be applied everywhere, but is a great candidate for Handso
 
 See: http://jsperf.com/extending-settings
 
-*Handsontable 0.8.16 does not follow this yet*
+### Native is not always faster (`forEach` can be slow)
+
+According to tests ran at JSPerf, MDN shim of `forEach` can be up to 5 times faster than the native
+implementation. (Also, `for` can be 10 times faster than a `forEach`.)
+
+See: http://jsperf.com/native-vs-implmented-0/5, http://jsperf.com/for-vs-foreach/49
 
 ## DOM
 
