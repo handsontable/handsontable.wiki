@@ -19,6 +19,19 @@ By default <code>searchPlugin</code> adds <code>htSearchResult</code> class to e
 
 [See demo]()
 
-If you want to change the result class globally (for all Handsontable instances on the page), you can use <code>Handsontable.Search.setDefaultSearchResultClass(className)</code> method.
+If you wish to change the result class globally (for all Handsontable instances on the page), you can use <code>Handsontable.Search.global.setDefaultSearchResultClass(className)</code> method.
 ###Custom <code>queryMethod</code>
+The <code>queryMethod</code> is responsible for determining whether a <code>queryStr</code> matches the value stored in a cell. It takes 2 arguments: <code>queryStr</code> and <code>cellData</code>. The first is a string passed to <code>query()</code> method. The second is a value returned by <code>getDataAtCell()</code>. The <code>queryMethod</code> function should return <code>true</code> if there is a match.
+
+The default <code>queryMethod</code> is dead simple.
+```javascript
+Handsontable.Search.DEFAULT_QUERY_METHOD = function (query, value) {
+   if (typeof query == 'undefined' || query == null || !query.toLowerCase || query.length == 0){
+    return false;
+  }
+   return value.toString().toLowerCase().indexOf(query.toLowerCase()) != -1;
+};
+```
+
+If you want to change the <code>queryMethod</code>, use <code>queryMethod</code> option. To change the <code>queryMethod</code> globally, use <code>Handsontable.Search.global.setDefaultQueryMethod(queryMethod)</code>. 
 ###Custom result callback
