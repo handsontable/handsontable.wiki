@@ -21,19 +21,19 @@ As all settings, `columnSorting` can be altered during the lifetime of a table, 
 Examples:
 ```javascript
 //enables the plugin, but does not sort the table
-$('#example').handosntable({
+$('#example').handsontable({
 	columnSorting: true 		
 });
 
 //enables the plugin and sort the table by the values from the first column in ascending order
-$('#example').handosntable({
+$('#example').handsontable({
 	columnSorting: { 	 	
 		column: 0
 	}
 });
 
 //enables the plugin and sort the table by the values from the first column in descending order
-$('#example').handosntable({
+$('#example').handsontable({
 	columnSorting: { 	 	
 		column: 0
 		sortOrder: false
