@@ -23,7 +23,7 @@ For more information, see docs about [getCell method](https://github.com/warpech
 
 <small>Related tickets: [#679](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/679)</small>
 
-### I loose changes done to `<TD>` elements. How do I set custom style on `<TD>`?
+### I lose changes done to `<TD>` elements. How do I set custom style on `<TD>`?
 
 Use cell renderers for that. See [Renderer demo](http://handsontable.com/demo/renderers.html). 
 
