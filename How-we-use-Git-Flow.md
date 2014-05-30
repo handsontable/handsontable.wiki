@@ -8,7 +8,7 @@ With Git-Flow, you can easily:
 - when done, publish your changes to GitHub using `git flow feature publish issue-1099`
 - someone will perform a code review and merge your changes using `git flow feature finish issue-1099`
 
-Other `git flow` commands can be used to create hot fixes, releases, etc.
+Other Git-Flow commands can be used to create hot fixes, releases, etc.
 
 More about Git-Flow can be found in these articles:
 
