@@ -1,4 +1,4 @@
-### This document describes configuration options of Handsontable 0.9
+### This document describes configuration options of Handsontable 0.10
 
 ## Table of contents
 
@@ -208,7 +208,7 @@ List of options that are interpreted by `handsontable()` constructor:
     <br>enterMoves : Function(event)
   </dt>
     <dd>
-      Defines cursor move after <kbd>ENTER</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>ENTER</kbd> uses negative vector). Can be an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code> object received after a <kbd>ENTER</kbd> key has been pressed. This <code>event</code> object can be used to check whether user pressed <kbd>ENETR</kbd> or <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>.  
+      Defines cursor move after <kbd>ENTER</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>ENTER</kbd> uses negative vector). Can be an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code> object received after a <kbd>ENTER</kbd> key has been pressed. This <code>event</code> object can be used to check whether user pressed <kbd>ENTER</kbd> or <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>.  
     </dd>
   
   <dt>
