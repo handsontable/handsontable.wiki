@@ -34,6 +34,9 @@ This is the list of available public methods, grouped by their functionality:
   <dt>updateSettings (<code>options: Object</code>)</dt>
     <dd>Use it if you need to change configuration after initialization</dd>
 
+  <dt>getSettings ()</dt>
+    <dd>Returns an object containing the grid settings</dd>
+
   <dt>loadData (<code>data: Array</code>)</dt>
     <dd>Reset all cells in the grid to contain data from the <code>data</code> array</dd>
 
