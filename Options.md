@@ -297,7 +297,7 @@ List of options that are interpreted by `handsontable()` constructor:
     manualColumnMove : Array
   </dt>
     <dd>
-      Turn on <a href="http://handsontable.com/demo/column_resize.html#move">Manual column move</a> if set to a boolean or define initial column order if set to an array of column indexes.
+      Turn on <a href="http://handsontable.com/demo/column_resize.html#move">Manual column move</a>, if set to a boolean or define initial column order, if set to an array of column indexes.
     </dd>
   
   <dt>
