@@ -296,7 +296,7 @@ List of options that are interpreted by `handsontable()` constructor:
     manualColumnMove : Boolean (default <code>false</code>)
   </dt>
     <dd>
-      Turn on <a href="http://handsontable.com/demo/column_move.html">Manual column move</a>
+      Turn on <a href="http://handsontable.com/demo/column_resize.html#move">Manual column move</a>
     </dd>
   
   <dt>
