@@ -286,10 +286,11 @@ List of options that are interpreted by `handsontable()` constructor:
     </dd>
   
   <dt>
-    manualColumnResize : Boolean (default <code>false</code>)
+    manualColumnResize : Boolean (default <code>false</code>)<br>
+    manualColumnResize : Array
   </dt>
     <dd>
-      Turn on <a href="http://handsontable.com/demo/column_resize.html">Manual column resize</a>
+      Turn on <a href="http://handsontable.com/demo/column_resize.html#resize">Manual column resize</a>, if set to a boolean or define initial column resized widths, if set to an array of numbers.
     </dd>
   
   <dt>
