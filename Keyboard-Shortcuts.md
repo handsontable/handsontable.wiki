@@ -29,7 +29,7 @@ Editor
 * <kbd>Ctrl</kbd> + <kbd>V</kbd> – pastle cell's content
 
 Context menu
-* <kbd>Arrow down &darr;</kbd> – move to the next option in context menu
-* <kbd>Arrow up &uarr;</kbd> – move to the previous option in context menu
+* <kbd>Arrow Down &darr;</kbd> – move to the next option in context menu
+* <kbd>Arrow Up &uarr;</kbd> – move to the previous option in context menu
 * <kbd>Enter</kbd> – select option from context menu
 
