@@ -8,16 +8,16 @@ Handsontable navigation
 * <kbd>Tab</kbd> + <kbd>Shift</kbd> - move to the cell on the left side of current active cell (if exists)
 
 Selection
-* Ctrl + A - select all
-* <kbd>Arrow Up</kbd> + Shift - extend selection of the cell above
-* Arrow Down + Shift - extend selection of the cell underneath
-* Arrow Right + Shift - extend selection of the cell on the right
-* Arrow Left + Shift - extend selection of the cell on the left
+* <kbd>Ctrl</kbd> + <kbd>A</kbd> - select all
+* <kbd>Arrow Up</kbd> + <kbd>Shift</kbd> - extend selection of the cell above
+* <kbd>Arrow Down</kbd> + <kbd>Shift</kbd> - extend selection of the cell underneath
+* <kbd>Arrow Right</kbd> + <kbd>Shift</kbd> - extend selection of the cell on the right
+* <kbd>Arrow Left</kbd> + <kbd>Shift</kbd> - extend selection of the cell on the left
 
 Editor
-* Enter - open cell editor
-* Home - open cell editor
-* F2 - open cell editor
+* <kbd>Enter</kbd> - open cell editor
+* <kbd>Home</kbd> - open cell editor
+* <kbd>F2</kbd> - open cell editor
 
 
 
