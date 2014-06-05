@@ -24,6 +24,9 @@ Editor
 * <kbd>F2</kbd> - open cell editor
 * <kbd>Esc</kbd> - close cell editor
 * <kbd>Backspace</kbd> - empty cell
+* <kbd>Ctrl</kbd> + <kbd>C</kbd> – copy cell's content
+* <kbd>Ctrl</kbd> + <kbd>X</kbd> – cut cell's content
+* <kbd>Ctrl</kbd> + <kbd>V</kbd> – pastle cell's content
 
 
 
