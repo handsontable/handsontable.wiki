@@ -6,10 +6,12 @@ Navigation
 * <kbd>Arrow Left &larr;</kbd>  - move to the cell on the left side of current active cell (if exists)
 * <kbd>Tab</kbd>         - move to the cell on the right side of the current active cell (if exists)
 * <kbd>Tab</kbd> + <kbd>Shift</kbd> - move to the cell on the left side of current active cell (if exists)
-* <kbd>Ctrl</kbd> + <kbd>Home</kbd> – move to the first cell in column
-* <kbd>Ctrl</kbd> + <kbd>End</kbd> – move to the last cell in column
-* <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in row on the right from current cell
-* <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in row on the left from current cell
+* <kbd>Home</kbd> – move to the first cell in a row
+* <kbd>End</kbd> – move to the last cell in a row
+* <kbd>Ctrl</kbd> + <kbd>Home</kbd> – move to the first cell in a column
+* <kbd>Ctrl</kbd> + <kbd>End</kbd> – move to the last cell in a column
+* <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the row on the right from the current cell
+* <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the row on the left from the current cell
 
 Selection
 * <kbd>Ctrl</kbd> + <kbd>A</kbd> - select all
