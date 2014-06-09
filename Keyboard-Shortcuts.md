@@ -10,17 +10,17 @@ Navigation
 * <kbd>End</kbd> – move to the last cell in a row
 * <kbd>Ctrl</kbd> + <kbd>Home</kbd> – move to the first cell in a column
 * <kbd>Ctrl</kbd> + <kbd>End</kbd> – move to the last cell in a column
+
+Selection
+* <kbd>Ctrl</kbd> + <kbd>A</kbd> – select all
+* <kbd>Shift</kbd> + <kbd>Arrow Up &uarr;</kbd> – extend selection of the cell above
+* <kbd>Shift</kbd> + <kbd>Arrow Down &darr;</kbd> – extend selection of the cell underneath
+* <kbd>Shift</kbd> + <kbd>Arrow Right &rarr;</kbd> – extend selection of the cell on the right
+* <kbd>Shift</kbd> + <kbd>Arrow Left &larr;</kbd> – extend selection of the cell on the left
 * <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the row to the right including the current cell
 * <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the row to the left including the current cell
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the column to the top including the current cell
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the column to the bottom including the current cell
-
-Selection
-* <kbd>Ctrl</kbd> + <kbd>A</kbd> – select all
-* <kbd>Arrow Up &uarr;</kbd> + <kbd>Shift</kbd> – extend selection of the cell above
-* <kbd>Arrow Down &darr;</kbd> + <kbd>Shift</kbd> – extend selection of the cell underneath
-* <kbd>Arrow Right &rarr;</kbd> + <kbd>Shift</kbd> – extend selection of the cell on the right
-* <kbd>Arrow Left &larr;</kbd> + <kbd>Shift</kbd> – extend selection of the cell on the left
 
 Editor
 * <kbd>Enter</kbd> – open cell editor
