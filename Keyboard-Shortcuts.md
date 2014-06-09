@@ -10,8 +10,10 @@ Navigation
 * <kbd>End</kbd> – move to the last cell in a row
 * <kbd>Ctrl</kbd> + <kbd>Home</kbd> – move to the first cell in a column
 * <kbd>Ctrl</kbd> + <kbd>End</kbd> – move to the last cell in a column
-* <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the row on the right from the current cell
-* <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the row on the left from the current cell
+* <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the row to the right including the current cell
+* <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the row to the left including the current cell
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Home</kbd> – select all cells in the column to the top including the current cell
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the column to the bottom including the current cell
 
 Selection
 * <kbd>Ctrl</kbd> + <kbd>A</kbd> - select all
