@@ -24,7 +24,6 @@ Selection
 
 Editor
 * <kbd>Enter</kbd> – open cell editor
-* <kbd>Home</kbd> – open cell editor
 * <kbd>F2</kbd> – open cell editor
 * <kbd>Esc</kbd> – close cell editor
 * <kbd>Backspace</kbd> – empty cell
