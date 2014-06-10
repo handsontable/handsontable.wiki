@@ -23,9 +23,9 @@ Selection
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>End</kbd> – select all cells in the column to the bottom including the current cell
 
 Editor
-* <kbd>Enter</kbd> – open cell editor
+* <kbd>Enter</kbd> – open/close cell editor
 * <kbd>F2</kbd> – open cell editor
-* <kbd>Esc</kbd> – close cell editor
+* <kbd>Esc</kbd> – cancel editing and close cell editor
 * <kbd>Backspace</kbd> – empty cell
 * <kbd>Delete</kbd> – empty cell
 * <kbd>Ctrl</kbd> + <kbd>C</kbd> – copy cell's content
