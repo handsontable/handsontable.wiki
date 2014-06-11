@@ -22,6 +22,10 @@ implementation. (Also, `for` can be 10 times faster than a `forEach`.)
 
 See: http://jsperf.com/native-vs-implmented-0/5, http://jsperf.com/for-vs-foreach/49
 
+### `call` is faster than `apply`
+
+See http://jsperf.com/function-calls-direct-vs-apply-vs-call-vs-bind/33
+
 ## DOM
 
 ### Emptying nodes: always prefer `removeNode()` over `innerHTML = ''`
