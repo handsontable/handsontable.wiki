@@ -41,13 +41,19 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Reset all cells in the grid to contain data from the <code>data</code> array</dd>
 
 <dt>listen ()</dt>
-	<dd>Listen to keyboard input on document body</dd>
+	<dd>Listen to keyboard input on document body
+<br><small>version added: 0.11</small>
+	</dd>
   
 <dt>unlisten ()</dt>
-  <dd>Stop listening to keyboard input on document body</dd> 
+  <dd>Stop listening to keyboard input on document body
+<br><small>version added: 0.11</small>
+</dd> 
   
 <dt>isListening ()</dt>
-  <dd>Returns <code>true</code> if current Handsontable instance is listening to keyboard input on document body </dd>
+  <dd>Returns <code>true</code> if current Handsontable instance is listening to keyboard input on document body
+<br><small>version added: 0.11</small>
+ </dd>
   
   <dt>render ()</dt>
     <dd>Rerender the table</dd>
