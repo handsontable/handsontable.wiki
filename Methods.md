@@ -44,6 +44,11 @@ This is the list of available public methods, grouped by their functionality:
 	<dd>Listen to keyboard input on document body
 <br><small>version added: 0.11</small>
 	</dd>
+
+<dt>getCellRenderer (<code>row: Number</code>, <code>col: Number</code>)</dt>
+    <dd>Returns rederer type
+    <br><small>version added: 0.11</small>
+    </dd>
   
 <dt>unlisten ()</dt>
   <dd>Stop listening to keyboard input on document body
@@ -186,6 +191,11 @@ This is the list of available public methods, grouped by their functionality:
 <dt>getSelectedRange ()</dt>
     <dd>Returns current selection as a WalkontableCellRange object. Returns undefined if there is no selection.
     <br><small>version added: 0.11</small></dd>
+  
+<dt>clear ()</dt>
+    <dd>Clears grid
+    <br><small>version added: 0.11</small></dd>
+
 </dl>
 
 ### Grid information methods
