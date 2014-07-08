@@ -94,6 +94,16 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Given the object property name (e.g. <code>'first.name'</code>), returns array of column values from the data source.
 	<br><small>version added: 0.9-beta2</small>
 	</dd>
+
+  <dt>getCopyableData (<code>startRow: Number</code>, <code>startCol: Number</code>, <code>endRow: Number</code>, <code>endCol: Number</code>)</dt>
+    <dd>Get value of selected range. Each column is separated by tab, each row is separated by new line character
+	<br><small>version added: 0.11</small>
+	</dd>
+  
+  	<dt>getValue ()</dt>
+    <dd>Returns value of selected cell
+	<br><small>version added: 0.11</small>
+	</dd>
 </dl>
 
 ### Set data methods
