@@ -1,4 +1,4 @@
-### This document describes public methods of Handsontable 0.9
+### This document describes public methods of Handsontable 0.11
 
 After Handsontable is constructed, you can modify the grid behavior using the available public methods.
 
@@ -40,12 +40,23 @@ This is the list of available public methods, grouped by their functionality:
   <dt>loadData (<code>data: Array</code>)</dt>
     <dd>Reset all cells in the grid to contain data from the <code>data</code> array</dd>
 
+<dt>listen ()</dt>
+	<dd>Listen to keyboard input on document body</dd>
+  
+<dt>unlisten ()</dt>
+  <dd>Stop listening to keyboard input on document body</dd> 
+  
+<dt>isListening ()</dt>
+  <dd>Returns <code>true</code> if current Handsontable instance is listening to keyboard input on document body </dd>
+  
   <dt>render ()</dt>
     <dd>Rerender the table</dd>
 
   <dt>destroy ()</dt>
     <dd>Remove grid from DOM</dd>
     
+
+
   <dt>validateCells (<code>callback: Function</code>)</dt>
     <dd>Validates all cells using their validator functions and calls callback when finished. Does not render the view.</dd>  
 </dl>
