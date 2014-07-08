@@ -1,6 +1,6 @@
 # Editor lifecycle
 
-The below drawings should better be redrawn as swim-lane
+TODO: The below drawings should better be redrawn as swim-lane
 
 ## beginEditing
 
