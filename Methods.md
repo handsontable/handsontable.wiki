@@ -225,6 +225,17 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Returns information of this table is configured to display column headers
     <br><small>version added: 0.11</small>
 </dd>
+
+<dt>getColWidth (<code>col: Number</code>)</dt>
+    <dd>Return column width
+    <br><small>version added: 0.11</small>
+</dd>
+  
+  <dt>getRowHeight (<code>row: Number</code>)</dt>
+    <dd>Return row height
+    <br><small>version added: 0.11</small>
+</dd>
+
   <dt>propToCol (<code>property: String</code>)</dt>
     <dd>Returns column index that corresponds with the given property</dd>
 
