@@ -216,6 +216,15 @@ This is the list of available public methods, grouped by their functionality:
   <dt>getColHeader (<code>col: Number</code>)</dt>
     <dd>Returns array of col headers (if they are enabled). If param <code>col</code> given, return header at given col as string</dd>
 
+<dt>hasRowHeaders ()</dt>
+    <dd>Returns information of this table is configured to display row headers
+    <br><small>version added: 0.11</small>
+</dd>
+
+<dt>hasColHeaders ()</dt>
+    <dd>Returns information of this table is configured to display column headers
+    <br><small>version added: 0.11</small>
+</dd>
   <dt>propToCol (<code>property: String</code>)</dt>
     <dd>Returns column index that corresponds with the given property</dd>
 
