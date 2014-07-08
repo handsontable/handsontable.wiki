@@ -118,6 +118,11 @@ This is the list of available public methods, grouped by their functionality:
   <dt>spliceCol (<code>col: Number</code>, <code>index: Number</code>, <code>amount: Number</code>, <code>element1: Mixed</code>, ..., <code>elementN: Mixed</code>)</dt>
     <dd>Adds/removes data from the column. This function works is modelled after <a href="https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/splice">Array.splice</a>. Parameter <code>col</code> is the index of column in which do you want to do splice. Parameter <code>index</code> is the row index at which to start changing the array. If negative, will begin that many elements from the end. Parameter <code>amount</code>, is the number of old array elements to remove. If the amount is 0, no elements are removed. Fourth and further parameters are the <code>elements</code> to add to the array. If you don't specify any elements, spliceCol simply removes elements from the array.
 	<br><small>version added: 0.9-beta2</small></dd>
+
+<dt>spliceRow (<code>row: Number</code>, <code>index: Number</code>, <code>amount: Number</code>, <code>element1: Mixed</code>, ..., <code>elementN: Mixed</code>)</dt>
+    <dd>Adds/removes data from the row. This function works is modelled after <a href="https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Array/splice">Array.splice</a>. Parameter <code>row</code> is the index of row in which do you want to do splice. Parameter <code>index</code> is the column index at which to start changing the array. If negative, will begin that many elements from the end. Parameter <code>amount</code>, is the number of old array elements to remove. If the amount is 0, no elements are removed. Fourth and further parameters are the <code>elements</code> to add to the array. If you don't specify any elements, spliceCol simply removes elements from the array.
+	<br><small>version added: 0.11</small></dd>
+
 </dl>
 
 ### Alter grid (create, remove rows and columns)
