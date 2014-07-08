@@ -172,6 +172,10 @@ This is the list of available public methods, grouped by their functionality:
 
   <dt>getSelected ()</dt>
     <dd>Return index of the currently selected cells as an array <code>[startRow, startCol, endRow, endCol]</code>. Start row and start col are the coordinates of the active cell (where the selection was started).</dd>
+
+<dt>getSelectedRange ()</dt>
+    <dd>Returns current selection as a WalkontableCellRange object. Returns undefined if there is no selection.
+    <br><small>version added: 0.11</small></dd>
 </dl>
 
 ### Grid information methods
