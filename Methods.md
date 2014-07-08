@@ -153,6 +153,10 @@ This is the list of available public methods, grouped by their functionality:
   <dt>getCellMeta (<code>row: Number</code>, <code>col: Number</code>)</dt>
     <dd>Return cell properties for given <code>row</code>, <code>col</code> coordinates</dd>
 
+<dt>setCellMeta (<code>row: Number</code>, <code>col: Number</code>, <code>key: String</code>, <code>val: String</code>)</dt>
+    <dd>Sets cell meta data object <code>key</code> corresponding to params <code>row</code>, <code>col</code> 
+<br><small>version added: 0.11</small></dd>
+
   <dt>destroyEditor (<code>revertOriginal: Boolean (Optional)</code>)</dt>
     <dd>Destroys current editor, renders and selects current cell. If revertOriginal == false, edited data is saved. Otherwise previous value is restored</dd>
 </dl>
