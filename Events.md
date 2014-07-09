@@ -64,9 +64,15 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     <dd><b>Deprecated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
 </dl>
 
-## Events available in 0.9
+## Events available in 0.11
 <dl>
-  <dt>beforeInit ()</dt>
+<dt>beforeInitWalkontable()</dt>
+    <dd>Callback fired before Walkontable instance is initiated.<br>
+      <br><small>version added: 0.11</small>
+    </dd>
+  
+
+<dt>beforeInit ()</dt>
     <dd>Callback fired before Handsontable instance is initiated.<br>
       <b>Note:</b> this can be set only by global PluginHooks instance.
     </dd>
@@ -77,6 +83,15 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
         <li><code>isForced</code> is <code>true</code> if rendering was triggered by a change of settings or data; or <code>false</code> if rendering was triggered by scrolling or moving selection.</li>
       </ul>
     </dd>
+
+<dt>beforeSetRangeEnd(<code>coords: Array</code>)</dt>
+    <dd>Callback fired before setting range is ended. Parameters:
+      <ul>
+        <li><code>coords</code> is WalkontableCellCoords array</li>
+      </ul>
+<br><small>version added: 0.11</small>
+    </dd>
+
 
    <dt>beforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
     <dd>Callback fired before one or more cells is changed. Its main purpose is to alter changes silently before input. Parameters:
@@ -95,14 +110,18 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
     </dd>
 
+<dt>beforeChangeRender ()</dt>
+<dd><br><small>version added: 0.11</small>
+</dd>
+
     <dt>beforeColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
     	<dd>
     		Callback fired before sorting the table. The <code>column</code> argument is a relative (displayed) index of a column that is about to be sorted. To get the absolute column index, just add the current column offset. You can get the offset by using <code>colOffset()</code> method.
 
 	</dd>
 
-  <dt>beforeGet (<code>var: Object</code>)</dt>
-    <dd>Callback fired before getting single value from the data source array.</dd>
+  <!--<dt>beforeGet (<code>var: Object</code>)</dt>
+    <dd>Callback fired before getting single value from the data source array.</dd>-->
 
   <dt>beforeSet (<code>var: Object</code>)</dt>
     <dd>Callback fired before setting single value from the data source array</dd>
