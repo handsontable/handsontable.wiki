@@ -84,13 +84,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
       </ul>
     </dd>
 
-<dt>beforeSetRangeEnd(<code>coords: Array</code>)</dt>
-    <dd>Callback fired before setting range is ended. Parameters:
-      <ul>
-        <li><code>coords</code> is WalkontableCellCoords array</li>
-      </ul>
-<br><small>version added: 0.11</small>
-    </dd>
+
 
 
    <dt>beforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
@@ -276,7 +270,89 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
     </dt>
     <dd>A plugin hook executed after validator function, only if validator function is defined. Validation result is the first parameter. This can be used to determinate if validation passed successfully or not. <b>You can cancel current change by returning false.</b>
 	  <br><small>version added: 0.9.5</small>
-    </dd>           
+    </dd>      
+
+<dt>beforeSetRangeEnd(<code>coords: Array</code>)</dt>
+    <dd>Callback fired before setting range is ended. Parameters:
+      <ul>
+        <li><code>coords</code> is WalkontableCellCoords array</li>
+      </ul>
+<br><small>version added: 0.11</small>
+    </dd>
+
+<dt>afterUpdateSettings ()</dt>
+<dd></dd>
+
+
+<dt>afterRenderer (<code>TD: Object</code>, <code>row: Number</code>, <code>col: Number</code>, <code>prop: String</code>, <code>value: String</code>, <code>cellProperties: Object</code>)</dt>
+<dd>
+	<br><small>version added: 0.11</small>
+</dd>
+
+<dt>afterOnCellMouseDown (<code>event: Object</code>, <code>coords: Array</code>, <code>TD: Object</code>)</dt>
+<dd>
+	Callback fired after 
+	<br><small>version added: 0.11</small>
+</dd>
+
+<dt>afterOnCellMouseOver (<code>event: Object</code>, <code>coords: Array</code>, <code>TD: Object</code>)</dt>
+<dd>
+	Callback fired after 
+	<br><small>version added: 0.11</small>
+</dd>
+
+<dt>afterOnCellCornerMouseDown (event)</dt>
+<dd>
+Callback fired after 
+	<br><small>version added: 0.11</small>
+</dd>
+
+<dt>afterScrollVertically ()</dt>
+<dd>
+	Callback fired after 
+	<br><small>version added: 0.11</small>
+</dd>
+
+<dt>afterScrollHorizontally ()</dt>
+<dd>
+	<br><small>version added: 0.11</small>
+</dd>
+
+
+<dt>afterCellMetaReset ()</dt>
+<dd>
+	Callback fired after reset cell's meta
+	<br><small>version added: 0.11</small>
+</dd>
+
+
+<dt>modifyColWidth (<code>width: Number</code>, <code>col: Number</code>)</dt>
+<dd>
+	Callback fired after modify column's width
+	<br><small>version added: 0.11</small>
+</dd>
+
+
+<dt>modifyRowHeight (<code>height: Number</code>, <code>row: Number</code>)</dt>
+<dd>
+	Callback fired after modify hight of row
+	<br><small>version added: 0.11</small>
+</dd>
+
+
+<dt>modifyRow( <code>row: Number</code>)</dt>
+<dd>
+	Callback fired after row modify
+	<br><small>version added: 0.11</small>
+</dd>
+
+
+<dt>modifyCol(<code>col: Number</code>)</dt>
+<dd>
+	Callback fired after column modify
+	<br><small>version added: 0.11</small>
+</dd>
+     
 </dl>
 
 ## Proposed events in future versions
