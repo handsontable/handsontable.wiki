@@ -353,6 +353,11 @@ Callback fired after
 	<br><small>version added: 0.11</small>
 </dd>
      
+<dt>afterSetCellMeta()</dt>
+<dd>
+	<br><small>version added: 0.11</small>
+</dd>
+
 </dl>
 
 ## Proposed events in future versions
