@@ -5,6 +5,7 @@ Changes since 0.10.5
 
 Features:
 
+- moved to GitHub Organisation: [https://github.com/handsontable/jquery-handsontable](https://github.com/handsontable/jquery-handsontable)
 - new feature: <a href="http://handsontable.com/demo/merge_cells.html">merge cells</a> ([#181](https://github.com/warpech/jquery-handsontable/issues/181))
 - new feature: <a href="http://handsontable.com/demo/column_resize.html">row resize</a> ([#421](https://github.com/warpech/jquery-handsontable/issues/421))
 - native scrollbars is now the only scrollbars mode supported
