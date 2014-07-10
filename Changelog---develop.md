@@ -5,7 +5,7 @@ Changes since 0.10.5
 
 Features:
 
-- moved to GitHub Organisation: [https://github.com/handsontable/jquery-handsontable](https://github.com/handsontable/jquery-handsontable)
+- moved to GitHub organisation: [https://github.com/handsontable/jquery-handsontable](https://github.com/handsontable/jquery-handsontable)
 - new feature: <a href="http://handsontable.com/demo/merge_cells.html">merge cells</a> ([#181](https://github.com/warpech/jquery-handsontable/issues/181))
 - new feature: <a href="http://handsontable.com/demo/column_resize.html">row resize</a> ([#421](https://github.com/warpech/jquery-handsontable/issues/421))
 - native scrollbars is now the only scrollbars mode supported
@@ -26,6 +26,7 @@ Features:
 Breaking changes:
 - `minSpareRows`/`minSpareRows` now only adds new rows/columns (it used also to remove excessive rows and columns) ([#1530](https://github.com/warpech/jquery-handsontable/issues/1530))
 - our fast DOM helper is now only accessed in a single way: `Handsontable.Dom`
+- Web Components version moved to a separate repo: <a href="https://github.com/handsontable/hot-table">`<hot-table>`</a>
 
 
 Bug fixing:
