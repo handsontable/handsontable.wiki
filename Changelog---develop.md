@@ -24,6 +24,7 @@ Features:
 
 Breaking changes:
 - `minSpareRows`/`minSpareRows` now only adds new rows/columns (it used also to remove excessive rows and columns) ([#1530](https://github.com/warpech/jquery-handsontable/issues/1530))
+- our fast DOM helper is now only accessed in a single way: `Handsontable.Dom`
 
 
 Bug fixing:
