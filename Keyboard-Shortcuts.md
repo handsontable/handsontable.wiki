@@ -37,3 +37,5 @@ Context menu
 * <kbd>Arrow Up &uarr;</kbd> – move to the previous option in context menu
 * <kbd>Enter</kbd> – select option from context menu
 
+Merge cells
+* <kbd>Ctrl</kbd> + <kbd>M</kbd> – merge/unmerge selected cells
