@@ -170,7 +170,10 @@ List of options that are interpreted by `handsontable()` constructor:
     <br>fillHandle : String
   </dt>
     <dd>
-      Defines if the fill handle (drag-down and copy-down) functionality should be enabled. Possible values: <code>true</code> (to enable in all directions), <code>"vertical"</code> or <code>"horizontal"</code> (to enable in one direction), <code>false</code> (to disable completely).
+      Enables the fill handle (drag-down and copy-down) functionality, which shows the small rectangle in bottom right corner of the selected area, that let's you expand values to the adjacent cells.  
+<br>Possible values: <code>true</code> (to enable in all directions), <code>"vertical"</code> or <code>"horizontal"</code> (to enable in one direction), <code>false</code> (to disable completely).
+
+Setting to true enables the fillHandle plugin, which
     </dd>
   
   <dt>
@@ -327,6 +330,63 @@ List of options that are interpreted by `handsontable()` constructor:
     <dd>
       Class name for all visible columns in current selection
     </dd>
+
+<dt>fixedRowsTop : Number (default <code>0</code>)</dt>
+<dd>Allows to specify the number of rows fixed (aka freezed) on the top of the table</dd>
+
+<dt>fixedColumnsLeft : Number (default <code>0</code>)</dt>
+<dd>Allows to specify the number of columns fixed (aka freezed) on the left side of the table</dd>
+
+<dt>fragmentSelection : Boolean (default <code>false</code>)</dt>
+<dd>Setting to true enables selecting just a fragment of the text within a single cell or between adjacent cells.</dd>
+
+<dt>wordWrap : Boolean (default <code>true</code>)</dt>
+<dd>Setting to true word wrapping of the cell text content that does not fit in
+the fixed column width.</dd>
+
+<dt>noWordWrapClassName : String (default <code>htNoWrap</code>)</dt>
+<dd>CSS class name cells configured with <code>wordWrap: false</code>.</dd>
+
+<dt>placeholder : Boolean (default <code>false</code>)
+<br>placeholder : String</dt>
+<dd>When set to an non-empty string, displayed as the cell content for empty cells.</dd>
+
+<dt>placeholderCellClassName : String (default <code>htPlaceholder</code>)</dt>
+<dd>CSS class name for cells that have a placeholder in use.</dd>
+
+<dt>invalidCellClassName : String (default <code>htInvalid</code>)</dt>
+<dd>CSS class name for cells that did not pass validation.</dd>
+
+<dt>readOnlyCellClassName : String (default <code>htDimmed</code>)</dt>
+<dd>CSS class name for read-only cells.</dd>
+
+<dt>debug: Boolean : Boolean (default <code>false</code>)</dt>
+<dd>Setting to true enables the debug mode, currently used to test the correctness of the row and column header fixed positioning on a layer above the master table.</dd>
+
+<dt>observeDOMVisibility : Boolean (default <code>true</code>)</dt>
+<dd>When set to true, the table is rerendered when it is detected that it was made visible in DOM.</dd>
+
+<dt>autoColumnSize : Boolean (default <code>true</code>)</dt>
+<dd>Setting to true enables the autoColumnSize plugin, which makes sure each
+column gets enough space to show its content.</dd>
+
+<dt>observeChanges : Boolean (default <code>false</code>)</dt>
+<dd>Setting to true enables the observeChanges plugin, which automatically renders
+the table when a change in the data source is observed.</dd>
+
+<dt>manualRowResize : Boolean (default <code>false</code>)</dt>
+<dd>Setting to true enables the manualRowResize plugin, which allows to resize the
+row height with your mouse.</dd>
+
+<dt>copyPaste : Boolean (default <code>true</code>)</dt>
+<dd>Setting to true enables the copyPaste plugin, which enables the copying and pasting to the clipboard.</dd>
+
+<dt>search : Boolean (default <code>false</code>)</dt>
+<dd>Setting to true enables the search plugin (see <a href="http://handsontable.com/demo/search.html">demo</a>)</dd>
+
+<dt>mergeCells : Boolean (default <code>false</code>)
+<br>mergeCells : Array</dt>
+<dd>Setting to true or array enables the mergeCells plugin, which enables the merging of the cells. (see <a href="http://handsontable.com/demo/merge_cells.html">demo</a>). You can provide the merged cells on the pageload if you feed the mergeCells option with an array.</dd>
 </dl>
 
 ## Column options
