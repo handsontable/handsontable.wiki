@@ -1,5 +1,3 @@
-### This document describes configuration options of Handsontable 0.10
-
 ## Table of contents
 
 On this page:
