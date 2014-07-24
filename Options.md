@@ -454,7 +454,17 @@ The table below presents some, but not all column options. Additional options ma
  
 ## Cell options
 
-Any constructor or column option may be overwritten for a particular cell (row/column combination), using `cells` function property to the Handsontable constructor. Example:
+Any constructor or column option may be overwritten for a particular cell (row/column combination), using `cell` array passed to the Handsontable constructor. Example:
+
+```javascript
+$('div#example1').handsontable({
+ cell: [
+  {row: 0, col: 0, readOnly: true}
+ ]
+});
+```
+
+Or using `cells` function property to the Handsontable constructor. Example:
 
 ```javascript
 $('div#example1').handsontable({
