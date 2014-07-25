@@ -80,19 +80,29 @@ This is the list of available public methods, grouped by their functionality:
     <dd>Return the current data object (the same that was passed by <code>data</code> configuration option or <code>loadData</code> method). Optionally you can provide cell range <code>row</code>, <code>col</code>, <code>row2</code>, <code>col2</code> to get only a fragment of grid data</dd>
 
   <dt>getDataAtCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
-    <dd>Return cell value at <code>row</code>, <code>col</code>. Col is the index of <strong>visible</strong> column (note that if columns were reordered, the current order will be used)</dd>
+    <dd>Return cell value at <code>row</code>, <code>col</code>. <code>row</code> and <code>col</code> are the  <strong>visible</strong> indexes (note that if columns were reordered or sorted, the current order will be used)</dd>
 
   <dt>getDataAtRowProp (<code>row: Number</code>, <code>prop: String</code>)</dt>
     <dd>Same as above, except instead of <code>col</code>, you provide name of the object property (e.g. <code>'first.name'</code>)</dd>
 
   <dt>getDataAtRow (<code>row: Number</code>)</dt>
-    <dd>Returns a single row from the data source (array or object, depending on what you have).
+    <dd>Returns a single row of the data (array or object, depending on what you have). <code>row</code> is the <strong>visible</strong> index of the row 
 	<br><small>version added: 0.9-beta2</small>
 	</dd>
 
+<dt>getSourceDataAtRow (<code>row: Number</code>)</dt>
+    <dd>Returns a single row of the data (array or object, depending on what you have). <code>row</code> is the index of the row in the data source
+	<br><small>version added: 0.11.0-beta3</small>
+	</dd>
+
   <dt>getDataAtCol (<code>col: Number</code>)</dt>
-    <dd>Returns array of column values from the data source.
+    <dd>Returns array of column values from the data source. <code>col</code> is the <strong>visible</strong> index of the column 
 	<br><small>version added: 0.9-beta2</small>
+	</dd>
+
+<dt>getSourceDataAtCol (<code>col: Number</code>)</dt>
+    <dd>Returns array of column values from the data source. <code>col</code> is the index of the row in the data source
+	<br><small>version added: 0.11.0-beta3</small>
 	</dd>
 
   <dt>getDataAtProp (<code>prop: String</code>)</dt>
