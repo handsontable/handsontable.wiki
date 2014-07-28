@@ -289,15 +289,17 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 	<br><small>version added: 0.11</small>
 </dd>
 
-<dt>afterOnCellMouseDown (<code>event: Object</code>, <code>coords: Array</code>, <code>TD: Object</code>)</dt>
+<dt>afterOnCellMouseDown (<code>event: Object</code>, <code>coords: Object</code>, <code>TD: Object</code>)</dt>
 <dd>
-	Callback fired after 
+	Callback fired after clicking on a cell or row/column header.
+        <br>In case the row/column header was clicked, the index is negative. For example clicking on the row header of cell (0, 0) results with <code>afterOnCellMouseDown</code> called with coords <code>{row: 0, col: -1}</code>.
 	<br><small>version added: 0.11</small>
 </dd>
 
-<dt>afterOnCellMouseOver (<code>event: Object</code>, <code>coords: Array</code>, <code>TD: Object</code>)</dt>
+<dt>afterOnCellMouseOver (<code>event: Object</code>, <code>coords: Object</code>, <code>TD: Object</code>)</dt>
 <dd>
-	Callback fired after 
+	Callback fired after hovering a cell or row/column header with the mouse cursor.
+        <br>In case the row/column header was hovered, the index is negative. For example clicking on the row header of cell (0, 0) results with <code>afterOnCellMouseOver</code> called with coords <code>{row: 0, col: -1}</code>.
 	<br><small>version added: 0.11</small>
 </dd>
 
@@ -309,7 +311,6 @@ Callback fired after
 
 <dt>afterScrollVertically ()</dt>
 <dd>
-	Callback fired after 
 	<br><small>version added: 0.11</small>
 </dd>
 
