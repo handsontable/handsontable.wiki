@@ -1,5 +1,3 @@
-### This document describes callbacks & plugin hooks in Handsontable 0.9
-
 Handsontable events are the common interface that function in 2 ways: as **callbacks** and as **plugin hooks**.
 
 Using events as callbacks (better example on pages [Callbacks](http://handsontable.com/demo/callbacks.html) and [Ajax](http://handsontable.com/demo/ajax.html)):
@@ -38,31 +36,6 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   //function body - will only run in #example2
 });
 ```
-
-## Events available since 0.8
-
-<dl>
-  <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterSelection</code></dd>
-
-  <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionByProp</code></dd>
-
-  <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEnd</code></dd>
-
-  <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEndByProp</code></dd>
-
-  <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>beforeChange</code></dd>
-
-  <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterChange</code>.</dd>
-
-  <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
-    <dd><b>Deprecated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
-</dl>
 
 ## Events available in 0.11
 <dl>
@@ -381,4 +354,29 @@ Callback fired after
   <dt>onEditBegin ()</dt>
     <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/628">#628</a></dd>
 
+</dl>
+
+## Events available since 0.8
+
+<dl>
+  <dt>onSelection (<code>r: Number</code>, <code>p: Number</code>, <code>r2: Number</code>, <code>p2: Number</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelection</code></dd>
+
+  <dt>onSelectionByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionByProp</code></dd>
+
+  <dt>onSelectionEnd (<code>r: Number</code>, <code>c: Number</code>, <code>r2: Number</code>, <code>c2: Number</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEnd</code></dd>
+
+  <dt>onSelectionEndByProp (<code>r: Number</code>, <code>p: String</code>, <code>r2: Number</code>, <code>p2: String</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterSelectionEndByProp</code></dd>
+
+  <dt>onBeforeChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>beforeChange</code></dd>
+
+  <dt>onChange (<code>changes: Array</code>, <code>source: String</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterChange</code>.</dd>
+
+  <dt>onCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit: Number</code>, <code>copyColsLimit: Number</code>)</dt>
+    <dd><b>Deprecated!</b> Now event is called <code>afterCopyLimit</code>.</dd>
 </dl>
