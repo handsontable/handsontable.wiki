@@ -2,7 +2,7 @@ Welcome to the **jquery-handsontable** wiki! It will be edited with how-to and u
 
 ## API Reference
 
-Check out the new wiki pages: [Options](https://github.com/warpech/jquery-handsontable/wiki/Options), [Methods](https://github.com/warpech/jquery-handsontable/wiki/Methods) and [Events](https://github.com/warpech/jquery-handsontable/wiki/Events)
+Check out the new wiki pages: [Options](https://github.com/warpech/jquery-handsontable/wiki/Options), [Methods](https://github.com/warpech/jquery-handsontable/wiki/Methods) and [Events/Callbacks/Plugin Hooks](https://github.com/warpech/jquery-handsontable/wiki/Events)
 
 ## Changelog
 
