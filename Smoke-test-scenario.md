@@ -1,3 +1,5 @@
+# Text editor test
+
 1. Go to `demo/scroll.html`
 1. Click on cell A1 (*A1 is selected*)
 1. Press <kbd>ENTER</kbd> (*text editor appears in A1, with text "A1"*)
@@ -8,3 +10,12 @@
 1. Press <kbd>q</kbd> (*text editor appears in A1, with text "q"*)
 1. Type `az` (*"qaz" appears in text editor*)
 1. Press <kbd>ESC</kbd> (*editor closes; table rerenders with "test" text in A1; A1 is selected*)
+
+# Text editor test on scrolled overlay
+
+1. Scroll to the last column with horizontal scrollbar
+1. Scroll to the last row with vertical scrollbar
+1. Double click on master table cell E999 (*text editor appears in desired position*)
+1. Double click on fixed row cell E2 (*text editor appears in desired position*)
+1. Double click on fixed column cell B999 (*text editor appears in desired position*)
+1. Double click on fixed corner cell B2 (*text editor appears in desired position*)
