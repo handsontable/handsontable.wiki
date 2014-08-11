@@ -16,7 +16,7 @@
 1. Go to `demo/scroll.html`
 1. Scroll to the last column with horizontal scrollbar
 1. Scroll to the last row with vertical scrollbar
-1. Double click on master table cell E999 (*text editor appears in desired position*)
+1. Double click on cell E999 (*text editor appears in desired position*)
 1. Double click on fixed row cell E2 (*text editor appears in desired position*)
 1. Double click on fixed column cell B999 (*text editor appears in desired position*)
 1. Double click on fixed corner cell B2 (*text editor appears in desired position*)
@@ -26,8 +26,9 @@
 1. Go to `demo/scroll_window.html`
 1. Resize window so that you need to scroll vertically and horizontally to see the cell R100
 1. Scroll using scrollbars to see cell R100
-1. Double click on master table cell R100 (*text editor appears in desired position*)
+1. Double click on cell R100 (*text editor appears in desired position*)
 1. Double click on fixed row cell R2 (*text editor appears in desired position*)
 1. Double click on fixed column cell B100 (*text editor appears in desired position*)
 1. Double click on fixed corner cell B2 (*text editor appears in desired position*)
+1. Press <kbd>ESC</kbd> (*editor closes; B2 is selected*)
 
