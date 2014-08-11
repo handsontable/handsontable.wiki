@@ -19,3 +19,4 @@
 1. Double click on fixed row cell E2 (*text editor appears in desired position*)
 1. Double click on fixed column cell B999 (*text editor appears in desired position*)
 1. Double click on fixed corner cell B2 (*text editor appears in desired position*)
+1. Press <kbd>ESC</kbd> (*editor closes; B2 is selected*)
