@@ -31,6 +31,7 @@ Editor
 * <kbd>Ctrl</kbd> + <kbd>C</kbd> – copy cell's content
 * <kbd>Ctrl</kbd> + <kbd>X</kbd> – cut cell's content
 * <kbd>Ctrl</kbd> + <kbd>V</kbd> – pastle cell's content
+* <kbd>Ctrl</kbd> + <kbd>Enter</kbd> - fill all selected cells with edited cell's value
 
 Context menu
 * <kbd>Arrow Down &darr;</kbd> – move to the next option in context menu
