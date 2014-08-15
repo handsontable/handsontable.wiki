@@ -20,7 +20,7 @@ Useful commands:
 ## Testing with Sauce Labs
 
 1. Create a Sauce account
-2. Save your account credentials in env variables SAUCE_USERNAME and SAUCE_ACCESS_KEY (instructions: [Mac](http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x))
+2. Save your account credentials in env variables SAUCE_USERNAME and SAUCE_ACCESS_KEY (instructions: [general](https://docs.saucelabs.com/tutorials/js-unit-testing/), [Mac](http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x))
 3. In `Gruntfile.js`, `browsers` is the array of browsers that will be tested. You can adjust the browser definition list to test only the browsers you want (makes it faster).
 4. In `Gruntfile.js`, `concurrency` should have the same value as your Sauce account's "Parallel tests" limit (3 for open source projects)
 5. Execute `grunt sauce` (or `grunt sauce:handsontable`, `grunt sauce:walkontable`)
