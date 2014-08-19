@@ -266,10 +266,10 @@ Setting to true enables the fillHandle plugin, which
     </dd>
   
   <dt>
-    stretchH : String (default <code>"hybrid"</code>)
+    stretchH : String (default <code>"none"</code>)
   </dt>
     <dd>
-      <a href="http://handsontable.com/demo/scroll.html">Column stretching</a> mode. Possible values: <code>"none"</code>, <code>"hybrid"</code>, <code>"last"</code>, <code>"all"</code>. Hybrid mode works as <code>"none"</code> where there is no horizontal scrollbar, and as `last` when the horizontal scrollbar is present.
+      <a href="http://handsontable.com/demo/scroll.html">Column stretching</a> mode. Possible values: <code>"none"</code>, <code>"last"</code>, <code>"all"</code>.
     </dd>
   
   <dt>
