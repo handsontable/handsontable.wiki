@@ -41,3 +41,4 @@ If you are using **jquery-handsontable**, feel free to add your URL to this list
 * [http://handsontable.com/](http://handsontable.com/)
 * [http://www.komparo.de](http://www.komparo.de)
 * [editTable plugin for the DokuWiki system](https://www.dokuwiki.org/plugin:edittable)
+* [http://app.physiovalues.org/WebApp/GenericUIEN.html](http://app.physiovalues.org/WebApp/GenericUIEN.html)
