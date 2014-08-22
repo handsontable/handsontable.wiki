@@ -1,4 +1,3 @@
-
 **If you would like to sponsor a feature, [contact us by email](mailto:hello@handsontable.com).**
 
 ---
@@ -29,7 +28,7 @@ Current minor version: **0.10**
 - Remove dependency on jQuery
  - HOT will still register itself as a jQuery plugin if jQuery is available
 
-Plans for **0.13** (expected December 2014):
+**Plans for 0.13 (expected December 2014):**
 
 - Basic formula support
 
