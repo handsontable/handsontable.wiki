@@ -8,7 +8,7 @@
 
 Current minor version: **0.10**
 
-**Plans for 0.11 (expected August 2014):**
+**Plans for 0.11 (expected <s>August</s> September 2014):**
 
 - Remove "dragdealer" scrollbars (only native scrollbars from now on)
 - Improve performance of native scrollbars
