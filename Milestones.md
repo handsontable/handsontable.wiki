@@ -6,9 +6,9 @@
 - Minor versions (e.g. 0.10) are released every 2 months.
 - Major version (e.g. 1.0) has not been released yet.
 
-Current minor version: **0.10**
+Current minor version: **0.11**
 
-**Plans for 0.11 (expected <s>August</s> September 2014):**
+**0.11 (released <s>August</s> September 2014):**
 
 - Remove "dragdealer" scrollbars (only native scrollbars from now on)
 - Improve performance of native scrollbars
