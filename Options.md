@@ -5,7 +5,7 @@ On this page:
 - [Column options](Options#column-options)
 - [Cell options](Options#cell-options)
 - [How does cascading configuration work](Options#how-does-cascading-configuration-work)
-- [How to save data localy](Options#how-to-save-data-locally)
+- [How to save data locally](Options#how-to-save-data-locally)
 
 ## Constructor options
 
@@ -312,7 +312,7 @@ Setting to true enables the fillHandle plugin, which
    persistentState : Boolean (default <code>false</code>)
   </dt>
     <dd>
-     Turn on saving the state of column sorting, columns positions and columns sizes in local storage. For more information see <a href="https://github.com/warpech/jquery-handsontable/wiki/Options#how-to-save-data-locally">How to save data localy</a>.
+     Turn on saving the state of column sorting, columns positions and columns sizes in local storage. For more information see <a href="https://github.com/warpech/jquery-handsontable/wiki/Options#how-to-save-data-locally">How to save data locally</a>.
     </dd>
 
   <dt>
