@@ -143,6 +143,18 @@ List of options that are interpreted by `handsontable()` constructor:
 </dd>
 
 <dt>
+  customBorders : Boolean (default <code>false</code>)
+  <br>customBorders : Array <code>[{ row: 2, col: 2, left: {width:2, color: 'red'}, right: {width:1, color: 'green'}, top: /*...*/, bottom: /*...*/ }]</code>
+  <br>customBorders : Array <code>[{ range:{ from:{ row: 1, col: 1 }, to:{ row: 3, col: 4 } }, left: { /*...*/ }, right: { /*...*/ }, top: { /*...*/ }, bottom: { /*...*/ } }]</code>
+</dt>
+<dd>
+  If true, enables Custom Borders plugin, which enables applying custom borders to the context menu (configurable with context menu key <code>borders</code>).
+  <br>To initialize Handsontable with predefined custom borders, provide cells coordinates and border styles in form of an array.
+  <br>See <a href="http://handsontable.com/demo/custom_borders.html">Custom Borders</a> demo for examples.
+  <br><small>Version added: 0.11.0</small>
+</dd>
+
+<dt>
   data : Array of Arrays (default <code>[ [] ]</code>)
   <br>data : Array of Objects
   <br>data : Function
