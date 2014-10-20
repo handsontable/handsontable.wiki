@@ -62,7 +62,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dd>
 
 <dt>afterColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-<dd>Callback is fired after changing column placement.</dd>
+<dd>Callback is fired after changing column position.</dd>
 
 <dt>afterColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
 <dd>Callback fired after sorting the table. The <code>column</code> argument is a relative (displayed) index of a column
@@ -172,6 +172,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
   <br>
   <small>version added: 0.11</small>
 </dd>
+
+<dt>afterRowMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
+<dd>Callback is fired after changing row position.</dd>
 
 <dt>afterScrollVertically ()</dt>
 <dd>
