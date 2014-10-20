@@ -237,7 +237,7 @@ List of options that are interpreted by `handsontable()` constructor:
   manualColumnMove : Array
 </dt>
 <dd>
-  Turn on <a href="http://handsontable.com/demo/column_resize.html#move">Manual column move</a>, if set to a boolean or
+  Turn on <a href="http://handsontable.com/demo/column_move.html">Manual column move</a>, if set to a boolean or
   define initial column order, if set to an array of column indexes.
 </dd>
 
@@ -246,13 +246,29 @@ List of options that are interpreted by `handsontable()` constructor:
   manualColumnResize : Array
 </dt>
 <dd>
-  Turn on <a href="http://handsontable.com/demo/column_resize.html#resize">Manual column resize</a>, if set to a boolean
+  Turn on <a href="http://handsontable.com/demo/column_resize.html">Manual column resize</a>, if set to a boolean
   or define initial column resized widths, if set to an array of numbers.
 </dd>
 
+<dt>
+  manualRowMove : Boolean (default <code>false</code>)<br>
+  manualRowMove : Array
+</dt>
+<dd>
+  Turn on <a href="http://handsontable.com/demo/column_move.html">Manual row move</a>, if set to a boolean or
+  define initial row order, if set to an array of row indexes.
+
+    <br>
+    <small>version added: 0.11.0</small>
+</dd>
+
 <dt>manualRowResize : Boolean (default <code>false</code>)</dt>
-<dd>Setting to true enables the manualRowResize plugin, which allows to resize the
-  row height with your mouse.
+<dd>
+  Turn on <a href="http://handsontable.com/demo/column_resize.html">Manual row resize</a>, if set to a boolean
+  or define initial row resized heights, if set to an array of numbers.
+
+    <br>
+    <small>version added: 0.11.0</small>
 </dd>
 
 <dt>
