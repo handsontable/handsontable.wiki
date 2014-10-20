@@ -227,10 +227,10 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dt>
 <dd>The same as above, but data source object property name is used instead of the column number</dd>
 
-<dt>afterSetCellMeta()</dt>
+<dt>afterSetCellMeta(<code>row: Number</code>, <code>col: Number</code>, <code>key: String</code>, <code>value: *</code>)</dt>
 <dd>
-  <br>
-  <small>version added: 0.11</small>
+  Called after cell meta was changed, e.g. using the context menu.<br>
+  <small>version added: 0.11.0</small>
 </dd>
 
 <dt>afterUpdateSettings ()</dt>
