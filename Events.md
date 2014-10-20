@@ -62,7 +62,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dd>
 
 <dt>afterColumnMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-<dd>Callback is fired after changing column position.</dd>
+<dd>Callback is fired after the column order is manually changed by user.</dd>
 
 <dt>afterColumnSort (<code>column: Number</code>, <code>order: Boolean</code>)</dt>
 <dd>Callback fired after sorting the table. The <code>column</code> argument is a relative (displayed) index of a column
@@ -71,7 +71,7 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dd>
 
 <dt>afterColumnResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
-<dd>Callback is fired after changing column size.</dd>
+<dd>Callback is fired after the column width is manually changed by user.</dd>
 
 <dt>afterCopyLimit (<code>selectedRowsCount: Number</code>, <code>selectedColsCount: Number</code>, <code>copyRowsLimit:
   Number</code>, <code>copyColsLimit: Number</code>)
@@ -174,7 +174,12 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dd>
 
 <dt>afterRowMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-<dd>Callback is fired after changing row position.
+<dd>Callback is fired after the column order is manually changed by user.
+  <br>
+  <small>version added: 0.11</small></dd>
+
+<dt>afterRowResize (<code>col: Number</code>, <code>size: Number</code>)</dt>
+<dd>Callback is fired after the row height is manually changed by user.
   <br>
   <small>version added: 0.11</small></dd>
 
