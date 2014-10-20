@@ -174,7 +174,9 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 </dd>
 
 <dt>afterRowMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-<dd>Callback is fired after changing row position.</dd>
+<dd>Callback is fired after changing row position.
+  <br>
+  <small>version added: 0.11</small></dd>
 
 <dt>afterScrollVertically ()</dt>
 <dd>
