@@ -329,7 +329,9 @@ List of options that are interpreted by `handsontable()` constructor:
 </dd>
 
 <dt>noWordWrapClassName : String (default <code>htNoWrap</code>)</dt>
-<dd>CSS class name added to cells with cell meta <code>wordWrap: false</code>.</dd>
+<dd>CSS class name added to cells with cell meta <code>wordWrap: false</code>.
+    <br>
+    <small>version added: 0.11.0</small></dd>
 
 <dt>observeChanges : Boolean (default <code>false</code>)</dt>
 <dd>Setting to true enables the observeChanges plugin, which automatically renders
@@ -443,8 +445,10 @@ List of options that are interpreted by `handsontable()` constructor:
 </dd>
 
 <dt>wordWrap : Boolean (default <code>true</code>)</dt>
-<dd>Setting to true word wrapping of the cell text content that does not fit in
+<dd>When set to true, the text of the cell content is wrapped if it does not fit in
   the fixed column width.
+    <br>
+    <small>version added: 0.11.0</small>
 </dd>
 
 </dl>
