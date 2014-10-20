@@ -329,7 +329,7 @@ List of options that are interpreted by `handsontable()` constructor:
 </dd>
 
 <dt>noWordWrapClassName : String (default <code>htNoWrap</code>)</dt>
-<dd>CSS class name cells configured with <code>wordWrap: false</code>.</dd>
+<dd>CSS class name added to cells with cell meta <code>wordWrap: false</code>.</dd>
 
 <dt>observeChanges : Boolean (default <code>false</code>)</dt>
 <dd>Setting to true enables the observeChanges plugin, which automatically renders
