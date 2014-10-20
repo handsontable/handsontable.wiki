@@ -220,6 +220,17 @@ List of options that are interpreted by `handsontable()` constructor:
 <dd>Setting to true enables selecting just a fragment of the text within a single cell or between adjacent cells.</dd>
 
 <dt>
+  groups : Boolean (default <code>false</code>)
+  <br>groups : Array <code>[{ cols: [0, 2] }, { cols: [5, 15], rows: [0, 5] }]</code>
+</dt>
+<dd>
+  If true, enables Grouping plugin, which enables applying expandable row and column groups.
+  <br>To initialize Handsontable with predefined groups, provide row or column group start and end coordinates in form of an array.
+  <br>See <a href="http://handsontable.com/demo/grouping.html">Grouping</a> demo for examples.
+  <br><small>Version added: 0.11.4</small>
+</dd>
+
+<dt>
   height : Number (default <code>undefined</code>)
   <br>height : Function
 </dt>
