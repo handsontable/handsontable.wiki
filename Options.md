@@ -60,6 +60,14 @@ List of options that are interpreted by `handsontable()` constructor:
 </dd>
 
 <dt>
+  className : String
+</dt>
+<dd>
+  Defines the CSS class name that will be applied to cells or a single cell (if used inside <code>cells</code> or <code>cell</code> configuration option). Predefined class names: <code>htLeft</code>, <code>htCenter</code>, <code>htRight</code>, <code>htJustify</code>, <code>htTop</code>, <code>htMiddle</code>, <code>htBottom</code>. Class names can be mixed, separated by space.
+  <br><small>Version added: 0.11.0</small>
+</dd>
+
+<dt>
   colHeaders : Boolean (default <code>false</code>)
   <br>colHeaders : Array <code>[A, B, C, ...]</code>
   <br>colHeaders : Function <code>function(index) { return ... }</code>
