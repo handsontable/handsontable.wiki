@@ -32,6 +32,8 @@ Editor
 * <kbd>Ctrl</kbd> + <kbd>X</kbd> – cut cell's content
 * <kbd>Ctrl</kbd> + <kbd>V</kbd> – pastle cell's content
 * <kbd>Ctrl</kbd> + <kbd>Enter</kbd> - fill all selected cells with edited cell's value
+* <kbd>Ctrl</kbd> + <kbd>Z</kbd> – undo
+* <kbd>Ctrl</kbd> + <kbd>Y</kbd> – redo
 
 Context menu
 * <kbd>Arrow Down &darr;</kbd> – move to the next option in context menu
