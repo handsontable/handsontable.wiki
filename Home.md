@@ -22,13 +22,17 @@ See the [Migration guide to 0.8.x](https://github.com/warpech/jquery-handsontabl
 
 ## Development
 
-Check out the guide on [Building](https://github.com/warpech/jquery-handsontable/wiki/Building) Handsontable using Grunt
+1. If you are contributing or just building Handsontable for your own purpose, check out the guide on [Building](https://github.com/warpech/jquery-handsontable/wiki/Building) using Grunt.
 
-If you would like to contribute, read our [Coding style](https://github.com/warpech/jquery-handsontable/wiki/Coding-style)
+2. If you would like to contribute, read our [CONTRIBUTING.md](https://github.com/handsontable/jquery-handsontable/blob/master/CONTRIBUTING.md) instructions.
 
-As part of our effort to improve Handsontable performance, we have created a page with [JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/JavaScript-&-DOM-performance-tips)
+3. Both open-source contributors and our own developers should follow the [Coding style](https://github.com/warpech/jquery-handsontable/wiki/Coding-style).
 
-Future versions of Handsontable will support [Web Components](https://github.com/warpech/jquery-handsontable/wiki/Web-Components).
+4. As part of our effort to improve Handsontable performance, we have created a page with [JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/JavaScript-&-DOM-performance-tips).
+
+5. For new versions, we follow the [Releasing a new version](https://github.com/handsontable/jquery-handsontable/wiki/Releasing-a-new-version-(internal-use)) guide.
+
+6. We have a [Smoke test scenario](https://github.com/handsontable/jquery-handsontable/wiki/Smoke-test-scenario) for things that need to be checked manually before each release.
 
 ## Future versions
 
