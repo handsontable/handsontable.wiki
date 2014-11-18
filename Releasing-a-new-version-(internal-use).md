@@ -10,6 +10,7 @@ To release a new version of Handsontable:
 3) On release branch:
  - run `grunt test` to make sure tests run in PhantomJS
  - run `grunt sauce` to make sure tests pass in other browsers
+ - perform the regression [Smoke test scenario](https://github.com/handsontable/jquery-handsontable/wiki/Smoke-test-scenario)
  - update files `package.json`, `handsontable.jquery.json`, `bower.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
  - run `grunt` to build a version with the new version number inside it
  - verify that `dist/jquery.handsontable.full.js` contains the new version number in second line
@@ -32,6 +33,9 @@ git checkout develop
 git push
 git push --tags
 ```
-7) Update the release notes at https://github.com/handsontable/jquery-handsontable/releases
 
-8) Shout about the new release on Twitter: https://twitter.com/handsontable
+7) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+
+8) Update the release notes at https://github.com/handsontable/jquery-handsontable/releases
+
+9) Shout about the new release on Twitter: https://twitter.com/handsontable
