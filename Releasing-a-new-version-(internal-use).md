@@ -1,20 +1,37 @@
-1. Put all changes you consider ready to `develop` branch
-2. Start a release (`git flow release start v0.9.13`). Git Flow will checkout the new release branch
-3. On release branch:
+> :bulb: Note that Handsontable always uses three-segment version numbers: `0.11.0`, `0.11.1`, `0.12.0`, etc.  
+For beta releases, we use `0.11.0-beta1`, `0.11.0-beta2`, etc.
+
+To release a new version of Handsontable:
+
+1) Put all changes you consider ready for release to `develop` branch.
+
+2) Start a release (`git flow release start 0.12.0`). Git Flow will checkout the new release branch.
+
+3) On release branch:
  - run `grunt test` to make sure tests run in PhantomJS
  - run `grunt sauce` to make sure tests pass in other browsers
- - update files `package.json`, `handsontable.jquery.json`, `bower.json` with next version number 0.9.13
+ - update files `package.json`, `handsontable.jquery.json`, `bower.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
  - run `grunt` to build a version with the new version number inside it
  - verify that `dist/jquery.handsontable.full.js` contains the new version number in second line
- - commit changes `git commit -m "Handsontable 0.9.13"`
-3. Finish the release `git flow release finish v0.9.13`. When asked for commit description, write the same as in previous commit ("Handsontable 0.9.13") Changes will be merged back to `master` and `develop` branch
-4. Update the website
+ - commit changes `git commit -m "0.12.0"`
+
+4) Finish the release `git flow release finish 0.12.0`. When asked for commit description, write the same as in previous commit (`0.12.0`). Changes will be automatically merged back to `master` and `develop` branch.
+
+5) Update the static website files
 ```
 git checkout gh-pages
 git merge master
 ```
-5. Push changes
+6) Push changes
 ```
+git checkout gh-pages
+git push
+git checkout master
+git push
+git checkout develop
 git push
 git push --tags
 ```
+7) Update the release notes at https://github.com/handsontable/jquery-handsontable/releases
+
+8) Shout about the new release on Twitter: https://twitter.com/handsontable
