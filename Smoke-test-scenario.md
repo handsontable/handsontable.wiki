@@ -32,3 +32,7 @@
 1. Double click on fixed corner cell B2 (*text editor appears in desired position*)
 1. Press <kbd>ESC</kbd> (*editor closes; B2 is selected*)
 
+# Plugins test
+1. Go to `demo/column_resize.html` and make sure that **Row & Column resize** works, also after table is scrolled vertically and horizontally
+2. Go to `demo/column_move.html` and make sure that **Row & Column move** works, also after table is scrolled vertically and horizontally
+3. Go to `demo/merge_cells.html` and make sure that merged cells render correctly when scrolling slowly to far column (P1) and far row (A20).
