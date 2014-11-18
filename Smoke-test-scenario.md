@@ -1,3 +1,5 @@
+> :bulb: Got some idea to make this test cover common error cases without adding many more steps? Contribute to this page!
+
 # Text editor test
 
 1. Go to `demo/scroll.html`
