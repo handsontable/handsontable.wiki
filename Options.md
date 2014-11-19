@@ -441,7 +441,7 @@ List of options that are interpreted by `handsontable()` constructor:
   startCols : Number (default <code>5</code>)
 </dt>
 <dd>
-  Initial number of rows. <strong>Notice:</strong> This option only has effect in Handsontable constructor and only if
+  Initial number of columns. <strong>Notice:</strong> This option only has effect in Handsontable constructor and only if
   <code>data</code> option is not provided
 </dd>
 
