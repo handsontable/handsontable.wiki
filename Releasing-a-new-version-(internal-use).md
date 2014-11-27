@@ -16,7 +16,7 @@ To release a new version of Handsontable:
  - verify that `dist/handsontable.full.js` contains the new version number in second line
  - commit changes `git commit -m "0.12.0"`
 
-4) Finish the release `git flow release finish 0.12.0`. When asked for commit description, write the same as in previous commit (`0.12.0`). Changes will be automatically merged back to `master` and `develop` branch.
+4) Finish the release `git flow release finish 0.12.0`. Changes will be automatically merged back to `master` and `develop` branch.
 
 5) On `master` branch, create a tag for the version: `git tag -a "0.12.0" -m "0.12.0"`. This tag will be picked up by Bower and GitHub Releases page automatically.
 
