@@ -1,13 +1,13 @@
 # Building your own Handsontable
 
-The build process is done using **[Grunt](http://gruntjs.com/)** tool and bunch of Grunt tasks that are defined in [package.json](https://github.com/warpech/jquery-handsontable).
+The build process is done using **[Grunt](http://gruntjs.com/)** tool and bunch of Grunt tasks that are defined in [package.json](https://github.com/handsontable/handsontable).
 
 During the build process, the source files located in directory `src/*` are transformed into output files:
 
- - `./dist/jquery.handsontable.js`
- - `./dist/jquery.handsontable.css`
- - `./dist/jquery.handsontable.full.js`
- - `./dist/jquery.handsontable.full.css` (more info about dist packages [here](https://github.com/warpech/jquery-handsontable/tree/master/dist))
+ - `./dist/handsontable.js`
+ - `./dist/handsontable.css`
+ - `./dist/handsontable.full.js`
+ - `./dist/handsontable.full.css` (more info about dist packages [here](https://github.com/handsontable/handsontable/tree/master/dist))
 
 It is advised that you never modify the above files but rather make changes in the `src/` directory and then run a proper build. This is especially important if you want to contribute your changes back to Handsontable using a pull request.
 
