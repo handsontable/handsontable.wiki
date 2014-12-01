@@ -400,31 +400,6 @@ $('#example2').handsontable('getInstance').addHook('afterChange', function() {
 
 </dl>
 
-## Proposed events in future versions
-<dl>
-  <dt>onValidate ()</dt>
-  <dd>Somewhat overlaps with "beforeChange". Please discuss in ticket <a
-    href="https://github.com/warpech/jquery-handsontable/issues/451">#451</a></dd>
-
-  <dt>onRowRender ()</dt>
-  <dd>Somewhat overlaps with "afterCreateRow". Please discuss in ticket <a
-    href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
-
-  <dt>onColRender ()</dt>
-  <dd>Somewhat overlaps with "afterCreateCol". Please discuss in ticket <a
-    href="https://github.com/warpech/jquery-handsontable/issues/346">#346</a></dd>
-
-  <dt>onContextMenu ()</dt>
-  <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/265">#265</a></dd>
-
-  <dt>beforePaste ()</dt>
-  <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/588">#588</a></dd>
-
-  <dt>onEditBegin ()</dt>
-  <dd>Please discuss in ticket <a href="https://github.com/warpech/jquery-handsontable/issues/628">#628</a></dd>
-
-</dl>
-
 ## Events available since 0.8
 <dl>
 
