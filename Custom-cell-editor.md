@@ -30,7 +30,7 @@ We will discuss each of those tasks in detail.
 #### Selecting proper editor for an active cell
 When user selects a cell `EditorManager` finds the editor class assigned to this cell, examining the value of `editor` property.
 You can define `editor` property globally (for all cells in table), per column (for all cells in column) or for each cell
-individually. For more details see [How cascading configuration works](https://github.com/warpech/jquery-handsontable/wiki/Options#how-does-cascading-configuration-work).
+individually. For more details see [How cascading configuration works](https://github.com/handsontable/handsontable/wiki/Options#how-does-cascading-configuration-work).
 
 //TODO: add link to registering editors
 
