@@ -16,4 +16,4 @@ More about cell renderers here: http://handsontable.com/demo/renderers.html
 
 This document answers migration issues reported in the Issues board:
 
-* [#419](https://github.com/warpech/jquery-handsontable/issues/419) - Styling does not reset
+* [#419](https://github.com/handsontable/handsontable/issues/419) - Styling does not reset
