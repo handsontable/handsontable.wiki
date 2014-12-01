@@ -1,6 +1,6 @@
 # Building your own Handsontable
 
-The build process is done using **[Grunt](http://gruntjs.com/)** tool and bunch of Grunt tasks that are defined in [package.json](https://github.com/handsontable/handsontable).
+The build process is done using **[Grunt](http://gruntjs.com/)** tool and bunch of Grunt tasks that are defined in [package.json](https://github.com/handsontable/handsontable/blob/master/package.json).
 
 During the build process, the source files located in directory `src/*` are transformed into output files:
 
