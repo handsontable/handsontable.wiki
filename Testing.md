@@ -2,13 +2,13 @@
 
 To run the Jasmine tests in your browser, go to the following pages:
 
-* [http://localhost/jquery-handsontable/test/jasmine/SpecRunner.html](http://localhost/jquery-handsontable/test/jasmine/SpecRunner.html) - (Handsontable main test suite)
-* [http://localhost/jquery-handsontable/test/jasmine/SpecRunner_wc.html](http://localhost/jquery-handsontable/test/jasmine/SpecRunner_wc.html) - (Handsontable Web Components test suite)
-* [http://localhost/jquery-handsontable/src/3rdparty/walkontable/test/jasmine/SpecRunner.html](http://localhost/jquery-handsontable/src/3rdparty/walkontable/test/jasmine/SpecRunner.html) - (Walkontable test suite)
+* [http://localhost/handsontable/test/jasmine/SpecRunner.html](http://localhost/handsontable/test/jasmine/SpecRunner.html) - (Handsontable main test suite)
+* [http://localhost/handsontable/test/jasmine/SpecRunner_wc.html](http://localhost/handsontable/test/jasmine/SpecRunner_wc.html) - (Handsontable Web Components test suite)
+* [http://localhost/handsontable/src/3rdparty/walkontable/test/jasmine/SpecRunner.html](http://localhost/handsontable/src/3rdparty/walkontable/test/jasmine/SpecRunner.html) - (Walkontable test suite)
 
 ## Testing with Grunt (CLI)
 
-To run Jasmine tests in your command line (using PhantomJS), first install Grunt (based on the instructions provided on page [Building](https://github.com/warpech/jquery-handsontable/wiki/Building)).
+To run Jasmine tests in your command line (using PhantomJS), first install Grunt (based on the instructions provided on page [Building](https://github.com/handsontable/handsontable/wiki/Building)).
 
 Useful commands:
 
