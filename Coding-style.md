@@ -4,11 +4,11 @@ The eight commandments of Handsontable coding style:
 
 2. We improve the code quality with every release.
 
-3. We test each release in recent versions of Firefox, Chrome, Safari and IE 8-11.
+3. We test each release in recent versions of Firefox, Chrome, Safari and IE 10+.
 
 4. Performance is the as number one priority:
   - always favour native DOM. We no longer use jQuery internally in our code
-  - check out our wiki page with [JavaScript & DOM performance tips](https://github.com/warpech/jquery-handsontable/wiki/JavaScript-&-DOM-performance-tips)
+  - check out our wiki page with [JavaScript & DOM performance tips](https://github.com/handsontable/handsontable/wiki/JavaScript-&-DOM-performance-tips)
 
 5. We write understandable code. A function should not be longer than 30 lines of code. If it is, divide it into smaller parts.
 
