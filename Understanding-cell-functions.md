@@ -27,7 +27,7 @@ This is because Handsontable:
 * calls `renderer` functions multiple times per cell - this can lead to having multiple copies of the same event listener attached to a cell
 * reuses table cell nodes during table scrolling and adding/removing new rows/columns - this can lead to having event listeners attached to the wrong cell
 
-Before deciding to attach an event listener in cell renderer make sure, that there is no [Handsontable event](https://github.com/warpech/jquery-handsontable/wiki/Events) that suits your needs. Using *Handsontable events* system is the safest way to respond to user actions.
+Before deciding to attach an event listener in cell renderer make sure, that there is no [Handsontable event](https://github.com/handsontable/handsontable/wiki/Events) that suits your needs. Using *Handsontable events* system is the safest way to respond to user actions.
 
 If you did't find a suitable *Handsontable event* put the cell content into a wrapping `<div>`, attach the event listener to the wrapper and then put it into the table cell.
 
@@ -134,7 +134,7 @@ $('#container').handsontable({
   ]
 })
 ```
-We take advantage of the [cascade configuration](https://github.com/warpech/jquery-handsontable/wiki/Options#how-does-cascading-configuration-work) and define a table with two columns, with `validator` set to `customValidator` function. We also set `type` of the first column to `password`. `Password` cell type does not define a validator function:
+We take advantage of the [cascade configuration](https://github.com/handsontable/handsontable/wiki/Options#how-does-cascading-configuration-work) and define a table with two columns, with `validator` set to `customValidator` function. We also set `type` of the first column to `password`. `Password` cell type does not define a validator function:
 ```javascript
 renderer: Handsontable.PasswordRenderer,
 editor: Handsontable.editors.PasswordEditor,
@@ -188,4 +188,3 @@ To get the actual cell function use appropriate *cell function getter*:
 * `getCellValidator(row, col)`
 
 Those functions will always return an appropriate value, regardless of whether cell functions have been defined directly or using a cell type.
-
