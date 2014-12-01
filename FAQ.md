@@ -44,7 +44,7 @@ Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which
 
 ### How to put a master checkbox in the column header
 
-This example shows a checkbox in the column header that switches all the cell checkboxes: http://jsfiddle.net/warpech/wpWMJ/ ([source](http://www.webdeveloper.com/forum/showthread.php?277523-How-to-add-a-checkbox-column-in-Handsontable&daysprune=30))
+This example shows a checkbox in the column header that switches all the cell checkboxes: http://jsfiddle.net/wpWMJ/105/ ([source](http://www.webdeveloper.com/forum/showthread.php?277523-How-to-add-a-checkbox-column-in-Handsontable&daysprune=30))
 
 ### How to change the number of options in autocomplete
 
@@ -67,7 +67,7 @@ But this will work only when you have specified `colWidths` options or if you de
 
 ### Have you maybe more complex demo
 
-This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/7/
+This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/90/
 
 ### I've sorted the table and now I keep getting the wrong row indices in event handlers
 See [Understanding column sorting plugin](https://github.com/handsontable/handsontable/wiki/Understanding-column-sorting-plugin) wiki page for a detailed exmplanation.
