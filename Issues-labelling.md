@@ -7,4 +7,4 @@ This page explains labels used in our GitHub Issues board
 
 ### Ticket closing
 
-Tickets that contain an answer from Handsontable team (@warpech, @codename-) without further feedback from the original poster, will be closed after a month of inactivity.
+Tickets that contain an answer from Handsontable team without further feedback from the original poster, will be closed after a month of inactivity.
