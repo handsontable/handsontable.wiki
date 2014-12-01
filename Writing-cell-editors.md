@@ -1,7 +1,5 @@
 # Editor lifecycle
 
-TODO: The below drawings should better be redrawn as swim-lane
-
 ## beginEditing
 
 ![editor beginediting](https://cloud.githubusercontent.com/assets/566463/3507269/98587248-067c-11e4-947a-cc6a514ec5a0.png)
