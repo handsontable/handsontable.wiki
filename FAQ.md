@@ -11,36 +11,36 @@ Perhaps you run default configuration, which does a lot of slow things for best 
 1. define a scrollable viewport (`height`, `width` options)
 2. define column widths (`colWidths` option)
 
-See [Options wiki page](https://github.com/warpech/jquery-handsontable/wiki/Options) for description.
+See [Options wiki page](https://github.com/handsontable/handsontable/wiki/Options) for description.
 
-All grids on [Scroll demo page](http://handsontable.com/demo/scroll.html) are configured like that and they efficiently render data source of 100k rows.
+All grids on [Scroll demo page](http://handsontable.com/demo/scroll.html) are configured like that and they efficiently render data source of 100k+ rows.
 
 ### I cannot find `<TD>` element for a cell
 
 Handsontable only renders visible part of the table. If the cell is outside of the viewport, the `<TD>` element does not exist for it.
 
-For more information, see docs about [getCell method](https://github.com/warpech/jquery-handsontable/wiki/Methods)
+For more information, see docs about [getCell method](https://github.com/handsontable/handsontable/wiki/Methods)
 
-<small>Related tickets: [#679](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/679)</small>
+<small>Related tickets: [#679](https://github.com/handsontable/handsontable/issues/669), [#242](https://github.com/handsontable/handsontable/issues/679)</small>
 
 ### I lose changes done to `<TD>` elements. How do I set custom style on `<TD>`?
 
 Use cell renderers for that. See [Renderer demo](http://handsontable.com/demo/renderers.html). 
 
-If you need to enforce cell rerendering (you shoudn't have to if you use cell renderers), then you can always use the provided [`render`](https://github.com/warpech/jquery-handsontable/wiki/Methods) method.
+If you need to enforce cell rerendering (you shoudn't have to if you use cell renderers), then you can always use the provided [`render`](https://github.com/handsontable/handsontable/wiki/Methods) method.
 
 ### I get InfinityLoop when change value in other cell using before/afterChange
 
 You need to add `source` flag into your methods call.
 
-In most cases it is a last parameter passed to a method (for more info see [Methods page](https://github.com/warpech/jquery-handsontable/wiki/Methods#set-data-methods)). 
+In most cases it is a last parameter passed to a method (for more info see [Methods page](https://github.com/handsontable/handsontable/wiki/Methods#set-data-methods)). 
 `source` is a second parameter in `beforeChange` & `afterChange` events. You need add simple if statement, for example: `if (source === 'my_source') return;`
 
 ### Table looks malformed in IE7
 
 Make sure that your document has a valid doctype (e.g. `<!doctype html>`), which triggers IE7 standards mode. It may not work correctly with XHTML and Transitional doctypes.
 
-<small>Related tickets: [#631](https://github.com/warpech/jquery-handsontable/issues/631)</small>
+<small>Related tickets: [#631](https://github.com/handsontable/handsontable/issues/631)</small>
 
 ### How to put a master checkbox in the column header
 
@@ -50,7 +50,7 @@ This example shows a checkbox in the column header that switches all the cell ch
 
 To provide different number of maximum visible options, add `options : { items : 10 }` (or another number) to column configuration. You can even set `options : { items : Infinity }` if you wish. Last example in [Autocomplete demo page](http://handsontable.com/demo/autocomplete.html) shows this in action.
 
-<small>Related tickets: [#669](https://github.com/warpech/jquery-handsontable/issues/669), [#242](https://github.com/warpech/jquery-handsontable/issues/242)</small>
+<small>Related tickets: [#669](https://github.com/handsontable/handsontable/issues/669), [#242](https://github.com/handsontable/handsontable/issues/242)</small>
 
 ### How to truncate text of cell
 
@@ -70,7 +70,7 @@ But this will work only when you have specified `colWidths` options or if you de
 This RGB <–> HEX calculator was created to show complex usage of Handsontable API: http://jsfiddle.net/ekvsU/7/
 
 ### I've sorted the table and now I keep getting the wrong row indices in event handlers
-See [Understanding column sorting plugin](https://github.com/warpech/jquery-handsontable/wiki/Understanding-column-sorting-plugin) wiki page for a detailed exmplanation.
+See [Understanding column sorting plugin](https://github.com/handsontable/handsontable/wiki/Understanding-column-sorting-plugin) wiki page for a detailed exmplanation.
 
 #### Did you not find your question here?
 Make sure that demo isn't already exist on [project page](http://handsontable.com/) before creating new issue with demo request.
