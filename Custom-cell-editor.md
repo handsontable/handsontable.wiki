@@ -295,10 +295,10 @@ PasswordEditor.prototype.createElements = function () {
     this.inputStyle = this.INPUT.style;
     this.inputStyle.width = 0;
     this.inputStyle.height = 0;
-    this.$input = $(this.INPUT);
 
     //Replace textarea with password input
-    $(this.INPUT_PARENT).empty().append(this.INPUT);
+    Handsontable.Dom.empty(this.INPUT_PARENT);
+    this.INPUT_PARENT.appendChild(this.INPUT);
 
 };
 ```
@@ -307,7 +307,8 @@ That's it! You can now use your new editor:
 
 ```javascript
 
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
