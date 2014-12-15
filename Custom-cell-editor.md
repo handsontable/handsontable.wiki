@@ -202,7 +202,7 @@ Displays the editor. In most cases this method can be as simple as:
 
 ```javascript
 CustomEditor.prototype.open = function(){
-    this.editorDiv.show();
+    this.editorDiv.style.display = '';
 };
 ```
 
@@ -213,7 +213,7 @@ Hides the editor after cell value has been changed.  In most cases this method c
 
 ```javascript
 CustomEditor.prototype.close = function(){
-    this.editorDiv.hide();
+    this.editorDiv.style.display = 'none';
 };
 ```
 
@@ -501,32 +501,35 @@ Most of the work is done. Now we just need to implement all the editor specific 
 so those methods will be only few lines of code.
 
 ```javascript
-SelectEditor.prototype.val = function (value) {
-     if ( typeof value == 'undefined' ) {
-       //if invoked without arguments, act like getter
-       return this.select.val();
-     } else {
-       // otherwise act like setter
-       this.select.val(value);
-     }
+SelectEditor.prototype.getValue = function () {
+  return this.select.value;
+};
+
+SelectEditor.prototype.setValue = function (value) {
+  this.select.value = value;
 };
 
 SelectEditor.prototype.open = function () {
-     //sets <select> dimensions to match cell size
-     this.select.css({
-       height: $(this.TD).height(),
-       'min-width' : $(this.TD).outerWidth()
-     });
+    var width = Handsontable.Dom.outerWidth(this.TD);
+    var height = Handsontable.Dom.outerHeight(this.TD);
+    var rootOffset = Handsontable.Dom.offset(this.instance.rootElement);
+    var tdOffset = Handsontable.Dom.offset(this.TD);
 
-    //display the list
-    this.select.show();
+    //sets <select> dimensions to match cell size
+    this.select.style.height = height + 'px';
+    this.select.style.minWidth = width + 'px';
 
     //make sure that list positions matches cell position
-    this.select.offset($(this.TD).offset());
+    this.select.style.top = tdOffset.top - rootOffset.top + 'px';
+    this.select.style.left = tdOffset.left - rootOffset.left + 'px';
+    this.select.style.margin = '0px';
+
+    //display the list
+    this.select.style.display = '';
 };
 
 SelectEditor.prototype.close = function () {
-     this.select.hide();
+     this.select.style.display = 'none';
 };
 
 ```
@@ -550,8 +553,9 @@ class function as value of `editor` property.
 * PLACE EDITOR CODE HERE
 *
 */
+var container = document.getElementById('container');
 
-$('#container').handsontable({
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {},
