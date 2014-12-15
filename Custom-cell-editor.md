@@ -389,12 +389,12 @@ it's best to perform it once and reuse the produced HTML nodes throughout the li
 ```javascript
 SelectEditor.prototype.init = function(){
    // Create detached node, add CSS class and make sure its not visible
-   this.select = $('<select></select>')
-     .addClass('htSelectEditor')
-     .hide();
+    this.select = document.createElement('SELECT');
+    Handsontable.Dom.addClass(this.select, 'htSelectEditor');
+    this.select.style.display = 'none';
 
    // Attach node to DOM, by appending it to the container holding the table
-   this.instance.rootElement.append(this.select);
+   this.instance.rootElement.appendChild(this.select);
 };
 ```
 
@@ -420,7 +420,8 @@ empty.
 We want to be able to define an option list like so:
 
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
@@ -444,50 +445,53 @@ There is no (easy) way to get to the value of `selectOptions`. Even if we could 
 
 
 ```javascript
-// Create options in open() method
-SelectEditor.prototype.open = function(){
-
-  var options = this.cellProperties.selectOptions || [];
-
-  var optionElements = options.map(function(option){
-      var optionElement = $('<option />');
-      optionElement.val(option);
-      optionElement.html(option);
-
-      return optionElement
-  });
-
-  this.select.empty();
-  this.select.append(optionElements);
-
-
-  //here we will put some code that actually displays the <select>
-
-};
-```
-
-```javascript
 // Create options in prepare() method
 SelectEditor.prototype.prepare = function(){
 
     //Remember to invoke parent's method
     Handsontable.editors.BaseEditor.prototype.prepare.apply(this, arguments);
 
-    var options = this.cellProperties.selectOptions || [];
+    var selectOptions = this.cellProperties.selectOptions;
+    var options;
 
-    var optionElements = options.map(function(option){
-        var optionElement = $('<option />');
-        optionElement.val(option);
-        optionElement.html(option);
+    if (typeof selectOptions == 'function'){
+      options =  this.prepareOptions(selectOptions(this.row, this.col, this.prop))
+    } else {
+      options =  this.prepareOptions(selectOptions);
+    }
 
-        return optionElement
-    });
+    Handsontable.Dom.empty(this.select);
 
-    this.select.empty();
-    this.select.append(optionElements);
-
+    for (var option in options){
+      if (options.hasOwnProperty(option)){
+        var optionElement = document.createElement('OPTION');
+        optionElement.value = option;
+        Handsontable.Dom.fastInnerHTML(optionElement, options[option]);
+        this.select.appendChild(optionElement);
+      }
+    }
 };
 
+```
+Where the `prepareOptions` method is:
+
+```javascript
+SelectEditor.prototype.prepareOptions = function(optionsToPrepare){
+
+    var preparedOptions = {};
+
+    if (Handsontable.helper.isArray(optionsToPrepare)){
+      for(var i = 0, len = optionsToPrepare.length; i < len; i++){
+        preparedOptions[optionsToPrepare[i]] = optionsToPrepare[i];
+      }
+    }
+    else if (typeof optionsToPrepare == 'object') {
+      preparedOptions = optionsToPrepare;
+    }
+
+    return preparedOptions;
+
+};
 ```
 
 Task three: **DONE**
