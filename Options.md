@@ -637,15 +637,15 @@ The above notation will result in all TDs being *read only*, except for first co
 
 ##### 1. Constructor
 
-Configuration options that are provided using first-level `handsontable({option: "value"})` and `updateSettings` method.
+Configuration options that are provided using first-level `Handsontable(container, {option: "value"})` and `updateSettings` method.
 
 ##### 2. Columns
 
-Configuration options that are provided using second-level object `handsontable({columns: {option: "value"}]})`
+Configuration options that are provided using second-level object `Handsontable(container, {columns: {option: "value"}]})`
 
 ##### 3. Cells
 
-Configuration options that are provided using second-level function `handsontable({cells: function: (row, col, prop){ /* ... */}})`
+Configuration options that are provided using second-level function `Handsontable(container, {cells: function: (row, col, prop){ /* ... */}})`
 
 ### Architecture performance
 
