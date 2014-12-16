@@ -200,7 +200,7 @@ Displays the editor. In most cases this method can be as simple as:
 
 ```javascript
 CustomEditor.prototype.open = function(){
-    this.editorDiv.show();
+    this.editorDiv.style.display = '';
 };
 ```
 
@@ -211,7 +211,7 @@ Hides the editor after cell value has been changed.  In most cases this method c
 
 ```javascript
 CustomEditor.prototype.close = function(){
-    this.editorDiv.hide();
+    this.editorDiv.style.display = 'none';
 };
 ```
 
@@ -287,25 +287,24 @@ PasswordEditor.prototype.createElements = function () {
     Handsontable.editors.TextEditor.prototype.createElements.apply(this, arguments);
 
     //Create password input and update relevant properties
-    this.INPUT = document.createElement('input');
-    this.INPUT.setAttribute('type', 'password');
-    this.INPUT.className = 'handsontableInput';
-    this.inputStyle = this.INPUT.style;
-    this.inputStyle.width = 0;
-    this.inputStyle.height = 0;
-    this.$input = $(this.INPUT);
+    this.TEXTAREA = document.createElement('input');
+    this.TEXTAREA.setAttribute('type', 'password');
+    this.TEXTAREA.className = 'handsontableInput';
+    this.textareaStyle = this.TEXTAREA.style;
+    this.textareaStyle.width = 0;
+    this.textareaStyle.height = 0;
 
     //Replace textarea with password input
-    $(this.INPUT_PARENT).empty().append(this.INPUT);
-
+    Handsontable.Dom.empty(this.TEXTAREA_PARENT);
+    this.TEXTAREA_PARENT.appendChild(this.TEXTAREA);
 };
 ```
 
 That's it! You can now use your new editor:
 
 ```javascript
-
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
@@ -387,12 +386,12 @@ it's best to perform it once and reuse the produced HTML nodes throughout the li
 ```javascript
 SelectEditor.prototype.init = function(){
    // Create detached node, add CSS class and make sure its not visible
-   this.select = $('<select></select>')
-     .addClass('htSelectEditor')
-     .hide();
+    this.select = document.createElement('SELECT');
+    Handsontable.Dom.addClass(this.select, 'htSelectEditor');
+    this.select.style.display = 'none';
 
    // Attach node to DOM, by appending it to the container holding the table
-   this.instance.rootElement.append(this.select);
+   this.instance.rootElement.appendChild(this.select);
 };
 ```
 
@@ -418,12 +417,13 @@ empty.
 We want to be able to define an option list like so:
 
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
             editor: SelectEditor,
-            selectOptions: ['option1', 'option2', `option3']
+            selectOptions: ['option1', 'option2', 'option3']
         }
     ]
 });
@@ -440,30 +440,6 @@ There is no (easy) way to get to the value of `selectOptions`. Even if we could 
  The only thing to keep in mind is that we should always invoke `BaseEditor's` original method when overriding `prepare()`.
   `BaseEditor.prototype.prepare()` sets some important properties, which are used by other editor methods.
 
-
-```javascript
-// Create options in open() method
-SelectEditor.prototype.open = function(){
-
-  var options = this.cellProperties.selectOptions || [];
-
-  var optionElements = options.map(function(option){
-      var optionElement = $('<option />');
-      optionElement.val(option);
-      optionElement.html(option);
-
-      return optionElement
-  });
-
-  this.select.empty();
-  this.select.append(optionElements);
-
-
-  //here we will put some code that actually displays the <select>
-
-};
-```
-
 ```javascript
 // Create options in prepare() method
 SelectEditor.prototype.prepare = function(){
@@ -471,21 +447,45 @@ SelectEditor.prototype.prepare = function(){
     //Remember to invoke parent's method
     Handsontable.editors.BaseEditor.prototype.prepare.apply(this, arguments);
 
-    var options = this.cellProperties.selectOptions || [];
+    var selectOptions = this.cellProperties.selectOptions;
+    var options;
 
-    var optionElements = options.map(function(option){
-        var optionElement = $('<option />');
-        optionElement.val(option);
-        optionElement.html(option);
+    if (typeof selectOptions == 'function'){
+      options =  this.prepareOptions(selectOptions(this.row, this.col, this.prop))
+    } else {
+      options =  this.prepareOptions(selectOptions);
+    }
 
-        return optionElement
-    });
+    Handsontable.Dom.empty(this.select);
 
-    this.select.empty();
-    this.select.append(optionElements);
+    for (var option in options){
+      if (options.hasOwnProperty(option)){
+        var optionElement = document.createElement('OPTION');
+        optionElement.value = option;
+        Handsontable.Dom.fastInnerHTML(optionElement, options[option]);
+        this.select.appendChild(optionElement);
+      }
+    }
+};
+```
+Where the `prepareOptions` is:
+```javascript
+SelectEditor.prototype.prepareOptions = function(optionsToPrepare){
+
+    var preparedOptions = {};
+
+    if (Handsontable.helper.isArray(optionsToPrepare)){
+      for(var i = 0, len = optionsToPrepare.length; i < len; i++){
+        preparedOptions[optionsToPrepare[i]] = optionsToPrepare[i];
+      }
+    }
+    else if (typeof optionsToPrepare == 'object') {
+      preparedOptions = optionsToPrepare;
+    }
+
+    return preparedOptions;
 
 };
-
 ```
 
 Task three: **DONE**
@@ -496,31 +496,35 @@ so those methods will be only few lines of code.
 
 ```javascript
 SelectEditor.prototype.getValue = function () {
-   return this.select.val();
+  return this.select.value;
 };
 
 SelectEditor.prototype.setValue = function (value) {
-   this.select.val(value);
+  this.select.value = value;
 };
 
 SelectEditor.prototype.open = function () {
-     //sets <select> dimensions to match cell size
-     this.select.css({
-       height: $(this.TD).height(),
-       'min-width' : $(this.TD).outerWidth()
-     });
+    var width = Handsontable.Dom.outerWidth(this.TD);
+    var height = Handsontable.Dom.outerHeight(this.TD);
+    var rootOffset = Handsontable.Dom.offset(this.instance.rootElement);
+    var tdOffset = Handsontable.Dom.offset(this.TD);
 
-    //display the list
-    this.select.show();
+    //sets <select> dimensions to match cell size
+    this.select.style.height = height + 'px';
+    this.select.style.minWidth = width + 'px';
 
     //make sure that list positions matches cell position
-    this.select.offset($(this.TD).offset());
+    this.select.style.top = tdOffset.top - rootOffset.top + 'px';
+    this.select.style.left = tdOffset.left - rootOffset.left + 'px';
+    this.select.style.margin = '0px';
+
+    //display the list
+    this.select.style.display = '';
 };
 
 SelectEditor.prototype.close = function () {
-     this.select.hide();
+     this.select.style.display = 'none';
 };
-
 ```
 
 The implementations of `getValue()`, `setValue()` and `close()` are self-explanatory, but `open()` requires a few words of comment. First of all,
@@ -543,7 +547,8 @@ class function as value of `editor` property.
 *
 */
 
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {},
@@ -580,34 +585,36 @@ Here's how the listener function could look like:
 var onBeforeKeyDown = function (event) {
 
     var instance = this; //context of listener function is always set to Handsontable.Core instance
-    var editor = this.getActiveEditor();
+    var editor = instance.getActiveEditor();
+    var selectedIndex = editor.select.selectedIndex;
+
+    Handsontable.Dom.enableImmediatePropagation(event);
 
     switch (event.keyCode){
-    case Handsontable.helper.keyCode.ARROW_UP:
+      case Handsontable.helper.keyCode.ARROW_UP:
 
-      var previousOption = editor.select.find('option:selected').prev();
+        var previousOption = editor.select.options[selectedIndex - 1];
 
-      if (previousOption.length == 1){          // if previous option exists
-        previousOption.prop('selected', true);  // mark it as selected
-      }
+        if (previousOption) {                           // if previous option exists
+          editor.select.value = previousOption.value;   // mark it as selected
+        }
 
-      event.stopImmediatePropagation();         // prevent EditorManager from processing this event
-      event.preventDefault();                   // prevent browser from scrolling the page up
-      break;
+        event.stopImmediatePropagation();               // prevent EditorManager from processing this event
+        event.preventDefault();                         // prevent browser from scrolling the page up
+        break;
 
-    case Handsontable.helper.keyCode.ARROW_DOWN:
+      case Handsontable.helper.keyCode.ARROW_DOWN:
 
-      var nextOption = editor.select.find('option:selected').next();
+        var nextOption = editor.select.options[selectedIndex + 1];
 
-      if (nextOption.length == 1){              // if next option exists
-        nextOption.prop('selected', true);      // mark it as selected
-      }
+        if (nextOption) {                               // if previous option exists
+          editor.select.value = nextOption.value;       // mark it as selected
+        }
 
-      event.stopImmediatePropagation();         // prevent EditorManager from processing this event
-      event.preventDefault();                   // prevent browser from scrolling the page down
-      break;
-    }
-};
+        event.stopImmediatePropagation();               // prevent EditorManager from processing this event
+        event.preventDefault();                         // prevent browser from scrolling the page up
+        break;
+}
 ```
 
 The first two lines of `onBeforeKeyDown()` are the most important. First of all, in listeners `this` is set to instance
@@ -623,23 +630,79 @@ The rest of the code should be quite clear. Now all we have to do is register ou
 
 ```javascript
 SelectEditor.prototype.open = function () {
-    this.select.css({
-      height: $(this.TD).height(),
-      'min-width' : $(this.TD).outerWidth()
-    });
+    var width = Handsontable.Dom.outerWidth(this.TD);
+    var height = Handsontable.Dom.outerHeight(this.TD);
+    var rootOffset = Handsontable.Dom.offset(this.instance.rootElement);
+    var tdOffset = Handsontable.Dom.offset(this.TD);
 
-    this.select.show();
-    this.select.offset($(this.TD).offset());
+    this.select.style.height = height + 'px';
+    this.select.style.minWidth = width + 'px';
+    this.select.style.top = tdOffset.top - rootOffset.top + 'px';
+    this.select.style.left = tdOffset.left - rootOffset.left + 'px';
+    this.select.style.margin = '0px';
+    this.select.style.display = '';
 
     this.instance.addHook('beforeKeyDown', onBeforeKeyDown);       // register listener
 };
 
 SelectEditor.prototype.close = function () {
-    this.select.hide();
-
+    this.select.style.display = 'none';
     this.instance.removeHook('beforeKeyDown', onBeforeKeyDown);    // remove listener
 };
+```
+Additionally, due to the recent change in the positioning of the overlays (fixed columns, rows, headers etc.) we need to set the css transform property. We'll use the `Handsontable.Dom`'s `getCssTransform` and `resetCssTransform` to get the correct values:
+```javascript
+SelectEditor.prototype.open = function () {
+    var width = Handsontable.Dom.outerWidth(this.TD); //important - group layout reads together for better performance
+    var height = Handsontable.Dom.outerHeight(this.TD);
+    var rootOffset = Handsontable.Dom.offset(this.instance.rootElement);
+    var tdOffset = Handsontable.Dom.offset(this.TD);
+    var editorSection = this.checkEditorSection();
+    var cssTransformOffset;
 
+    switch(editorSection) {
+      case 'top':
+        cssTransformOffset = Handsontable.Dom.getCssTransform(this.instance.view.wt.wtScrollbars.vertical.clone.wtTable.holder.parentNode);
+        break;
+      case 'left':
+        cssTransformOffset = Handsontable.Dom.getCssTransform(this.instance.view.wt.wtScrollbars.horizontal.clone.wtTable.holder.parentNode);
+        break;
+      case 'corner':
+        cssTransformOffset = Handsontable.Dom.getCssTransform(this.instance.view.wt.wtScrollbars.corner.clone.wtTable.holder.parentNode);
+        break;
+    }
+
+    var selectStyle = this.select.style;
+
+    if(cssTransformOffset && cssTransformOffset != -1) {
+      selectStyle[cssTransformOffset[0]] = cssTransformOffset[1];
+    } else {
+      Handsontable.Dom.resetCssTransform(this.select);
+    }
+
+    selectStyle.height = height + 'px';
+    selectStyle.minWidth = width + 'px';
+    selectStyle.top = tdOffset.top - rootOffset.top + 'px';
+    selectStyle.left = tdOffset.left - rootOffset.left + 'px';
+    selectStyle.margin = '0px';
+    selectStyle.display = '';
+
+    this.instance.addHook('beforeKeyDown', onBeforeKeyDown);
+  };
+
+SelectEditor.prototype.checkEditorSection = function () {
+    if(this.row < this.instance.getSettings().fixedRowsTop) {
+      if(this.col < this.instance.getSettings().fixedColumnsLeft) {
+        return 'corner';
+      } else {
+        return 'top';
+      }
+    } else {
+      if(this.col < this.instance.getSettings().fixedColumnsLeft) {
+        return 'left';
+      }
+    }
+};
 ```
 
 Go ahead and test it!
@@ -738,7 +801,8 @@ Handsontable.editors.CustomEditor = CustomEditor;
 From now on, you can use `CustomEditor` like so:
 
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
