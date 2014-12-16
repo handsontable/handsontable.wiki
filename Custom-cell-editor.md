@@ -426,7 +426,7 @@ var hot = new Handsontable(container, {
     columns: [
         {
             editor: SelectEditor,
-            selectOptions: ['option1', 'option2', `option3']
+            selectOptions: ['option1', 'option2', 'option3']
         }
     ]
 });
