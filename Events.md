@@ -3,9 +3,10 @@ Handsontable events are the common interface that function in 2 ways: as **callb
 Using events as callbacks (better example on pages [Callbacks](http://handsontable.com/demo/callbacks.html) and [Ajax](http://handsontable.com/demo/ajax.html)):
 
 ```javascript
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example1');
+var hot = new Handsontable(exampleContainer, {
   afterChange: function(changes, source) {
-    $.ajax({
+    ajax({
       url: "save.php",
       data: change
     });
@@ -13,26 +14,30 @@ $('div#example1').handsontable({
 });
 ```
 
+_Note, for the use of our ajax demos we use a small helper function to send the ajax requests. If you'd like to check it out, see [the sample.js file](https://github.com/handsontable/handsontable/blob/master/demo/js/samples.js#L56-L81)_
+
 Using events as plugin hooks:
 
 ```javascript
-$('#example1').handsontable({
+var exampleContainer1 = document.getElementById('example1');
+var hot1 = new Handsontable(exampleContainer1, {
   'myPlugin': true
 });
 
-$('#example2').handsontable({
+var exampleContainer2 = document.getElementById('example2');
+var hot2 = new Handsontable(exampleContainer2, {
   'myPlugin': false
 });
 
 //global hook
-Handsontable.PluginHooks.add('afterChange', function() {
+Handsontable.hooks.add('afterChange', function() {
   if(this.getSettings().myPlugin) {
     //function body - will only run in #example1
   }  
 });
 
 //local hook (has same effect as a callback)
-$('#example2').handsontable('getInstance').addHook('afterChange', function() {
+hot2.addHook('afterChange', function() {
   //function body - will only run in #example2
 });
 ```
