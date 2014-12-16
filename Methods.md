@@ -8,20 +8,15 @@ These are 3 equal ways to call a Handsontable method:
 
 ```javascript
 //all following examples assume that you constructed Handsontable like this
-$('div#example1').handsontable(options);
+var exampleContainer1 = document.getElementById('example1');
+var ht = new Handsontable(exampleContainer1, options);
 
-//now, to use setDataAtCell method, you can either:
-
-//1. get the instance using jQuery wrapper and then call method on the instance (RECOMMENDED)
-var ht = $('#example1').handsontable('getInstance');
+//now, to use setDataAtCell method, you can call method on the instance returned by the constructor (RECOMMENDED)
 ht.setDataAtCell(0, 0, 'new value');
-
-//2. OR, call the method using jQuery wrapper (short but hard to read)
+```
+Alternatively, you can call the method using jQuery wrapper (**obsolete**, requires initialization using [our jQuery guide](http://handsontable.com/demo/jquery.html)
+```javascript
 $('#example1').handsontable('setDataAtCell', 0, 0, 'new value');
-
-//3. OR, get the instance using $.data and then call method on the instance (obsolete)
-var ht = $('#example1').data('handsontable');
-ht.setDataAtCell(0, 0, 'new value');
 ```
 
 ## Methods
