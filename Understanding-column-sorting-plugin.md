@@ -21,26 +21,27 @@ As all settings, `columnSorting` can be altered during the lifetime of a table, 
 Examples:
 ```javascript
 //enables the plugin, but does not sort the table
-$('#example').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
 	columnSorting: true 		
 });
 
 //enables the plugin and sort the table by the values from the first column in ascending order
-$('#example').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
 	columnSorting: { 	 	
 		column: 0
 	}
 });
 
 //enables the plugin and sort the table by the values from the first column in descending order
-$('#example').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
 	columnSorting: { 	 	
 		column: 0
 		sortOrder: false
 	}
 });
-
-var hot = $('#example').handsontable('getInstance');
 
 //diables plugin
 hot.updateSettings({
@@ -52,7 +53,7 @@ hot.updateSettings({
 To check whether sorting has been enabled for a particular Handsontable instance, use `sortingEnabled` property.
 
 ```javascript
-$('#example').handsontable('getInstance').sortingEnabled ? doSomething() : doSomethingElse();
+hot.sortingEnabled ? doSomething() : doSomethingElse();
 ```
 
 The fact that column sorting has been enabled, does not imply, that the table content is sorted. To check whether a table has been sorted you can check the `sortColumn` property. If table instance has this property defined then it has been sorted. The value of `sortColumn` is the index of a column by which the table has been sorted. Additionally, you can check sorting order using `sortOrder` property. If `sortOrder` is `true`, then the order is ascending, otherwise, the order is descending.
@@ -81,8 +82,6 @@ The last recommended way of sorting the table is using the `sort()` method. When
 
 Example:
 ```javascript
-var hot = $('#example').handsontable('getInstance');
-
 if (hot.sortingEnabled) {
   hot.sort(0, false); //will sort table using values from the first column in descending order
 }
