@@ -183,7 +183,7 @@ var hot = new Handsontable(container, {
   ]
 });
 
-var cellProperties = hot.getCellMeta(0, 0) //get cell properties for cell [0, 0]
+var cellProperties = hot.getCellMeta(0, 0); //get cell properties for cell [0, 0]
 cellProperties.renderer;  //undefined
 cellProperties.editor;    //undefined
 cellProperties.validator; //undefined
