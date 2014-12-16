@@ -62,7 +62,8 @@ Cell type is represented by a string i.e. `"text"`, `"numeric"`, `"date"`. Each 
 
 so instead of writing
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
     {
       renderer: Handsontable.NumericRenderer,
@@ -74,7 +75,8 @@ $('#container').handsontable({
 ```
 you can simply write
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
     {
       type: 'numeric'
@@ -101,7 +103,8 @@ Handsontable comes with 9 types:
 ###Precedence 
 It is possible to define the `type` option together with options such as `renderer`, `editor` or `validator`. Lets look at this example:
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
     {
       type: 'numeric',
@@ -112,7 +115,8 @@ $('#container').handsontable({
 ```
 We defined the `type` for all cells in a column to be `numeric`. Besides that, we also defined a validator function directly. In Handsontable, cell functions defined directly always take precedence over functions associated with cell type, so the above configuration is equivalent to:
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
     {
       renderer: Handsontable.NumericRenderer,
@@ -124,7 +128,8 @@ $('#container').handsontable({
 ```
 There is one more way you can define the configuration using types:
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   validator: customValidator, //validator function defined elsewhere
   columns: [
     {
@@ -142,7 +147,8 @@ validator: undefined
 ```
 Because ```type: 'password'``` is a more specific configuration for the cells in the first column, than the ```validator: customValidator```, cell functions associated with the `password` type takes precedence over the functions defined on the higher level of configuration. Therefore, the equivalent configuration is:
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
    {
       renderer: Handsontable.PasswordRenderer,
@@ -168,7 +174,8 @@ cellProperties.validator; //get cell validator
 ```
 However, you have to remember that `getCellMeta()` return cell properties "as they are", which means that if you use cell type to set cell functions, instead of defining functions directly those cell functions will be `undefined`:
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
   columns: [
     {
       type: 'numeric'
@@ -176,7 +183,7 @@ $('#container').handsontable({
   ]
 });
 
-var cellProperties = $('#container').handsontable('getCellMeta', 0, 0) //get cell properties for cell [0, 0]
+var cellProperties = hot.getCellMeta(0, 0) //get cell properties for cell [0, 0]
 cellProperties.renderer;  //undefined
 cellProperties.editor;    //undefined
 cellProperties.validator; //undefined
