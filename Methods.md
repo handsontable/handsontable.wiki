@@ -4,7 +4,7 @@ After Handsontable is constructed, you can modify the grid behavior using the av
 
 ## How to call methods
 
-These are 3 equal ways to call a Handsontable method:
+These are 2 equal ways to call a Handsontable method:
 
 ```javascript
 //all following examples assume that you constructed Handsontable like this
