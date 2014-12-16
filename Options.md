@@ -12,14 +12,15 @@ On this page:
 Constructor options are applied using an object literal passed as a first argument to the Handsontable constructor. Example:
 
 ```javascript
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example1');
+var hot = new Handsontable(exampleContainer, {
  data: myArray,
  width: 400,
  height: 300
 })
 ```
 
-List of options that are interpreted by `handsontable()` constructor:
+List of options that are interpreted by `Handsontable()` constructor:
 
 <dl>
 
@@ -212,7 +213,7 @@ List of options that are interpreted by `handsontable()` constructor:
 </dt>
 <dd>
   Defines cursor move after <kbd>ENTER</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>ENTER</kbd> uses negative vector). Can be
-  an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code>
+  an object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>DOM Event</code>
   object received after a <kbd>ENTER</kbd> key has been pressed. This <code>event</code> object can be used to check
   whether user pressed <kbd>ENTER</kbd> or <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>.
 </dd>
@@ -467,7 +468,7 @@ List of options that are interpreted by `handsontable()` constructor:
 </dt>
 <dd>
   Defines cursor move after <kbd>TAB</kbd> is pressed (<kbd>SHIFT</kbd>+<kbd>TAB</kbd> uses negative vector). Can be an
-  object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>jQuery.Event</code>
+  object or a function that returns an object. The <code>event</code> argument passed to the function is a <code>DOM Event</code>
   object received after a <kbd>TAB</kbd> key has been pressed. This <code>event</code> object can be used to check
   whether user pressed <kbd>TAB</kbd> or <kbd>SHIFT</kbd> + <kbd>TAB</kbd>.
 </dd>
@@ -501,7 +502,8 @@ List of options that are interpreted by `handsontable()` constructor:
 Column options are applied as `columns` property passed to the Handsontable constructor. Example:
 
 ```javascript
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
   columns: [
     {
      //column options for the first column
@@ -581,7 +583,8 @@ The list below presents some, but not all column options. Additional options may
 Any constructor or column option may be overwritten for a particular cell (row/column combination), using `cell` array passed to the Handsontable constructor. Example:
 
 ```javascript
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
  cell: [
   {row: 0, col: 0, readOnly: true}
  ]
@@ -591,7 +594,8 @@ $('div#example1').handsontable({
 Or using `cells` function property to the Handsontable constructor. Example:
 
 ```javascript
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
   cells: function (row, col, prop) {
     var cellProperties = {}
     if(row === 0 && col === 0) {
@@ -609,7 +613,8 @@ Handsontable 0.9 and newer is using *Cascading Configuration*, which is fast way
 Consider the following example:
 
 ```js
-$('div#example1').handsontable({
+var exampleContainer = document.getElementById('example');
+var hot = new Handsontable(exampleContainer, {
   readOnly: true,
   columns: [
     {readOnly: false},
