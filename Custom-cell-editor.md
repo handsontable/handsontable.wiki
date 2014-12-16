@@ -811,7 +811,8 @@ Handsontable.editors.CustomEditor = CustomEditor;
 From now on, you can use `CustomEditor` like so:
 
 ```javascript
-$('#container').handsontable({
+var container = document.getElementById('container');
+var hot = new Handsontable(container, {
     data: someData,
     columns: [
         {
