@@ -24,7 +24,7 @@ List of options that are interpreted by `Handsontable()` constructor:
 
 <dl>
 
-<dt>autoColumnSize : Boolean (default <code>true</code>)</dt>
+<dt>autoColumnSize : Boolean (default <code>false</code> if colWidths is set, <code>true</code> otherwise)</dt>
 <dd>Setting to true enables the autoColumnSize plugin, which makes sure each
   column gets enough space to show its content.
 </dd>
