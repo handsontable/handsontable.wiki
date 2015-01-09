@@ -164,10 +164,11 @@ This is the list of available public methods, grouped by their functionality:
 ### Cell methods
 
 <dl>
-  <dt>getCell (<code>row: Number</code>, <code>col: Number</code>)</dt>
+  <dt>getCell (<code>row: Number</code>, <code>col: Number</code>, <code>topmost: Boolean</code>)</dt>
     <dd>
 	  Returns TD element for given <code>row</code>, <code>col</code> if it is rendered on screen.
 	  <br>Returns <code>null</code> if the TD is not rendered on screen (probably because that part of table is not visible).
+<br><br>If the third parameter is <code>true</code>, returns the topmost cell from all overlays (such as fixed rows/columns).
 	</dd>
 
   <dt>getCellMeta (<code>row: Number</code>, <code>col: Number</code>)</dt>
