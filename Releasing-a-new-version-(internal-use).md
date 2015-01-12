@@ -38,6 +38,8 @@ git push --tags
 
 8) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
 
-9) Update the release notes at https://github.com/handsontable/handsontable/releases
+9) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
 
-10) Shout about the new release on Twitter: https://twitter.com/handsontable
+10) Update the release notes at https://github.com/handsontable/handsontable/releases
+
+11) Shout about the new release on Twitter: https://twitter.com/handsontable
