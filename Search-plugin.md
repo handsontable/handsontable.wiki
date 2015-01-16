@@ -2,7 +2,7 @@ Search plugin provides an easy interface to perform data search across Handsonta
 
 First thing you should do, is enabling the plugin by setting the <code>search</code> option to <code>true</code>. When enabled, <code>searchPlugin</code> exposes a new method <code>query(queryStr)</code>, where <code>queryStr</code> is a string to find within the table. By default, the search is case insensitive.
 
-###<code>query(queryStr, [callback, [queryMethod]])</code> method
+###<code>query(queryStr, [callback], [queryMethod])</code> method
 <code>query</code> method does 2 things. First of all, it returns an array of search results. Every element is an objects containing 3 properties:
  <ul>
      <li><code>row</code> &ndash; index of the row where the value has been found</li>
