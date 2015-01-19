@@ -46,8 +46,6 @@ The default <code>callback</code> is responsible for setting the <code>isSearchR
 ```javascript
  Handsontable.Search.DEFAULT_CALLBACK = function (instance, row, col, data, testResult) {
    instance.getCellMeta(row, col).isSearchResult = testResult;
- };  Handsontable.Search.DEFAULT_CALLBACK = function (instance, row, col, data, testResult) {
-   instance.getCellMeta(row, col).isSearchResult = testResult;
  };
 ```
 
