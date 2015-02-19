@@ -566,6 +566,9 @@ The list below presents some, but not all column options. Additional options may
       myRenderer</code>
   </dd>
 
+  <dt>trimWhitespace : Boolean (default <code>"true"</code>)</dt>
+  <dd>Make Handsontable trim the whitespace from entered content.</dd>
+
   <dt>validator (<code>value: Mixed</code>, <code>callback: Function</code>)
     <br>validator : RegExp Object
   </dt>
