@@ -41,7 +41,7 @@ This is the list of available public methods, grouped by their functionality:
 	</dd>
 
 <dt>getCellRenderer (<code>row: Number</code>, <code>col: Number</code>)</dt>
-    <dd>Returns rederer type
+    <dd>Returns renderer type
     <br><small>version added: 0.11</small>
     </dd>
   
