@@ -179,7 +179,7 @@ hot2.addHook('afterChange', function() {
 </dd>
 
 <dt>afterRowMove (<code>oldIndex: Number</code>, <code>newIndex: Number</code>)</dt>
-<dd>Callback is fired after the column order is manually changed by user.
+<dd>Callback is fired after the row order is manually changed by user.
   <br>
   <small>version added: 0.11</small></dd>
 
