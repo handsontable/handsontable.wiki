@@ -11,7 +11,7 @@ This page explains labels used in our GitHub Issues board
 * *Reopened* - issue was reopened
 
 
-### Categorisation
+### Categorization
 * *Answered* - answered issue waiting to be closed (within a week from last activity)
 * *Assistance Needed* - issue needs a closer look of a core developer
 * *Bug* - confirmed bug
