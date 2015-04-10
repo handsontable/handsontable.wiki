@@ -8,6 +8,8 @@ During the build process, the source files located in directory `src/*` are tran
  - `./dist/handsontable.css`
  - `./dist/handsontable.full.js`
  - `./dist/handsontable.full.css` (more info about dist packages [here](https://github.com/handsontable/handsontable/tree/master/dist))
+ - `./dist/handsontable.full.min.js`
+ - `./dist/handsontable.full.min.css`
 
 It is advised that you never modify the above files but rather make changes in the `src/` directory and then run a proper build. This is especially important if you want to contribute your changes back to Handsontable using a pull request.
 
