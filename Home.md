@@ -47,3 +47,4 @@ If you are using **handsontable**, feel free to add your URL to this list:
 * [editTable plugin for the DokuWiki system](https://www.dokuwiki.org/plugin:edittable)
 * [http://app.physiovalues.org/WebApp/GenericUIEN.html](http://app.physiovalues.org/WebApp/GenericUIEN.html)
 * [http://datamatic.io](http://datamatic.io)
+* plain-text-table ([use it online](http://lorefnon.me/plain-text-table/), [source on GitHub](https://github.com/lorefnon/plain-text-table))
