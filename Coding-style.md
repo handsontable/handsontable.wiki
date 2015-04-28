@@ -22,6 +22,8 @@ The eight commandments of Handsontable coding style:
  * Binary and Octal Literals
  * ~~Promises~~
 
+To transpiles code from ES6 to ES5 we use [traceur](https://github.com/google/traceur-compiler).
+
 2. We aim to provide a clean and performant code that is bug free, easy to maintain and extend. 
 
 3. We improve the code quality with every release.
