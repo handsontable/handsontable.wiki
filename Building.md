@@ -18,7 +18,7 @@ It is advised that you never modify the above files but rather make changes in t
 Currently, the following tasks are available for building Handsontable:
 
  - `grunt` - runs a single build
- - `grunt build` - runs a single build but without jshint checking
+ - `grunt build` - runs a single build but without code quality checking
  - `grunt jshint` - checks code quality
  - `grunt watch` - watches for changes in source directory and runs a build when a change is observed
  - `grunt --force default watch` - runs a single build and then watches for changes
