@@ -1,6 +1,6 @@
 The eight commandments of Handsontable coding style:
 
-1. Since Handsontable 0.15.0 we introduced support for ECMAScript 6. We follow [Airbnb JavaScript ES6 style guide](https://github.com/airbnb/javascript/tree/es6). Set up your IDE to follow it.
+1. Since Handsontable 0.15.0-beta1 we introduced support for ECMAScript 6. We follow [Airbnb JavaScript ES6 style guide](https://github.com/airbnb/javascript/tree/es6). Set up your IDE to follow it.
 
  Actually supported ES6 features:
  * Arrows
@@ -22,7 +22,7 @@ The eight commandments of Handsontable coding style:
  * Binary and Octal Literals
  * ~~Promises~~
 
-To transpiles code from ES6 to ES5 we use [traceur](https://github.com/google/traceur-compiler).
+To transpile code from ES6 to ES5 we use [traceur](https://github.com/google/traceur-compiler).
 
 2. We aim to provide a clean and performant code that is bug free, easy to maintain and extend. 
 
@@ -30,13 +30,13 @@ To transpiles code from ES6 to ES5 we use [traceur](https://github.com/google/tr
 
 4. We test each release in recent versions of Firefox, Chrome, Safari and IE 10+.
 
-5. Performance is the as number one priority:
+5. Performance is the number one priority:
   - always favour native DOM. We no longer use jQuery internally in our code
   - check out our wiki page with [JavaScript & DOM performance tips](https://github.com/handsontable/handsontable/wiki/JavaScript-&-DOM-performance-tips)
 
 6. We write understandable code. A function should not be longer than 30 lines of code. If it is, divide it into smaller parts.
 
-7. We write maintaintable code. Comment every time there something not obvious happens. Use descriptive names for variables and verbs for functions. See [Best of Fluent 2012: Maintainable - JavaScript](https://www.youtube.com/watch?v=nZihjH6_Qns) from minute 17:00.
+7. We write maintainable code. Comment every time something not obvious happens. Use descriptive names for variables and verbs for functions. See [Best of Fluent 2012: Maintainable - JavaScript](https://www.youtube.com/watch?v=nZihjH6_Qns) from minute 17:00.
 
 8. We write testable code: 
  - See video "**[GTAC 2013 Day 2 Keynote: Testable JavaScript - Architecting Your Application for Testability](https://www.youtube.com/watch?v=JjqKQ8ezwKQ)**"
