@@ -130,3 +130,4 @@
 | 120 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 22 Apr 2015 | approved |
 | 121 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | approved |
 | 122 | [2046](https://github.com/handsontable/handsontable/issues/2396)   | manualColumnMove not updating the column width | 12 Jan 2015 | approved |
+| 122 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
