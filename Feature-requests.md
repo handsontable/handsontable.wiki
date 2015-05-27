@@ -133,3 +133,4 @@
 | 122 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
 | 123 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | approved |
 | 124 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
+| 125 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
