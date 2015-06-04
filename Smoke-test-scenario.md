@@ -38,3 +38,15 @@
 1. Go to `demo/column_resize.html` and make sure that **Row & Column resize** works, also after table is scrolled vertically and horizontally
 2. Go to `demo/column_move.html` and make sure that **Row & Column move** works, also after table is scrolled vertically and horizontally
 3. Go to `demo/merge_cells.html` and make sure that **Merged cells** render correctly when scrolling slowly to far column (P1) and far row (A20).
+
+# Copy/Paste test
+1. Go to http://docs.handsontable.com/demo-context-menu.html#page-copy-paste
+2. Select cells `(0,0)` (*empty cell*) to `(2,2)` (*11*).
+3. Press <kbd>Ctrl/Cmd + C</kbd>
+4. Select cell `(3,3)` and press <kbd>Ctrl/Cmd + V</kbd> (*Copied values are pasted into cells with `(3,3)` as the top-left corner*)
+
+# Cut/Paste test
+1. Go to http://docs.handsontable.com/demo-context-menu.html#page-copy-paste
+2. Select cells `(0,0)` (*empty cell*) to `(2,2)` (*11*).
+3. Press <kbd>Ctrl/Cmd + X</kbd> (*selected cells' content is erased*)
+4. Select cell `(3,3)` and press <kbd>Ctrl/Cmd + V</kbd> (*Cut values are pasted into cells with `(3,3)` as the top-left corner*)
