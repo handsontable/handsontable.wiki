@@ -14,6 +14,7 @@ To release a new version of Handsontable:
  - update files `package.json`, `handsontable.jquery.json`, `bower.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
  - run `grunt` to build a version with the new version number inside it
  - verify that `dist/handsontable.full.js` contains the new version number in second line
+ - track the build files `git add .`
  - commit changes `git commit -m "0.12.0"`
 
 4) Finish the release `git flow release finish 0.12.0`. Changes will be automatically merged back to `master` and `develop` branch.
