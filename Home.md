@@ -42,7 +42,7 @@ To see the the rough plan for the upcoming releases, see the [Milestones](https:
 
 If you are using **handsontable**, feel free to add your URL to this list:
 
-* [Polymi](https://www.polymi.com) - Free worksheets using handsontable and also ability to create banners for [facebook ad templates] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [twitter ad templates] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates)
+* [Polymi](https://www.polymi.com) - Free worksheets using handsontable and also ability to create banners using pre-built [facebook ad templates] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [twitter ad templates] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates)
 * [http://handsontable.com/](http://handsontable.com/)
 * [http://www.komparo.de](http://www.komparo.de)
 * [editTable plugin for the DokuWiki system](https://www.dokuwiki.org/plugin:edittable)
