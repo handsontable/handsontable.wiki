@@ -85,7 +85,7 @@
 | 75  | [1797](https://github.com/handsontable/handsontable/issues/1797)   | radio button cell type?                                                                                | 30 Sep 2014 | approved |
 | 76  | [1819](https://github.com/handsontable/handsontable/issues/1819)   | Handsontable beyond strings... interested? (native/complex datatypes)                                  | 30 Sep 2014 | approved |
 | 77  | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours                                      | 17 Oct 2014 | approved |
-| 78  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a                                                                                                  | 18 Oct 2014 | approved |
+| 78  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a required cell indicator                                                                                                  | 18 Oct 2014 | approved |
 | 79  | [1855](https://github.com/handsontable/handsontable/issues/1855)   | Autocomplete with Handsontable cell type (HOT-in-HOT)                                                  | 21 Oct 2014 | approved |
 | 80  | [1880](https://github.com/handsontable/handsontable/issues/1880)   | Implementation default cell values for new added rows                                                  | 6 Nov 2014  | approved |
 | 81  | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 14 Nov 2014 | approved |
