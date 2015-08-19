@@ -1,3 +1,5 @@
+### **NOTICE: This document can be out of date. Since Handsontable 0.15.0 documentation was moved  to [docs.handsontable.com](http://docs.handsontable.com).**
+
 ## Table of contents
 
 On this page:
