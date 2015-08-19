@@ -1,3 +1,5 @@
+### **NOTICE: This document can be out of date. Since Handsontable 0.15.0 documentation was moved  to [docs.handsontable.com](http://docs.handsontable.com).**
+
 Handsontable events are the common interface that function in 2 ways: as **callbacks** and as **plugin hooks**.
 
 Using events as callbacks (better example on pages [Callbacks](http://handsontable.com/demo/callbacks.html) and [Ajax](http://handsontable.com/demo/ajax.html)):
