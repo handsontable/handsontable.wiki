@@ -1,4 +1,4 @@
-### **NOTICE: This document is out of date. Since Handsontable 0.15.0 documentation was moved  to [docs.handsontable.com](http://docs.handsontable.com).**
+### **NOTICE: This document can be out of date. Since Handsontable 0.15.0 documentation was moved  to [docs.handsontable.com](http://docs.handsontable.com).**
 
 After Handsontable is constructed, you can modify the grid behavior using the available public methods.
 
