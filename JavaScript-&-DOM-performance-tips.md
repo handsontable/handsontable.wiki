@@ -32,6 +32,13 @@ See: http://jsperf.com/for-vs-foreach/49
 
 See http://jsperf.com/function-calls-direct-vs-apply-vs-call-vs-bind/33
 
+### Except using `for` you can use predefined helpers defined in `src/helpers/*`
+
+ - Loops for arrays: `arrayEach(array, callback);`
+ - Loops for objects: `objectEach(object, callback);`
+ - Loops for range: `rangeEach(from, to, callback);`
+
+
 ## DOM
 
 ### Emptying nodes: always prefer `removeNode()` over `innerHTML = ''`
