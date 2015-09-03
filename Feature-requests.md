@@ -4,7 +4,7 @@
 * [Milestones](https://github.com/handsontable/handsontable/milestones) ([check the schedule](https://github.com/handsontable/handsontable/wiki/Milestones))
 * [Trello roadmap](https://trello.com/b/wMvdMvow/handsontable-roadmap-2015)
 
-#### To be developed
+#### Priorities
 
 [![Feature Requests](http://feathub.com/handsontable/handsontable?format=svg)](http://feathub.com/handsontable/handsontable)
 
