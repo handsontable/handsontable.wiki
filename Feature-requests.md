@@ -138,3 +138,16 @@
 | 123 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | approved |
 | 124 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
 | 125 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
+| 126 | [3219](https://github.com/handsontable/handsontable/issues/3219)   | Getting row (tr element) | 11 February 2016 | approved |
+| 127 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 February 2016 | approved |
+| 128 | [3171](https://github.com/handsontable/handsontable/issues/3171)   | Using `colWidths` for a single column changes the size of others | 28 January 2016 | approved |
+| 129 | [3090](https://github.com/handsontable/handsontable/issues/3090)   | Using mouse wheel over row header doesn't scroll the page even when it should | 25 December 2015 | approved |
+| 130 | [3088](https://github.com/handsontable/handsontable/issues/3088)   | UpdateSettings - Not keeping customized settings | 24 December 2015 | approved |
+| 131 | [3067](https://github.com/handsontable/handsontable/issues/3067)   | Percentage Numeric Format | 14 December 2015 | approved |
+| 132 | [3040](https://github.com/handsontable/handsontable/issues/3040)   | CurrentRowClassName marker with multiple HOT | 4 December 2015 | approved |
+| 133 | [3040](https://github.com/handsontable/handsontable/issues/3040)   | Enhancement: Option to automatically adjust container's height with max limit | 29 November 2015 | approved |
+| 134 | [2814](https://github.com/handsontable/handsontable/issues/2814)   | scrollToCell Method | 14 September 2015 | approved |
+| 135 | [2782](https://github.com/handsontable/handsontable/issues/2782)   | Move/Resize options for specified columns/rows | 2 September 2015 | approved |
+| 136 | [2781](https://github.com/handsontable/handsontable/issues/2781)   | Add an option about : row : { RowRender , RowID .. } | 2 September 2015 | approved |
+| 137 | [2709](https://github.com/handsontable/handsontable/issues/2709)   | Not selecting column by clicking its header | 5 August 2015 | approved |
+| 138 | [27689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 July 2015 | approved |
