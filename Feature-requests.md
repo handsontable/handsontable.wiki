@@ -150,4 +150,14 @@
 | 135 | [2782](https://github.com/handsontable/handsontable/issues/2782)   | Move/Resize options for specified columns/rows | 2 Sep 2015 | approved |
 | 136 | [2781](https://github.com/handsontable/handsontable/issues/2781)   | Add an option about : row : { RowRender , RowID .. } | 2 Sep 2015 | approved |
 | 137 | [2709](https://github.com/handsontable/handsontable/issues/2709)   | Not selecting column by clicking its header | 5 Aug 2015 | approved |
-| 138 | [27689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 Jul 2015 | approved |
+| 138 | [2689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 Jul 2015 | approved |
+| 139 | [487](https://github.com/handsontable/handsontable/issues/487)   | Sizing the container with `max-width` and `max-height` unstead of `width` and `height` | 12 Mar 2013 | approved |
+| 140 | [2124](https://github.com/handsontable/handsontable/issues/2124)   | Add wrapHeaderText | 29 Jan 2015 | approved |
+| 141 | [2509](https://github.com/handsontable/handsontable/issues/2509)   | Hook for double click on handson table cell | 28 May 2015 | approved |
+| 142 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 24 Jun 2015 | approved |
+| 143 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
+| 144 | [2624](https://github.com/handsontable/handsontable/issues/2624)   | More callbacks - beforeCreateRow and beforeCreateCol | 10 Jul 2015 | approved |
+| 145 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
+| 146 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
+| 147 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
+| 148 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |
