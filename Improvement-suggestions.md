@@ -47,3 +47,4 @@ Here are all the improvement suggestions made by Handsontable users.
 | 43   | [1772](https://github.com/handsontable/handsontable/issues/1772)      | Slow in IE8 to IE 11 | 15 Sep 2014 | approved |
 | 44   | [1437](https://github.com/handsontable/handsontable/issues/1437)      | Cell dropdown height and scrollbar | 18 Apr 2014 | approved |
 | 45   | [3293](https://github.com/handsontable/handsontable/issues/3293)      | validateCells() should optionally ignore the spare rows | 4 Mar 2016 | approved |
+| 46   | [2663](https://github.com/handsontable/handsontable/issues/2663)      | need more context when handling paste operation | 21 Jul 2015 | approved |
