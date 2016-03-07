@@ -1,0 +1,49 @@
+Here are all the improvement suggestions made by Handsontable users.
+
+| No  | Issue | Title                                                                                                  | Created     | Status   |
+|-----|--------|--------------------------------------------------------------------------------------------------------|-------------|----------|
+| 1   | [1802](https://github.com/handsontable/handsontable/issues/1802)      | Silent mode for alter(...) methods  | 1 Oct 2014 | approved |
+| 2   | [2153](https://github.com/handsontable/handsontable/issues/2153)      | Simplify EventManager  | 12 Feb 2015 | approved |
+| 3   | [1449](https://github.com/handsontable/handsontable/issues/1449)      | more natural scrollbar handle size  | 27 Apr 2014 | approved |
+| 4   | [2461](https://github.com/handsontable/handsontable/issues/2461)      | requesting api change to rowHeaders  | 15 May 2015 | approved |
+| 5   | [2433](https://github.com/handsontable/handsontable/issues/2433)      | alter(...) not pass param source to callback  | 5 May 2015 | approved |
+| 6   | [1678](https://github.com/handsontable/handsontable/issues/1678)      | Remove Row, Undo, afterChange change array should be an array of array but is just an array. | 8 Aug 2014 | approved |
+| 7   | [795](https://github.com/handsontable/handsontable/issues/795)      | afterCreateRow event fires before handsontable is fully initialized | 13 Jun 2013 | approved |
+| 8   | [2375](https://github.com/handsontable/handsontable/issues/2375)      | Zero based indexes vs 1 based indexes for columns | 16 Apr 2015 | approved |
+| 9   | [1717](https://github.com/handsontable/handsontable/issues/1717)      | break statement in switch not reached | 27 Aug 2014 | approved |
+| 10   | [2503](https://github.com/handsontable/handsontable/issues/2503)      | Expected Behavior When Toggling Multiple Checkboxes | 28 May 2015 | approved |
+| 11   | [2511](https://github.com/handsontable/handsontable/issues/2511)      | Suggestion: deploy as a composer package | 28 May 2015 | approved |
+| 12   | [2513](https://github.com/handsontable/handsontable/issues/2513)      | before/afterChange changes arg contains prop, not col index | 28 May 2015 | approved |
+| 13   | [2500](https://github.com/handsontable/handsontable/issues/2500)      | Make all save operations 'POST' instead of 'GET' in all examples | 27 May 2015 | approved |
+| 14   | [2519](https://github.com/handsontable/handsontable/issues/2519)      | All to tab into grid | 1 Jun 2015 | approved |
+| 15   | [2548](https://github.com/handsontable/handsontable/issues/2548)      | Please expose translateRow and untranslateRow | 13 Jun 2015 | approved |
+| 16   | [3243](https://github.com/handsontable/handsontable/issues/3243)      | Allow preventOverflow: true | 18 Feb 2016 | approved |
+| 17   | [3216](https://github.com/handsontable/handsontable/issues/3216)      | Manual Column Resizing behaves incorrectly? | 10 Feb 2016 | approved |
+| 18   | [3164](https://github.com/handsontable/handsontable/issues/3164)      | Missing version number in the JS/CSS credits | 27 Jan 2016 | approved |
+| 19   | [3143](https://github.com/handsontable/handsontable/issues/3143)      | Specify the column properties options in the documentation | 21 Jan 2016 | approved |
+| 20   | [3084](https://github.com/handsontable/handsontable/issues/3084)      | Why not use splice in removeRow? | 22 Dec 2015 | approved |
+| 21   | [3083](https://github.com/handsontable/handsontable/issues/3083)      | Skip calculateColumnsWidth if colWidths is set | 22 Dec 2015 | approved |
+| 22   | [3082](https://github.com/handsontable/handsontable/issues/3082)      | compatibility with immutable.js | 21 Dec 2015 | approved |
+| 23   | [3078](https://github.com/handsontable/handsontable/issues/3078)      | Context Menu 'Paste' doesn't work until user pastes with Ctrl+V or uses Context Menu 'Copy' | 18 Dec 2015 | approved |
+| 24   | [3075](https://github.com/handsontable/handsontable/issues/3075)      | Cell background color css issue | 17 Dec 2015 | approved |
+| 25   | [3022](https://github.com/handsontable/handsontable/issues/3022)      | Problem with copying a cell containing a JSON (solved) | 30 Nov 2015 | approved |
+| 26   | [2976](https://github.com/handsontable/handsontable/issues/2976)      | Change regex for numeric validator | 12 Nov 2015 | approved |
+| 27   | [2974](https://github.com/handsontable/handsontable/issues/2974)      | Remove Pikaday and Moment dependencies when not using included dateEditor | 11 Nov 2015 | approved |
+| 28   | [2917](https://github.com/handsontable/handsontable/issues/2917)      | AutocompleteEditor.sortByRelevance should be overridable | 22 Oct 2015 | approved |
+| 29   | [2902](https://github.com/handsontable/handsontable/issues/2902)      | enterMoves, tabMoves callbacks should have access to the hot instance | 16 Oct 2015 | approved |
+| 30   | [2886](https://github.com/handsontable/handsontable/issues/2886)      | Undo methods not appearing in Core documentation | 12 Oct 2015 | approved |
+| 31   | [2877](https://github.com/handsontable/handsontable/issues/2877)      | More control over copy/paste | 8 Oct 2015 | approved |
+| 32   | [2836](https://github.com/handsontable/handsontable/issues/2836)      | Prevent selecting when sorting with multiSelect: false | 23 Sep 2015 | approved |
+| 33   | [2829](https://github.com/handsontable/handsontable/issues/2829)      | Custom renderer needs access to the whole row data object | 21 Sep 2015 | approved |
+| 34   | [2718](https://github.com/handsontable/handsontable/issues/2718)      | translateRowIndex function does not work | 10 Aug 2015 | approved |
+| 35   | [2652](https://github.com/handsontable/handsontable/issues/2652)      | pikaday should display above selected cell when there is no space below | 18 Jul 2015 | approved |
+| 36   | [2651](https://github.com/handsontable/handsontable/issues/2651)      | Allow selection of text in read-only cells | 17 Jul 2015 | approved |
+| 37   | [2521](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
+| 38   | [2477](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
+| 39   | [2476](https://github.com/handsontable/handsontable/issues/2476)      | Enter key never advances to the next row with a Checkbox | 21 May 2015 | approved |
+| 40   | [2207](https://github.com/handsontable/handsontable/issues/2207)      | beforeKeyDown -> event.stopImmediatePropagation() doesn't work | 1 Mar 2015 | approved |
+| 41   | [2152](https://github.com/handsontable/handsontable/issues/2152)      | renderer called sooo many times | 12 Feb 2015 | approved |
+| 42   | [1895](https://github.com/handsontable/handsontable/issues/1895)      | ContextMenu width not rezisable | 13 Nov 2014 | approved |
+| 43   | [1772](https://github.com/handsontable/handsontable/issues/1772)      | Slow in IE8 to IE 11 | 15 Sep 2014 | approved |
+| 44   | [1437](https://github.com/handsontable/handsontable/issues/1437)      | Cell dropdown height and scrollbar | 18 Apr 2014 | approved |
+| 45   | [3293](https://github.com/handsontable/handsontable/issues/3293)      | validateCells() should optionally ignore the spare rows | 4 Mar 2016 | approved |
