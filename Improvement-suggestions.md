@@ -24,7 +24,7 @@ Here are all the improvement suggestions made by Handsontable users.
 | 20   | [3084](https://github.com/handsontable/handsontable/issues/3084)      | Why not use splice in removeRow? | 22 Dec 2015 | approved |
 | 21   | [3083](https://github.com/handsontable/handsontable/issues/3083)      | Skip calculateColumnsWidth if colWidths is set | 22 Dec 2015 | approved |
 | 22   | [3082](https://github.com/handsontable/handsontable/issues/3082)      | compatibility with immutable.js | 21 Dec 2015 | approved |
-| 23   | [3078](https://github.com/handsontable/handsontable/issues/3078)      | Context Menu 'Paste' doesn't work until user pastes with Ctrl+V or uses Context Menu 'Copy' | 18 Dec 2015 | approved |
+| 23   | [2663](https://github.com/handsontable/handsontable/issues/2663)      | need more context when handling paste operation | 21 Jul 2015 | approved |
 | 24   | [3075](https://github.com/handsontable/handsontable/issues/3075)      | Cell background color css issue | 17 Dec 2015 | approved |
 | 25   | [3022](https://github.com/handsontable/handsontable/issues/3022)      | Problem with copying a cell containing a JSON (solved) | 30 Nov 2015 | approved |
 | 26   | [2976](https://github.com/handsontable/handsontable/issues/2976)      | Change regex for numeric validator | 12 Nov 2015 | approved |
@@ -47,4 +47,3 @@ Here are all the improvement suggestions made by Handsontable users.
 | 43   | [1772](https://github.com/handsontable/handsontable/issues/1772)      | Slow in IE8 to IE 11 | 15 Sep 2014 | approved |
 | 44   | [1437](https://github.com/handsontable/handsontable/issues/1437)      | Cell dropdown height and scrollbar | 18 Apr 2014 | approved |
 | 45   | [3293](https://github.com/handsontable/handsontable/issues/3293)      | validateCells() should optionally ignore the spare rows | 4 Mar 2016 | approved |
-| 46   | [2663](https://github.com/handsontable/handsontable/issues/2663)      | need more context when handling paste operation | 21 Jul 2015 | approved |
