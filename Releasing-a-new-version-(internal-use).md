@@ -37,10 +37,22 @@ git push
 git push --tags
 ```
 
-8) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+8) Publish new released version into NPM registry
 
-9) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
+Make sure that you are logged as a valid user by typing:
+```
+npm whoami
+```
+If you are logged as `handsoncode` then you can publish package ([how to login](https://docs.npmjs.com/cli/adduser)):
+```
+npm publish
+```
+It will publish handsontable into `latest` tag with version defined in `package.json`.
 
-10) Update the release notes at https://github.com/handsontable/handsontable/releases
+9) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+
+10) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
+
+11) Update the release notes at https://github.com/handsontable/handsontable/releases
 
 11) Shout about the new release on Twitter: https://twitter.com/handsontable
