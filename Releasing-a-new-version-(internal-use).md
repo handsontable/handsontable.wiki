@@ -43,7 +43,7 @@ Make sure that you are logged as a valid user by typing:
 ```
 npm whoami
 ```
-If you are logged as `handsoncode` then you can publish package ([how to login](https://docs.npmjs.com/cli/adduser)):
+If you are logged as `handsoncode` then you can publish package ([how to login](https://docs.npmjs.com/getting-started/publishing-npm-packages)):
 ```
 npm publish
 ```
