@@ -60,7 +60,7 @@
 | 46  | [1380](https://github.com/handsontable/handsontable/issues/1380)   | File uploader inside handsontable                                                                      | 22 mar 2014 | approved |
 | 47  | [1428](https://github.com/handsontable/handsontable/issues/1428)   | Fixed columns Right?                                                                                   | 15 Apr 2014 | approved |
 | 48  | [1434](https://github.com/handsontable/handsontable/issues/1434)   | [Feature Request] Native Scroll Offset                                                                 | 17 Apr 2014 | approved |
-| 49  | [1446](https://github.com/handsontable/handsontable/issues/1446)   | Support for hh:mm time format                                                                          | 25 Apr 2014 | approved |
+| 49  | [1446](https://github.com/handsontable/handsontable/issues/1446)   | Support for hh:mm time format                                                                          | 25 Apr 2014 | [added](https://github.com/handsontable/handsontable/issues/3254) |
 | 50  | [1455](https://github.com/handsontable/handsontable/issues/1455)   | Touch support for tablets                                                                              | 1 May 2014  | approved |
 | 51  | [1466](https://github.com/handsontable/handsontable/issues/1466)   | Custom number formats                                                                                  | 4 May 2014  | approved |
 | 52  | [1474](https://github.com/handsontable/handsontable/issues/1474)   | AutocompleteEditor should ignore diacritics (as an option)                                             | 11 May 2014 | approved |
