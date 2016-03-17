@@ -72,7 +72,7 @@
 | 58  | [1581](https://github.com/handsontable/handsontable/issues/1581)   | Autocomplete revert to original when invalid (strict: true)?                                           | 8 Jul 2014  | approved |
 | 59  | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | approved |
 | 60  | [1585](https://github.com/handsontable/handsontable/issues/1585)   | Unify getting setting/cellProperty/cellMeta                                                            | 9 Jul 2014  | approved |
-| 61  | [1587](https://github.com/handsontable/handsontable/issues/1587)   | Undo after removing a row doesn't fire afterChange                                                     | 10 Jul 2014 | approved |
+| 61 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |                                                   | 10 Jul 2014 | approved |
 | 62  | [1608](https://github.com/handsontable/handsontable/issues/1608)   | Implement drag and drop from Excel                                                                     | 14 Jul 2014 | approved |
 | 63  | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | approved |
 | 64  | [1633](https://github.com/handsontable/handsontable/issues/1633)   | [Custom borders] Support more border styles                                                            | 23 Jul 2014 | approved |
@@ -160,4 +160,3 @@
 | 145 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
 | 146 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
 | 147 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
-| 148 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |
