@@ -160,3 +160,12 @@
 | 145 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
 | 146 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
 | 147 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
+| 148 | [3327](https://github.com/handsontable/handsontable/issues/3327)   | Resizable row/col headers | 15 Mar 2016 | approved |
+| 149 | [3042](https://github.com/handsontable/handsontable/issues/3042)   | Suggestion: Option to format column header container dynamically | 4 Dec 2015 | approved |
+| 150 | [2440](https://github.com/handsontable/handsontable/issues/2440)   | minSpareCols does not work with object type data | 6 May 2015 | approved |
+| 151 | [2305](https://github.com/handsontable/handsontable/issues/2305)   | Both ID and text in autocomplete | 25 May 2015 | approved |
+| 152 | [1904](https://github.com/handsontable/handsontable/issues/1904)   | Adding beforeRowMove event | 13 Nov 2014 | approved |
+| 153 | [665](https://github.com/handsontable/handsontable/issues/665)   | Ctrl+D should work similar to Excel | 16 May 2013 | approved |
+| 154 | [460](https://github.com/handsontable/handsontable/issues/460)   | Editable column names | 1 Mar 2013 | approved |
+| 155 | [450](https://github.com/handsontable/handsontable/issues/450)   | Go to last cell with content - ctrl + arrow | 27 Feb 2013 | approved |
+| 156 | [282](https://github.com/handsontable/handsontable/issues/282)   | Move Selection | 5 Dec 2012 | approved |
