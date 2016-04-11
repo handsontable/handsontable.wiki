@@ -105,7 +105,7 @@
 | 91  | [2021](https://github.com/handsontable/handsontable/issues/2021)   | Enhancement suggestion: being able to rotate the header                                                | 3 Jan 2015  | approved |
 | 92  | [2031](https://github.com/handsontable/handsontable/issues/2031)   | Not compatible with Angular Material CSS Change                                                        | 8 Jan 2015  | approved |
 | 93  | [2042](https://github.com/handsontable/handsontable/issues/2042)   | Allow user-defined names in context-menu commands which trigger comments                                                        | 10 Jan 2015  | approved |
-| 94  | [2076](https://github.com/handsontable/handsontable/issues/2076)   | Make handsontable available in npm                                                                     | 20 Jan 2015 | approved |
+| 94  | [2076](https://github.com/handsontable/handsontable/issues/2076)   | Make handsontable available in npm                                                                     | 20 Jan 2015 | [added](https://github.com/handsontable/handsontable/issues/2076)|
 | 95  | [2102](https://github.com/handsontable/handsontable/issues/2102)   | Copy & paste of numeric price cells has not same format                                                | 26 Jan 2015 | approved |
 | 96  | [2109](https://github.com/handsontable/handsontable/issues/2109)   | Implement Undo/Redo for more features                                                                  | 27 Jan 2015 | approved |
 | 97  | [2119](https://github.com/handsontable/handsontable/issues/2119)   | Multirow (Discrete Rows) Select Option                                                                 | 28 Jan 2015 | approved |
