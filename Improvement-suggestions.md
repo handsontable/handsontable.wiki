@@ -47,3 +47,13 @@ Here are all the improvement suggestions made by Handsontable users.
 | 43   | [1772](https://github.com/handsontable/handsontable/issues/1772)      | Slow in IE8 to IE 11 | 15 Sep 2014 | approved |
 | 44   | [1437](https://github.com/handsontable/handsontable/issues/1437)      | Cell dropdown height and scrollbar | 18 Apr 2014 | approved |
 | 45   | [3293](https://github.com/handsontable/handsontable/issues/3293)      | validateCells() should optionally ignore the spare rows | 4 Mar 2016 | approved |
+| 46   | [3332](https://github.com/handsontable/handsontable/issues/3332)      | Inconsistent behavior between Shift+Tab and Shift+Enter | 16 Mar 2016 | approved |
+| 47   | [3089](https://github.com/handsontable/handsontable/issues/3089)      | no main field in the package.json | 25 Dec 2015 | approved |
+| 48   | [1709](https://github.com/handsontable/handsontable/issues/1709)      | Handsontable dropdown column marks space terminated entires as error | 23 Aug 2014 | approved |
+| 49   | [2485](https://github.com/handsontable/handsontable/issues/2485)      | more column/cell info in afterValidate | 22 May 2015 | approved |
+| 50   | [3024](https://github.com/handsontable/handsontable/issues/3024)      | JavaScript error in _addClass() IE9 | 30 Nov 2015 | approved |
+| 51   | [267](https://github.com/handsontable/handsontable/issues/267)      | Improvement of fill handle down and right. | 29 Nov 2012 | approved |
+| 52   | [2722](https://github.com/handsontable/handsontable/issues/2722)      | Can't scroll with middle mouse button click-drag | 11 Aug 2015 | approved |
+| 53   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
+| 54   | [3438](https://github.com/handsontable/handsontable/issues/3438)      | Clicking outside dropdown area should behave like pressing Esc | 28 Apr 2016 | approved |
+| 55   | [3507](https://github.com/handsontable/handsontable/issues/3507)      | 'afterCreateRow' hook should call callback only once with pasting data | 17 May 2016 | approved |
