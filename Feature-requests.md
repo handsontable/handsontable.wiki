@@ -169,3 +169,14 @@
 | 154 | [460](https://github.com/handsontable/handsontable/issues/460)   | Editable column names | 1 Mar 2013 | approved |
 | 155 | [450](https://github.com/handsontable/handsontable/issues/450)   | Go to last cell with content - ctrl + arrow | 27 Feb 2013 | approved |
 | 156 | [282](https://github.com/handsontable/handsontable/issues/282)   | Move Selection | 5 Dec 2012 | approved |
+| 157 | [3353](https://github.com/handsontable/handsontable/issues/3353)   | Before autofill start/end points ambiguous for getting the copied or starting cell | 24 Mar 2016 | approved |
+| 158 | [3415](https://github.com/handsontable/handsontable/issues/3415)   | fillHandle: allow simultaneously vertically and horizontally motion | 20 Apr 2016 | approved |
+| 159 | [3478](https://github.com/handsontable/handsontable/issues/3478)   | add a manualRowFreeze option | 10 May 2016 | approved |
+| 160 | [3499](https://github.com/handsontable/handsontable/issues/3499)   | Support cell styling as part of the model | 14 May 2016 | approved |
+| 161 | [3529](https://github.com/handsontable/handsontable/issues/3529)   | Add a color-picker | 20 May 2016 | approved |
+| 162 | [3544](https://github.com/handsontable/handsontable/issues/3544)   | Formula autocomplete | 27 May 2016 | approved |
+| 163 | [2236](https://github.com/handsontable/handsontable/issues/2236)   | Set a max-height and max-width for cells | 9 Mar 2015 | approved |
+| 164 | [3660](https://github.com/handsontable/handsontable/issues/3660)   | Allow multiple OR values for begins_with | 17 Jul 2016 | approved |
+| 165 | [3505](https://github.com/handsontable/handsontable/issues/3505)   | Add or create a date-time picker | 16 May 2016 | approved |
+| 166 | [3668](https://github.com/handsontable/handsontable/issues/3668)   | Allow for time type input of 1300 | 19 Jul 2016 | approved |
+| 167 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
