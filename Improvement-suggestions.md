@@ -57,3 +57,10 @@ Here are all the improvement suggestions made by Handsontable users.
 | 53   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
 | 54   | [3438](https://github.com/handsontable/handsontable/issues/3438)      | Clicking outside dropdown area should behave like pressing Esc | 28 Apr 2016 | approved |
 | 55   | [3507](https://github.com/handsontable/handsontable/issues/3507)      | 'afterCreateRow' hook should call callback only once with pasting data | 17 May 2016 | approved |
+| 56   | [3655](https://github.com/handsontable/handsontable/issues/3655)      | Use Typescript in favour of ECMAScript 2015 (ES6) | 14 Jul 2016 | approved |
+| 57   | [3631](https://github.com/handsontable/handsontable/issues/3631)      | moment.js ability to add multiple formats | 4 Jul 2016 | approved |
+| 58   | [3612](https://github.com/handsontable/handsontable/issues/3612)      | Drag-down value from merged cell | 28 Jun 2016 | approved |
+| 59   | [3591](https://github.com/handsontable/handsontable/issues/3591)      | Rendering and Scrolling Slow for Large Tables | 20 Jun 2016 | approved |
+| 60   | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
+| 61   | [3525](https://github.com/handsontable/handsontable/issues/3525)      | Boost the performance IE11 (solution) | 19 May 2016 | approved |
+| 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | approved |
