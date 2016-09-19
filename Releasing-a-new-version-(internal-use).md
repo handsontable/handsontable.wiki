@@ -8,6 +8,7 @@ To release a new version of Handsontable:
 2) Start a release (`git flow release start 0.12.0`). Git Flow will checkout the new release branch.
 
 3) On release branch:
+ - make sure that you have installed the newest module versions by removing `node_modules` directory and install them again via `npm install`
  - run `grunt test` to make sure tests run in PhantomJS
  - run `grunt sauce` to make sure tests pass in other browsers
  - perform the regression [Smoke test scenario](https://github.com/handsontable/handsontable/wiki/Smoke-test-scenario)
