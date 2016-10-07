@@ -18,7 +18,7 @@ This page explains labels used in our GitHub Issues board
 * *Change*
 * *Demo deeded* - waiting for a demo depicting the issue
 * *Documentation needed* - documentation of Handsontable needs to be completed
-* *Duplicate*
+* *Duplicated*
 * *Feature* - feature request
 * *Question*
 
