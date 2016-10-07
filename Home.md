@@ -1,4 +1,6 @@
-Welcome to the **handsontable** wiki! It will be edited with how-to and usage examples.
+Welcome to the **Handsontable** wiki!
+
+NOTICE: This document can be out of date. Since Handsontable 0.15.0 documentation was moved to [a](docs.handsontable.com).
 
 ## API Reference
 
