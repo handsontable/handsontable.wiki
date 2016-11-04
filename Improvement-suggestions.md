@@ -64,3 +64,13 @@ Here are all the improvement suggestions made by Handsontable users.
 | 60   | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
 | 61   | [3525](https://github.com/handsontable/handsontable/issues/3525)      | Boost the performance IE11 (solution) | 19 May 2016 | approved |
 | 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | approved |
+| 63   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
+| 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | approved |
+| 65   | [2777](https://github.com/handsontable/handsontable/issues/2777)      | Handle displaying long decimals  | 1 Sep 2015 | approved |
+| 66   | [3003](https://github.com/handsontable/handsontable/issues/3003)      | handsontable.bootstrap.css td background color  | 20 Nov 2015 | approved |
+| 67   | [3845](https://github.com/handsontable/handsontable/issues/3845)      | trigger afterRowMove hook after dragging  | 28 Oct 2016 | approved |
+| 68   | [3816](https://github.com/handsontable/handsontable/issues/3816)      | ManualRowMove(ManualColumnMove) initialization using given map array option | 17 Oct 2016 | approved |
+| 69   | [3739](https://github.com/handsontable/handsontable/issues/3739)      | Add a minimum custom column width for each column | 1 Sep 2016 | approved |
+| 70   | [3700](https://github.com/handsontable/handsontable/issues/3700)      | readOnly `date` cells still show AutocompleteArrow | 8 Aug 2016 | approved |
+| 71   | [3692](https://github.com/handsontable/handsontable/issues/3692)      | BG color for currentRowClassName/currentColClassName is overwritten | 4 Aug 2016 | approved |
+| 72   | [3678](https://github.com/handsontable/handsontable/issues/3678)      | Suggestion to add borders for all sides as default | 22 Jul 2016 | approved |
