@@ -15,7 +15,7 @@ Here are all the improvement suggestions made by Handsontable users.
 | 11   | [2511](https://github.com/handsontable/handsontable/issues/2511)      | Suggestion: deploy as a composer package | 28 May 2015 | approved |
 | 12   | [2513](https://github.com/handsontable/handsontable/issues/2513)      | before/afterChange changes arg contains prop, not col index | 28 May 2015 | approved |
 | 13   | [2500](https://github.com/handsontable/handsontable/issues/2500)      | Make all save operations 'POST' instead of 'GET' in all examples | 27 May 2015 | approved |
-| 14   | [2519](https://github.com/handsontable/handsontable/issues/2519)      | All to tab into grid | 1 Jun 2015 | approved |
+| 14   | [3678](https://github.com/handsontable/handsontable/issues/3678)      | Suggestion to add borders for all sides as default | 22 Jul 2016 | approved |
 | 15   | [2548](https://github.com/handsontable/handsontable/issues/2548)      | Please expose translateRow and untranslateRow | 13 Jun 2015 | approved |
 | 16   | [3243](https://github.com/handsontable/handsontable/issues/3243)      | Allow preventOverflow: true | 18 Feb 2016 | approved |
 | 17   | [3216](https://github.com/handsontable/handsontable/issues/3216)      | Manual Column Resizing behaves incorrectly? | 10 Feb 2016 | approved |
@@ -73,4 +73,3 @@ Here are all the improvement suggestions made by Handsontable users.
 | 69   | [3739](https://github.com/handsontable/handsontable/issues/3739)      | Add a minimum custom column width for each column | 1 Sep 2016 | approved |
 | 70   | [3700](https://github.com/handsontable/handsontable/issues/3700)      | readOnly `date` cells still show AutocompleteArrow | 8 Aug 2016 | approved |
 | 71   | [3692](https://github.com/handsontable/handsontable/issues/3692)      | BG color for currentRowClassName/currentColClassName is overwritten | 4 Aug 2016 | approved |
-| 72   | [3678](https://github.com/handsontable/handsontable/issues/3678)      | Suggestion to add borders for all sides as default | 22 Jul 2016 | approved |
