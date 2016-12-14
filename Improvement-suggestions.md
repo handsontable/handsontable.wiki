@@ -39,7 +39,7 @@ Here are all the improvement suggestions made by Handsontable users.
 | 35   | [2652](https://github.com/handsontable/handsontable/issues/2652)      | pikaday should display above selected cell when there is no space below | 18 Jul 2015 | approved |
 | 36   | [2651](https://github.com/handsontable/handsontable/issues/2651)      | Allow selection of text in read-only cells | 17 Jul 2015 | approved |
 | 37   | [2521](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
-| 38   | [2477](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
+| 38   | [3692](https://github.com/handsontable/handsontable/issues/3692)      | BG color for currentRowClassName/currentColClassName is overwritten | 4 Aug 2016 | approved |
 | 39   | [2476](https://github.com/handsontable/handsontable/issues/2476)      | Enter key never advances to the next row with a Checkbox | 21 May 2015 | approved |
 | 40   | [2207](https://github.com/handsontable/handsontable/issues/2207)      | beforeKeyDown -> event.stopImmediatePropagation() doesn't work | 1 Mar 2015 | approved |
 | 41   | [2152](https://github.com/handsontable/handsontable/issues/2152)      | renderer called sooo many times | 12 Feb 2015 | approved |
@@ -72,4 +72,4 @@ Here are all the improvement suggestions made by Handsontable users.
 | 68   | [3816](https://github.com/handsontable/handsontable/issues/3816)      | ManualRowMove(ManualColumnMove) initialization using given map array option | 17 Oct 2016 | approved |
 | 69   | [3739](https://github.com/handsontable/handsontable/issues/3739)      | Add a minimum custom column width for each column | 1 Sep 2016 | approved |
 | 70   | [3700](https://github.com/handsontable/handsontable/issues/3700)      | readOnly `date` cells still show AutocompleteArrow | 8 Aug 2016 | approved |
-| 71   | [3692](https://github.com/handsontable/handsontable/issues/3692)      | BG color for currentRowClassName/currentColClassName is overwritten | 4 Aug 2016 | approved |
+
