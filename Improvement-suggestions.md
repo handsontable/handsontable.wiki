@@ -72,4 +72,10 @@ Here are all the improvement suggestions made by Handsontable users.
 | 68   | [3816](https://github.com/handsontable/handsontable/issues/3816)      | ManualRowMove(ManualColumnMove) initialization using given map array option | 17 Oct 2016 | approved |
 | 69   | [3739](https://github.com/handsontable/handsontable/issues/3739)      | Add a minimum custom column width for each column | 1 Sep 2016 | approved |
 | 70   | [3700](https://github.com/handsontable/handsontable/issues/3700)      | readOnly `date` cells still show AutocompleteArrow | 8 Aug 2016 | approved |
-
+| 71   | [3972](https://github.com/handsontable/handsontable/issues/3972)      | Prepare * (star) CSS margin: 0 auto table settings | 2 Jan 2017 | approved |
+| 72   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
+| 73   | [3959](https://github.com/handsontable/handsontable/issues/3959)      | DataSource.getByRange (toArray = true) doesn't work for nested objects. | 22 Dec 2016 | approved |
+| 74   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
+| 75   | [3867](https://github.com/handsontable/handsontable/issues/3867)      | Placeholder logic not equivalent to other empty logic for TextRenderer  | 8 Nov 2016 | approved |
+| 76   | [3493](https://github.com/handsontable/handsontable/issues/3493)      | clone header position when fixed content on page  | 13 May 2016 | approved |
+| 77   | [3408](https://github.com/handsontable/handsontable/issues/3408)      | Prior fix for wtHolder height bug not included  | 17 Apr 2016 | approved |
