@@ -47,10 +47,34 @@ npm publish
 ```
 It will publish handsontable into `latest` tag with version defined in `package.json`.
 
-8) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+8) Publish the new version to NuGet
 
-9) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
+<sub>*(On Windows)*</sub>
+* Using the [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) application, create a `.nupkg` file containing the following data:
 
-10) Update the release notes at https://github.com/handsontable/handsontable/releases
+Field | Value
+------------ | -------------
+Id | Handsontable
+Version | [new version number]
+Title | Handsontable
+Authors | Handsoncode
+Owners | Handsoncode
+Project Url | https://github.com/handsontable/handsontable
+License Url | https://github.com/handsontable/handsontable/blob/master/LICENSE
+Description | Handsontable is a data grid component with an Excel-like appearance. Built in JavaScript, it integrates with any data source and comes with features like data validation, sorting, grouping, data binding or column ordering.
+Release Notes | https://github.com/handsontable/handsontable/releases
+Tags | spreadsheet, data grid, table editor, table, excel, handsontable, handsoncode 
 
-11) Shout about the new release on Twitter: https://twitter.com/handsontable
+* Add the `.js` and `.css` files so they form the following structure:
+
+![NuGet package file structure](https://i.imgur.com/KChTuPJl.png)
+
+* Log in to https://www.nuget.org/ and upload the package.
+
+9) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+
+10) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
+
+11) Update the release notes at https://github.com/handsontable/handsontable/releases
+
+12) Shout about the new release on Twitter: https://twitter.com/handsontable
