@@ -190,3 +190,7 @@
 | 173 | [3675](https://github.com/handsontable/handsontable/issues/3675)   | Add 'renderAllColumns' setting | 22 Jul 2016 | approved |
 | 174 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
 | 175 | [769](https://github.com/handsontable/handsontable/issues/769)   | Add `allowEmpty` option to autocomplete | 9 Jun 2013 | approved |
+| 176 | [3942](https://github.com/handsontable/handsontable/issues/3942)   | Adding Cut in context menu (clone ticket #23) | 13 Dec 2016 | approved |
+| 177 | [3919](https://github.com/handsontable/handsontable/issues/3919)   | nested rows and column sorting doesn't work together as expected | 28 Nov 2016 | approved |
+| 178 | [3912](https://github.com/handsontable/handsontable/issues/3912)   | Add a dblclick event | 24 Nov 2016 | approved |
+| 179 | [3878](https://github.com/handsontable/handsontable/issues/3912)   | Add 'afterContextMenuExecute'  | 10 Nov 2016 | approved |
