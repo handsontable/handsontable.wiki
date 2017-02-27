@@ -78,3 +78,13 @@ Here are all the improvement suggestions made by Handsontable users.
 | 74   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
 | 75   | [3867](https://github.com/handsontable/handsontable/issues/3867)      | Placeholder logic not equivalent to other empty logic for TextRenderer  | 8 Nov 2016 | approved |
 | 76   | [3493](https://github.com/handsontable/handsontable/issues/3493)      | clone header position when fixed content on page  | 13 May 2016 | approved |
+| 77   | [3139](https://github.com/handsontable/handsontable/issues/3139)      | Incorrect contextMenu position while page resizing  | 20 Jan 2016 | approved |
+| 78   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Table height becomes 0 when a parent has 'overflow: auto' set   | 26 Apr 2016 | approved |
+| 79   | [3502](https://github.com/handsontable/handsontable/issues/3502)      | Provide CSS for print version   | 16 May 2016 | approved |
+| 80   | [3645](https://github.com/handsontable/handsontable/issues/3645)      | Allow to declare unformatted numbers   | 8 Jul 2016 | approved |
+| 81   | [3676](https://github.com/handsontable/handsontable/issues/3676)      | validateCells rerenders the view   | 22 Jul 2016 | approved |
+| 82   | [3725](https://github.com/handsontable/handsontable/issues/3725)      | Context Menu Odd Behavior When Handsontable is at Bottom of Page   | 24 Aug 2016 | approved |
+| 83   | [3817](https://github.com/handsontable/handsontable/issues/3817)      | manualRowMove - misalignment of shown target line when dragging selection down   | 17 Oct 2016 | approved |
+| 84   | [3844](https://github.com/handsontable/handsontable/issues/3844)      | Add Version Numbers in comments at top of files in /dist   | 27 Oct 2016 | approved |
+| 85   | [3957](https://github.com/handsontable/handsontable/issues/3957)      | Fix the positioning of a data picker   | 21 Dec 2016 | approved |
+| 86   | [3997](https://github.com/handsontable/handsontable/issues/3997)      | Checking the validity of the content in a handsontable   | 14 Jan 2017 | approved |
