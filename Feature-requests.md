@@ -194,3 +194,9 @@
 | 177 | [3919](https://github.com/handsontable/handsontable/issues/3919)   | nested rows and column sorting doesn't work together as expected | 28 Nov 2016 | approved |
 | 178 | [3912](https://github.com/handsontable/handsontable/issues/3912)   | Add a dblclick event | 24 Nov 2016 | approved |
 | 179 | [3878](https://github.com/handsontable/handsontable/issues/3912)   | Add 'afterContextMenuExecute'  | 10 Nov 2016 | approved |
+| 180 | [3301](https://github.com/handsontable/handsontable/issues/3301)   | Min width and height  | 7 Mar 2016 | approved |
+| 181 | [3356](https://github.com/handsontable/handsontable/issues/3356)   | Copy all properties from one cell to another  | 25 Mar 2016 | approved |
+| 182 | [3985](https://github.com/handsontable/handsontable/issues/3985)   | Change renderer for single cells  | 10 Jan 2016 | approved |
+| 183 | [4013](https://github.com/handsontable/handsontable/issues/4013)   | Handsontable direct animation support  | 23 Jan 2016 | approved |
+| 184 | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
+| 185 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
