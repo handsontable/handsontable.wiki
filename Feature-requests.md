@@ -154,8 +154,6 @@
 | 139 | [487](https://github.com/handsontable/handsontable/issues/487)   | Sizing the container with `max-width` and `max-height` unstead of `width` and `height` | 12 Mar 2013 | approved |
 | 140 | [2124](https://github.com/handsontable/handsontable/issues/2124)   | Add wrapHeaderText | 29 Jan 2015 | approved |
 | 141 | [3356](https://github.com/handsontable/handsontable/issues/3356)   | Copy all properties from one cell to another  | 25 Mar 2016 | approved |
-
-
 | 142 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 24 Jun 2015 | approved |
 | 143 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
 | 144 | [2624](https://github.com/handsontable/handsontable/issues/2624)   | More callbacks - beforeCreateRow and beforeCreateCol | 10 Jul 2015 | [added](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeCreateCol) |
