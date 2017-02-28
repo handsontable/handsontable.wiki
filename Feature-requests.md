@@ -18,17 +18,17 @@
 | 4   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | [added](https://docs.handsontable.com/pro/demo-nested-headers.html) |
 | 5   | [324](https://github.com/handsontable/handsontable/issues/324)    | ReadOnly Clear Value                                                                                   | 28 Dec 2012 | approved |
 | 6   | [341](https://github.com/handsontable/handsontable/issues/341)    | Add option for virtual rendering                                                                       | 7 Jan 2013  | approved |
-| 7   | [346](https://github.com/handsontable/handsontable/issues/346)    | row header renderer                                                                                    | 8 Jan 2013  | approved |
-| 8   | [359](https://github.com/handsontable/handsontable/issues/359)    | Add TFOOT to grid                                                                                      | 14 Jan 2013 | approved |
-| 9   | [414](https://github.com/handsontable/handsontable/issues/414)    | Totals                                                                                                 | 15 Feb 2013 | approved |
+| 7   | [346](https://github.com/handsontable/handsontable/issues/346)    | Add onRowRender/onColRender Callbacks                                                                                    | 8 Jan 2013  | approved |
+| 8   | [359](https://github.com/handsontable/handsontable/issues/359)    | Add TFOOT to grid                                                                                      | 14 Jan 2013 | [added](https://docs.handsontable.com/pro/1.10.0/Options.html#fixedRowsBottom) |
+| 9   | [414](https://github.com/handsontable/handsontable/issues/414)    | Totals                                                                                                 | 15 Feb 2013 | [added](https://docs.handsontable.com/pro/1.10.0/demo-summary-calculations.html) |
 | 10  | [420](https://github.com/handsontable/handsontable/issues/420)    | Feature request: Export to excel                                                                       | 17 Feb 2013 | approved |
 | 11  | [478](https://github.com/handsontable/handsontable/issues/478)    | Custom renderer called for each row in my table on change of a single cell                             | 8 mar 2013  | approved |
 | 12  | [535](https://github.com/handsontable/handsontable/issues/535)    | Autocomplete: Attach related data to autocomplete choices                                              | 29 mar 2013 | approved |
 | 13  | [536](https://github.com/handsontable/handsontable/issues/536)    | Editable "handsontable in handsontable" cell                                                           | 30 mar 2013 | approved |
 | 14  | [540](https://github.com/handsontable/handsontable/issues/540)    | onDrawn (or onScrolled) event                                                                          | 2 Apr 2013  | approved |
-| 15  | [565](https://github.com/handsontable/handsontable/issues/565)    | Render big table                                                                                       | 12 Apr 2013 | approved |
-| 16  | [588](https://github.com/handsontable/handsontable/issues/588)    | onBeforePaste event                                                                                    | 23 Apr 2013 | approved |
-| 17  | [593](https://github.com/handsontable/handsontable/issues/593)    | Support for custom sort algorithms                                                                     | 24 Apr 2013 | approved |
+| 15 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
+| 16  | [588](https://github.com/handsontable/handsontable/issues/588)    | onBeforePaste event                                                                                    | 23 Apr 2013 | [added](https://github.com/handsontable/handsontable/issues/4068) |
+| 17  | [593](https://github.com/handsontable/handsontable/issues/593)    | Support for custom sort algorithms                                                                     | 24 Apr 2013 | [added](https://docs.handsontable.com/pro/1.10.0/Options.html#sortFunction) |
 | 18  | [596](https://github.com/handsontable/handsontable/issues/596)    | use handsontable with an existing table                                                                | 25 Apr 2013 | approved |
 | 19  | [603](https://github.com/handsontable/handsontable/issues/603)    | Web Components version of Handsontable                                                                 | 26 Apr 2013 | approved |
 | 20  | [607](https://github.com/handsontable/handsontable/issues/607)    | [New feature request] Infinite scroll                                                                  | 27 Apr 2013 | approved |
@@ -44,19 +44,19 @@
 | 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension                                                   | 29 Jul 2013 | approved |
 | 31  | [1017](https://github.com/handsontable/handsontable/issues/1017)   | Feature: min-height, min-width, max-height, max-width                                                  | 29 Aug 2013 | approved |
 | 32  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
-| 33  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | approved |
+| 33  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [added](https://docs.handsontable.com/pro/demo-filtering.html) |
 | 34  | [1131](https://github.com/handsontable/handsontable/issues/1131)   | Selection marker needs a small change....                                                              | 30 Oct 2013 | approved |
 | 35  | [1178](https://github.com/handsontable/handsontable/issues/1178)   | Enhancement: Nested Tables                                                                             | 15 Nov 2013 | approved |
 | 36  | [1201](https://github.com/handsontable/handsontable/issues/1201)   | Multiselection in a dropdown cell style                                                                | 30 Nov 2013 | approved |
-| 37  | [1226](https://github.com/handsontable/handsontable/issues/1226)   | 0.10.0-beta3 checkbox renderer                                                                         | 16 Dec 2013 | approved |
+| 37  | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
 | 38  | [1240](https://github.com/handsontable/handsontable/issues/1240)   | Dropdown with DisplayText and Value return                                                             | 31 Dec 2013 | approved |
 | 39  | [1267](https://github.com/handsontable/handsontable/issues/1267)   | event wish: prevent editor from closing                                                                | 13 Jan 2014 | approved |
 | 40  | [1306](https://github.com/handsontable/handsontable/issues/1306)   | Incompatible with IE < 8 or documentMode < 8                                                           | 7 Feb 2014  | approved |
 | 41  | [1309](https://github.com/handsontable/handsontable/issues/1309)   | Feature request: Add customizable tooltip support                                                      | 11 Feb 2014 | approved |
 | 42  | [1315](https://github.com/handsontable/handsontable/issues/1315)   | Feature Request: Add zeroFormat option for numeral.js                                                  | 13 Feb 2014 | approved |
 | 43  | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Feature Request: add Internationalization to context menu                                              | 13 Feb 2014 | approved |
-| 44  | [1321](https://github.com/handsontable/handsontable/issues/1321)   | How to do descending row number sort by default?                                                       | 18 Feb 2014 | approved |
-| 45  | [1322](https://github.com/handsontable/handsontable/issues/1322)   | Event: beforeColumnMove                                                                                | 19 Feb 2014 | approved |
+| 44  | [1321](https://github.com/handsontable/handsontable/issues/1321)   | How to do descending row number sort by default?                                                       | 18 Feb 2014 | [added](https://docs.handsontable.com/0.31.0/demo-sorting.html) |
+| 45  | [1322](https://github.com/handsontable/handsontable/issues/1322)   | Event: beforeColumnMove                                                                                | 19 Feb 2014 | [added](https://docs.handsontable.com/0.31.0/Hooks.html#event:beforeColumnMove) |
 | 46  | [1380](https://github.com/handsontable/handsontable/issues/1380)   | File uploader inside handsontable                                                                      | 22 mar 2014 | approved |
 | 47  | [1428](https://github.com/handsontable/handsontable/issues/1428)   | Fixed columns Right?                                                                                   | 15 Apr 2014 | approved |
 | 48  | [1434](https://github.com/handsontable/handsontable/issues/1434)   | [Feature Request] Native Scroll Offset                                                                 | 17 Apr 2014 | approved |
@@ -199,4 +199,3 @@
 | 182 | [3985](https://github.com/handsontable/handsontable/issues/3985)   | Change renderer for single cells  | 10 Jan 2016 | approved |
 | 183 | [4013](https://github.com/handsontable/handsontable/issues/4013)   | Handsontable direct animation support  | 23 Jan 2016 | approved |
 | 184 | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
-| 185 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
