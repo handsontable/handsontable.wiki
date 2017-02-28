@@ -15,7 +15,7 @@
 | 1   | [3](https://github.com/handsontable/handsontable/issues/3)      | Should work on Android and iOS                                                                         | 15 Jun 2011 | approved |
 | 2   | [83](https://github.com/handsontable/handsontable/issues/83)     | Add Right To Left Support                                                                              | 26 Jul 2012 | approved |
 | 3   | [134](https://github.com/handsontable/handsontable/issues/134)    | Formatting and data-type support from the context menu                                                 | 5 Sep 2012  | approved |
-| 4   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | approved |
+| 4   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | [added](https://docs.handsontable.com/pro/demo-nested-headers.html) |
 | 5   | [324](https://github.com/handsontable/handsontable/issues/324)    | ReadOnly Clear Value                                                                                   | 28 Dec 2012 | approved |
 | 6   | [341](https://github.com/handsontable/handsontable/issues/341)    | Add option for virtual rendering                                                                       | 7 Jan 2013  | approved |
 | 7   | [346](https://github.com/handsontable/handsontable/issues/346)    | row header renderer                                                                                    | 8 Jan 2013  | approved |
