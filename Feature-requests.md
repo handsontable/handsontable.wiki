@@ -2,7 +2,7 @@
 * GitHub change/feature requests (this document)
 * [Commercial change/feature requests](http://handsontable.com/support-services.html)
 * [Milestones](https://github.com/handsontable/handsontable/milestones) ([check the schedule](https://github.com/handsontable/handsontable/wiki/Milestones))
-* [Trello roadmap](https://trello.com/b/wMvdMvow/handsontable-roadmap-2015)
+* [Trello roadmap for 2017](https://trello.com/b/PztR4hpj/handsontable-roadmap-2017-login-to-vote)
 
 #### Priorities
 
