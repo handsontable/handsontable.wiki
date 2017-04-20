@@ -194,6 +194,10 @@
 | 177 | [3919](https://github.com/handsontable/handsontable/issues/3919)   | nested rows and column sorting doesn't work together as expected | 28 Nov 2016 | approved |
 | 178 | [3878](https://github.com/handsontable/handsontable/issues/3912)   | Add 'afterContextMenuExecute'  | 10 Nov 2016 | approved |
 | 179 | [3301](https://github.com/handsontable/handsontable/issues/3301)   | Min width and height  | 7 Mar 2016 | approved |
+| 180 | [2819](https://github.com/handsontable/handsontable/issues/2819)   | Sorting with paging  | 17 Sep 2015 | approved |
+| 181 | [4129](https://github.com/handsontable/handsontable/issues/4129)   | afterSelection doesn't differ the header from a first column/row.  | 13 Mar 2017 | approved |
+| 182 | [4179](https://github.com/handsontable/handsontable/issues/4179)   | Add an ability to freeze/unfreeze multiple columns.  | 10 Apr 2017 | approved |
+| 183 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved |
 
 
 
