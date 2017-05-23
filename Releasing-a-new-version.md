@@ -10,7 +10,7 @@ To release a new version of Handsontable:
 3) On release branch:
  - make sure that you've installed the newest modules' versions. You can do so by updating modules via `npm update` (or even better, remove the `node_modules` directory and run a fresh `npm install`).
  - run `npm test` to make sure tests run in PhantomJS
- - perform the regression [Smoke test scenario](https://github.com/handsontable/handsontable/wiki/Smoke-test-scenario)
+ - perform the regression smoke test scenario
  - update files `package.json`, `handsontable.jquery.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
  - run `grunt` to build a version with the new version number inside it
  - verify that `dist/handsontable.full.js` contains the new version number in second line
