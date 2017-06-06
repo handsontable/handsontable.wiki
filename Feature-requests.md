@@ -1,12 +1,6 @@
-**Here you can find all the feature requests suggested by Handsontable users on GitHub and Google Group. Our typical milestone comprises four type of sources**:
-* GitHub change/feature requests (this document)
-* [Commercial change/feature requests](http://handsontable.com/support-services.html)
-* [Milestones](https://github.com/handsontable/handsontable/milestones) ([check the schedule](https://github.com/handsontable/handsontable/wiki/Milestones))
-* [Trello roadmap for 2017](https://trello.com/b/PztR4hpj/handsontable-roadmap-2017-login-to-vote)
-
-#### Priorities
-
-[![Feature Requests](http://feathub.com/handsontable/handsontable?format=svg)](http://feathub.com/handsontable/handsontable)
+**Here you can find all the feature requests suggested by the Handsontable community:**
+* [Milestones](https://github.com/handsontable/handsontable/milestones)
+* [Official roadmap for 2017](https://trello.com/b/PztR4hpj/handsontable-roadmap-2017-login-to-vote)
 
 #### Under consideration
 
