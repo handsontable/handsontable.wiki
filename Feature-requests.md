@@ -193,7 +193,12 @@
 | 182 | [4179](https://github.com/handsontable/handsontable/issues/4179)   | Add an ability to freeze/unfreeze multiple columns.  | 10 Apr 2017 | approved |
 | 183 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved | 
 | 184 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | approved | 
-
-
-
-
+| 185 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved | 
+| 186 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | approved | 
+| 187 | [4188](https://github.com/handsontable/handsontable/issues/4188)   | Allow to export data with currency  | 12 Apr 2017 | approved | 
+| 188 | [4189](https://github.com/handsontable/handsontable/issues/4189)   | default cell values on row insert  | 13 Apr 2017 | approved |
+| 189 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
+| 190 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
+| 191 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
+| 192 | [4265](https://github.com/handsontable/handsontable/issues/4265)   | Add a method that returns the data object for a given row  | 25 May 2017 | approved |
+| 193 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |
