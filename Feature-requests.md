@@ -179,7 +179,7 @@
 | 168 | [3798](https://github.com/handsontable/handsontable/issues/3798)   | Add direction parameter to beforeAutofill | 5 Oct 2016 | approved |
 | 169 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
 | 170 | [3794](https://github.com/handsontable/handsontable/issues/3794)   | Allow beforeAutofill to be blocked via returning false | 4 Oct 2016 | approved |
-| 171 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for contains? | 31 Aug 2016 | approved |
+| 171 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for contains? | 31 Aug 2016 | [added](https://github.com/handsontable/handsontable/issues/3660)|
 | 172 | [3702](https://github.com/handsontable/handsontable/issues/3702)   | Add a dropdown list extend/collapse button | 9 Aug 2016 | approved |
 | 173 | [3675](https://github.com/handsontable/handsontable/issues/3675)   | Add 'renderAllColumns' setting | 22 Jul 2016 | approved |
 | 174 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
