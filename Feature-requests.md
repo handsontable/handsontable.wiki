@@ -35,7 +35,7 @@
 | 27  | [786](https://github.com/handsontable/handsontable/issues/786)    | Handsontable in Handsontable row selection with backer value                                           | 12 Jun 2013 | approved |
 | 28  | [797](https://github.com/handsontable/handsontable/issues/797)    | Support variable/dynamic width row headers                                                             | 13 Jun 2013 | approved |
 | 29  | [887](https://github.com/handsontable/handsontable/issues/887)    | Autocomplete typeahead multiple values                                                                 | 15 Jul 2013 | approved |
-| 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension 
+| 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | approved |                                                 | 29 Aug 2013 | approved |
 | 31 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |                                                 | 29 Aug 2013 | approved |
 | 32  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
 | 33  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [added](https://docs.handsontable.com/pro/demo-filtering.html) |
