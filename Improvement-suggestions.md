@@ -88,3 +88,5 @@ Here are all the improvement suggestions made by Handsontable users.
 | 84   | [3844](https://github.com/handsontable/handsontable/issues/3844)      | Add Version Numbers in comments at top of files in /dist   | 27 Oct 2016 | approved |
 | 85   | [3957](https://github.com/handsontable/handsontable/issues/3957)      | Fix the positioning of a data picker   | 21 Dec 2016 | approved |
 | 86   | [3997](https://github.com/handsontable/handsontable/issues/3997)      | Checking the validity of the content in a handsontable   | 14 Jan 2017 | approved |
+| 87   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
+| 88   | [4365](https://github.com/handsontable/handsontable/issues/4365)      | Add Input Mask Cell Type   | 3 Jul 2017 | approved |
