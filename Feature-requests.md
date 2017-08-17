@@ -35,8 +35,8 @@
 | 27  | [786](https://github.com/handsontable/handsontable/issues/786)    | Handsontable in Handsontable row selection with backer value                                           | 12 Jun 2013 | approved |
 | 28  | [797](https://github.com/handsontable/handsontable/issues/797)    | Support variable/dynamic width row headers                                                             | 13 Jun 2013 | approved |
 | 29  | [887](https://github.com/handsontable/handsontable/issues/887)    | Autocomplete typeahead multiple values                                                                 | 15 Jul 2013 | approved |
-| 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension                                                   | 29 Jul 2013 | approved |
-| 31  | [1017](https://github.com/handsontable/handsontable/issues/1017)   | Feature: min-height, min-width, max-height, max-width                                                  | 29 Aug 2013 | approved |
+| 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension 
+| 31 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |                                                 | 29 Aug 2013 | approved |
 | 32  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
 | 33  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [added](https://docs.handsontable.com/pro/demo-filtering.html) |
 | 34  | [1131](https://github.com/handsontable/handsontable/issues/1131)   | Selection marker needs a small change....                                                              | 30 Oct 2013 | approved |
@@ -201,4 +201,4 @@
 | 190 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
 | 191 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
 | 192 | [4265](https://github.com/handsontable/handsontable/issues/4265)   | Add a method that returns the data object for a given row  | 25 May 2017 | approved |
-| 193 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |
+
