@@ -12,6 +12,7 @@ To release a new version of Handsontable:
  - run `npm test` to make sure tests run in PhantomJS
  - perform the regression smoke test scenario
  - update files `package.json`, `handsontable.jquery.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
+ - update `HOT_RELEASE_DATE` variable in `hot.config.js` with a release date of this version (in DD/MM/YYYY format)
  - run `npm run build` to build a version with the new version number inside it
  - verify that `dist/handsontable.full.js` contains the new version number in second line
  - track the build files `git add .`
