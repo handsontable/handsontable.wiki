@@ -200,4 +200,7 @@
 | 189 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
 | 190 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
 | 191 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
-
+| 192 | [4315](https://github.com/handsontable/handsontable/issues/4315)   | Copy formula between cells (PRO)  | 14 Jun 2017 | approved |
+| 193 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | approved |
+| 194 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
+| 195 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
