@@ -209,3 +209,6 @@
 | 198 | [4253](https://github.com/handsontable/handsontable/issues/4253)   | configure 'dropdown menu' per column  | 18 May 2017 | approved |
 | 199 | [4314](https://github.com/handsontable/handsontable/issues/4314)   | Support other values than strings via date cell type  | 18 May 2017 | approved |
 | 200 | [4388](https://github.com/handsontable/handsontable/issues/4388)   | Add a source parameter to an afterSetCellMeta hook  | 11 Jul 2017 | approved |
+| 201 | [4547](https://github.com/handsontable/handsontable/issues/4547)   | Add onCellMouseMove hook  | 5 Oct 2017 | approved |
+| 202 | [4557](https://github.com/handsontable/handsontable/issues/4557)   | Stenciljs Support  | 18 Oct 2017 | approved |
+| 203 | [4559](https://github.com/handsontable/handsontable/issues/4559)   | Allow finer configuration of Autofill plugin  | 16 Oct 2017 | approved |
