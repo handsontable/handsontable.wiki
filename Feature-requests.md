@@ -129,7 +129,7 @@
 | 121 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | approved |
 | 122 | [2046](https://github.com/handsontable/handsontable/issues/2396)   | manualColumnMove not updating the column width | 12 Jan 2015 | approved |
 | 122 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
-| 123 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | approved |
+| 123 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | [added](https://docs.handsontable.com/pro/1.15.0/Options.html#sortFunction)|
 | 124 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
 | 125 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
 | 126 | [3219](https://github.com/handsontable/handsontable/issues/3219)   | Getting row (tr element) | 11 Feb 2016 | approved |
