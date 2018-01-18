@@ -204,3 +204,8 @@
 | 193 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | approved |
 | 194 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
 | 195 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
+| 196 | [3747](https://github.com/handsontable/handsontable/issues/3747)   | Add Position of pikaday to HOT  | 7 Sep 2016 | approved |
+| 197 | [4241](https://github.com/handsontable/handsontable/issues/4241)   | It will occur repeated data after copying data using 'select all'  | 14 May 2017 | approved |
+| 198 | [4253](https://github.com/handsontable/handsontable/issues/4253)   | configure 'dropdown menu' per column  | 18 May 2017 | approved |
+| 199 | [4314](https://github.com/handsontable/handsontable/issues/4314)   | Support other values than strings via date cell type  | 18 May 2017 | approved |
+| 200 | [4388](https://github.com/handsontable/handsontable/issues/4388)   | Add a source parameter to an afterSetCellMeta hook  | 11 Jul 2017 | approved |
