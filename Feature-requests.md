@@ -212,3 +212,4 @@
 | 201 | [4547](https://github.com/handsontable/handsontable/issues/4547)   | Add onCellMouseMove hook  | 5 Oct 2017 | approved |
 | 202 | [4557](https://github.com/handsontable/handsontable/issues/4557)   | Stenciljs Support  | 18 Oct 2017 | approved |
 | 203 | [4559](https://github.com/handsontable/handsontable/issues/4559)   | Allow finer configuration of Autofill plugin  | 16 Oct 2017 | approved |
+| 204 | [4590](https://github.com/handsontable/handsontable/issues/4590)   | Sub sorting support  | 2 Nov 2017 | approved |
