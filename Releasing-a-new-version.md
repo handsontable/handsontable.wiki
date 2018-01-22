@@ -20,15 +20,8 @@ To release a new version of Handsontable:
 
 4) Finish the release `git flow release finish 0.12.0`. Changes will be automatically merged back to `master` and `develop` branch.
 
-5) Update the static website files
+5) Push changes
 ```
-git checkout gh-pages
-git merge master
-```
-6) Push changes
-```
-git checkout gh-pages
-git push
 git checkout master
 git push
 git checkout develop
@@ -36,7 +29,7 @@ git push
 git push --tags
 ```
 
-7) Publish new released version into NPM registry
+6) Publish new released version into NPM registry
 
 Make sure that you are logged as a valid user by typing:
 ```
@@ -48,7 +41,7 @@ npm publish
 ```
 It will publish handsontable into `latest` tag with version defined in `package.json`.
 
-8) Publish the new version to NuGet
+7) Publish the new version to NuGet
 
 <sub>*(On Windows)*</sub>
 * Using the [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) application, create a `.nupkg` file containing the following data:
@@ -72,10 +65,10 @@ Tags | spreadsheet, data grid, table editor, table, excel, handsontable, handson
 
 * Log in to https://www.nuget.org/ and upload the package.
 
-9) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
+8) Go to the homepage http://handsontable.com/ and make sure that the new version is available there
 
-10) Make sure the branches `master`, `develop` and `gh-pages` are all updated with the latest version
+9) Make sure the branches `master` and `develop` are all updated with the latest version
 
-11) Update the release notes at https://github.com/handsontable/handsontable/releases
+10) Update the release notes at https://github.com/handsontable/handsontable/releases
 
-12) Shout about the new release on Twitter: https://twitter.com/handsontable
+11) Shout about the new release on Twitter: https://twitter.com/handsontable
