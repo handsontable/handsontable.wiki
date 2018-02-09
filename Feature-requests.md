@@ -1,6 +1,5 @@
 **Here you can find all the feature requests suggested by the Handsontable community:**
-* [Milestones](https://github.com/handsontable/handsontable/milestones)
-* [Official roadmap for 2017](https://trello.com/b/PztR4hpj/handsontable-roadmap-2017-login-to-vote)
+* [Official roadmap](https://trello.com/b/PztR4hpj/)
 
 #### Under consideration
 
