@@ -1,214 +1,220 @@
 **Here you can find all the feature requests suggested by the Handsontable community:**
 * [Official roadmap](https://trello.com/b/PztR4hpj/)
 
+#### Released
+
+| No  | Issue | Title                                                                                                  | Created     | Status   |
+|-----|--------|--------------------------------------------------------------------------------------------------------|-------------|----------|
+| 1   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | [Released](https://docs.handsontable.com/pro/demo-nested-headers.html) |
+| 2   | [359](https://github.com/handsontable/handsontable/issues/359)    | Add TFOOT to grid                                                                                      | 14 Jan 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/Options.html#fixedRowsBottom) |
+| 3   | [414](https://github.com/handsontable/handsontable/issues/414)    | Totals                                                                                                 | 15 Feb 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/demo-summary-calculations.html) |
+| 4  | [588](https://github.com/handsontable/handsontable/issues/588)    | onBeforePaste event                                                                                    | 23 Apr 2013 | [Released](https://github.com/handsontable/handsontable/issues/4068) |
+| 5  | [593](https://github.com/handsontable/handsontable/issues/593)    | Support for custom sort algorithms                                                                     | 24 Apr 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/Options.html#sortFunction) |
+| 6  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [Released](https://docs.handsontable.com/pro/demo-filtering.html) |
+| 7  | [1321](https://github.com/handsontable/handsontable/issues/1321)   | How to do descending row number sort by default? | 18 Feb 2014 | [Released](https://docs.handsontable.com/0.31.0/demo-sorting.html) |
+| 8  | [1322](https://github.com/handsontable/handsontable/issues/1322)   | Event: beforeColumnMove                                                                                | 19 Feb 2014 | [Released](https://docs.handsontable.com/0.31.0/Hooks.html#event:beforeColumnMove) |
+| 9  | [1446](https://github.com/handsontable/handsontable/issues/1446)   | Support for hh:mm time format                                                                          | 25 Apr 2014 | [Released](https://github.com/handsontable/handsontable/issues/3254) |
+| 10  | [1986](https://github.com/handsontable/handsontable/issues/1986)   | Add an option ScrollToCell                                                                             | 7 Dec 2014  | [Released](https://docs.handsontable.com/0.31.0/Core.html#scrollViewportTo) |
+| 11  | [2010](https://github.com/handsontable/handsontable/issues/2010)   | Hide specific row                                                                                      | 30 Dec 2014 | [Released](https://docs.handsontable.com/pro/demo-hiding-rows.html) |
+| 12  | [2020](https://github.com/handsontable/handsontable/issues/2020)   | Hiding columns from javascript                                                                         | 2 Jan 2015  | [Released](https://docs.handsontable.com/pro/demo-hiding-columns.html) |
+| 13  | [2076](https://github.com/handsontable/handsontable/issues/2076)   | Make handsontable available in npm                                                                     | 20 Jan 2015 | [Released](https://github.com/handsontable/handsontable/issues/2076)|
+| 14 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | [Released](https://docs.handsontable.com/pro/1.15.0/Options.html#sortFunction)|
+| 15 | [2624](https://github.com/handsontable/handsontable/issues/2624)   | More callbacks - beforeCreateRow and beforeCreateCol &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| 10 Jul 2015 | [Released](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeCreateCol) |
+| 16 | [1904](https://github.com/handsontable/handsontable/issues/1904)   | Adding beforeRowMove event | 13 Nov 2014 | [Released](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeRowMove) |
+| 17 | [3660](https://github.com/handsontable/handsontable/issues/3660)   | Allow multiple OR values for begins_with | 17 Jul 2016 | [Released](https://docs.handsontable.com/pro/1.12.0/demo-filtering.html) |
+| 18 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for contains? | 31 Aug 2016 | [Released](https://github.com/handsontable/handsontable/issues/3660)|
+
+
 #### Under consideration
 
 | No  | Issue | Title                                                                                                  | Created     | Status   |
 |-----|--------|--------------------------------------------------------------------------------------------------------|-------------|----------|
-| 1   | [3](https://github.com/handsontable/handsontable/issues/3)      | Should work on Android and iOS                                                                         | 15 Jun 2011 | approved |
+| 1   | [3](https://github.com/handsontable/handsontable/issues/3)      | Should work on Android and iOS                                                                         | 15 Jun 2011 | approved | 
 | 2   | [83](https://github.com/handsontable/handsontable/issues/83)     | Add Right To Left Support                                                                              | 26 Jul 2012 | approved |
 | 3   | [134](https://github.com/handsontable/handsontable/issues/134)    | Formatting and data-type support from the context menu                                                 | 5 Sep 2012  | approved |
-| 4   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | [added](https://docs.handsontable.com/pro/demo-nested-headers.html) |
-| 5   | [324](https://github.com/handsontable/handsontable/issues/324)    | ReadOnly Clear Value                                                                                   | 28 Dec 2012 | approved |
-| 6   | [341](https://github.com/handsontable/handsontable/issues/341)    | Add option for virtual rendering                                                                       | 7 Jan 2013  | approved |
-| 7   | [346](https://github.com/handsontable/handsontable/issues/346)    | Add onRowRender/onColRender Callbacks                                                                                    | 8 Jan 2013  | approved |
-| 8   | [359](https://github.com/handsontable/handsontable/issues/359)    | Add TFOOT to grid                                                                                      | 14 Jan 2013 | [added](https://docs.handsontable.com/pro/1.10.0/Options.html#fixedRowsBottom) |
-| 9   | [414](https://github.com/handsontable/handsontable/issues/414)    | Totals                                                                                                 | 15 Feb 2013 | [added](https://docs.handsontable.com/pro/1.10.0/demo-summary-calculations.html) |
-| 10  | [420](https://github.com/handsontable/handsontable/issues/420)    | Feature request: Export to excel                                                                       | 17 Feb 2013 | approved |
-| 11  | [478](https://github.com/handsontable/handsontable/issues/478)    | Custom renderer called for each row in my table on change of a single cell                             | 8 mar 2013  | approved |
-| 12  | [535](https://github.com/handsontable/handsontable/issues/535)    | Autocomplete: Attach related data to autocomplete choices                                              | 29 mar 2013 | approved |
-| 13  | [536](https://github.com/handsontable/handsontable/issues/536)    | Editable "handsontable in handsontable" cell                                                           | 30 mar 2013 | approved |
-| 14  | [540](https://github.com/handsontable/handsontable/issues/540)    | onDrawn (or onScrolled) event                                                                          | 2 Apr 2013  | approved |
-| 15 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
-| 16  | [588](https://github.com/handsontable/handsontable/issues/588)    | onBeforePaste event                                                                                    | 23 Apr 2013 | [added](https://github.com/handsontable/handsontable/issues/4068) |
-| 17  | [593](https://github.com/handsontable/handsontable/issues/593)    | Support for custom sort algorithms                                                                     | 24 Apr 2013 | [added](https://docs.handsontable.com/pro/1.10.0/Options.html#sortFunction) |
-| 18  | [596](https://github.com/handsontable/handsontable/issues/596)    | use handsontable with an existing table                                                                | 25 Apr 2013 | approved |
-| 19  | [603](https://github.com/handsontable/handsontable/issues/603)    | Web Components version of Handsontable                                                                 | 26 Apr 2013 | approved |
-| 20  | [607](https://github.com/handsontable/handsontable/issues/607)    | [New feature request] Infinite scroll                                                                  | 27 Apr 2013 | approved |
-| 21  | [613](https://github.com/handsontable/handsontable/issues/613)    | twitter typeahead.js                                                                                   | 29 Apr 2013 | approved |
-| 22  | [628](https://github.com/handsontable/handsontable/issues/628)    | callback for on edit begin? [improvement]                                                              | 6 May 2013  | approved |
-| 23  | [629](https://github.com/handsontable/handsontable/issues/629)    | Add Rich Text Editor                                                                                   | 7 May 2013  | approved |
-| 24  | [630](https://github.com/handsontable/handsontable/issues/630)    | Ctrl-Arrow and Ctrl-Shift-Arrow                                                                        | 7 May 2013  | approved |
-| 25  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes                                     | 20 May 2013 | approved |
-| 26  | [773](https://github.com/handsontable/handsontable/issues/773)    | afterChange per cell                                                                                   | 10 Jun 2013 | approved |
-| 27  | [786](https://github.com/handsontable/handsontable/issues/786)    | Handsontable in Handsontable row selection with backer value                                           | 12 Jun 2013 | approved |
-| 28  | [797](https://github.com/handsontable/handsontable/issues/797)    | Support variable/dynamic width row headers                                                             | 13 Jun 2013 | approved |
-| 29  | [887](https://github.com/handsontable/handsontable/issues/887)    | Autocomplete typeahead multiple values                                                                 | 15 Jul 2013 | approved |
-| 30  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | approved |                                                 | 29 Aug 2013 | approved |
-| 31 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |                                                 | 29 Aug 2013 | approved |
-| 32  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
-| 33  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [added](https://docs.handsontable.com/pro/demo-filtering.html) |
-| 34  | [1131](https://github.com/handsontable/handsontable/issues/1131)   | Selection marker needs a small change....                                                              | 30 Oct 2013 | approved |
-| 35  | [1178](https://github.com/handsontable/handsontable/issues/1178)   | Enhancement: Nested Tables                                                                             | 15 Nov 2013 | approved |
-| 36  | [1201](https://github.com/handsontable/handsontable/issues/1201)   | Multiselection in a dropdown cell style                                                                | 30 Nov 2013 | approved |
-| 37  | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
-| 38  | [1240](https://github.com/handsontable/handsontable/issues/1240)   | Dropdown with DisplayText and Value return                                                             | 31 Dec 2013 | approved |
-| 39  | [1267](https://github.com/handsontable/handsontable/issues/1267)   | event wish: prevent editor from closing                                                                | 13 Jan 2014 | approved |
-| 40  | [1306](https://github.com/handsontable/handsontable/issues/1306)   | Incompatible with IE < 8 or documentMode < 8                                                           | 7 Feb 2014  | approved |
-| 41  | [1309](https://github.com/handsontable/handsontable/issues/1309)   | Feature request: Add customizable tooltip support                                                      | 11 Feb 2014 | approved |
-| 42  | [1315](https://github.com/handsontable/handsontable/issues/1315)   | Feature Request: Add zeroFormat option for numeral.js                                                  | 13 Feb 2014 | approved |
-| 43  | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Feature Request: add Internationalization to context menu                                              | 13 Feb 2014 | approved |
-| 44  | [1321](https://github.com/handsontable/handsontable/issues/1321)   | How to do descending row number sort by default?                                                       | 18 Feb 2014 | [added](https://docs.handsontable.com/0.31.0/demo-sorting.html) |
-| 45  | [1322](https://github.com/handsontable/handsontable/issues/1322)   | Event: beforeColumnMove                                                                                | 19 Feb 2014 | [added](https://docs.handsontable.com/0.31.0/Hooks.html#event:beforeColumnMove) |
-| 46  | [1380](https://github.com/handsontable/handsontable/issues/1380)   | File uploader inside handsontable                                                                      | 22 mar 2014 | approved |
-| 47  | [1428](https://github.com/handsontable/handsontable/issues/1428)   | Fixed columns Right?                                                                                   | 15 Apr 2014 | approved |
-| 48  | [1434](https://github.com/handsontable/handsontable/issues/1434)   | [Feature Request] Native Scroll Offset                                                                 | 17 Apr 2014 | approved |
-| 49  | [1446](https://github.com/handsontable/handsontable/issues/1446)   | Support for hh:mm time format                                                                          | 25 Apr 2014 | [added](https://github.com/handsontable/handsontable/issues/3254) |
-| 50  | [1455](https://github.com/handsontable/handsontable/issues/1455)   | Touch support for tablets                                                                              | 1 May 2014  | approved |
-| 51  | [1466](https://github.com/handsontable/handsontable/issues/1466)   | Custom number formats                                                                                  | 4 May 2014  | approved |
-| 52  | [1474](https://github.com/handsontable/handsontable/issues/1474)   | AutocompleteEditor should ignore diacritics (as an option)                                             | 11 May 2014 | approved |
-| 53  | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | approved |
-| 54  | [1503](https://github.com/handsontable/handsontable/issues/1503)   | Undo-Redo don't work after sorting a column                                                            | 28 May 2014 | approved |
-| 55  | [1521](https://github.com/handsontable/handsontable/issues/1521)   | Serialize Filldown                                                                                     | 6 Jun 2014  | approved |
-| 56  | [1533](https://github.com/handsontable/handsontable/issues/1533)   | added arrow button for horizontal scrolling                                                            | 16 Jun 2014 | approved |
-| 57  | [1536](https://github.com/handsontable/handsontable/issues/1536)   | Ability to set column type while retaining the use of minSpareCols                                     | 18 Jun 2014 | approved |
-| 58  | [1581](https://github.com/handsontable/handsontable/issues/1581)   | Autocomplete revert to original when invalid (strict: true)?                                           | 8 Jul 2014  | approved |
-| 59  | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | approved |
-| 60  | [1585](https://github.com/handsontable/handsontable/issues/1585)   | Unify getting setting/cellProperty/cellMeta                                                            | 9 Jul 2014  | approved |
-| 61 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |                                                   | 10 Jul 2014 | approved |
-| 62  | [1608](https://github.com/handsontable/handsontable/issues/1608)   | Implement drag and drop from Excel                                                                     | 14 Jul 2014 | approved |
-| 63  | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | approved |
-| 64  | [1633](https://github.com/handsontable/handsontable/issues/1633)   | [Custom borders] Support more border styles                                                            | 23 Jul 2014 | approved |
-| 65  | [1657](https://github.com/handsontable/handsontable/issues/1657)   | Remove "prop"                                                                                          | 31 Jul 2014 | approved |
-| 66  | [1688](https://github.com/handsontable/handsontable/issues/1688)   | Close Editor Event?                                                                                    | 13 Aug 2014 | approved |
-| 67  | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | approved |
-| 68  | [1715](https://github.com/handsontable/handsontable/issues/1715)   | Deleting/Inserting rows shifts the data but not the attributes of the same.                            | 26 Aug 2014 | approved |
-| 69  | [1720](https://github.com/handsontable/handsontable/issues/1720)   | Cell alignment as an option                                                                            | 28 Aug 2014 | approved |
-| 70  | [1734](https://github.com/handsontable/handsontable/issues/1734)   | minsparerows option to have spare row at top                                                           | 4 Sep 2014  | approved |
-| 71  | [1742](https://github.com/handsontable/handsontable/issues/1742)   | Blank option in dropdown                                                                               | 6 Sep 2014  | approved |
-| 72 | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
-| 73  | [1754](https://github.com/handsontable/handsontable/issues/1754)   | HOT merge cells incompatible with excel merge cells                                                    | 9 Sep 2014  | approved |
-| 74  | [1770](https://github.com/handsontable/handsontable/issues/1770)   | Custom format for selection borders                                                                    | 15 Sep 2014 | approved |
-| 75  | [1797](https://github.com/handsontable/handsontable/issues/1797)   | radio button cell type?                                                                                | 30 Sep 2014 | approved |
-| 76  | [1819](https://github.com/handsontable/handsontable/issues/1819)   | Handsontable beyond strings... interested? (native/complex datatypes)                                  | 30 Sep 2014 | approved |
-| 77  | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours                                      | 17 Oct 2014 | approved |
-| 78  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a required cell indicator or/and a progress bar | 18 Oct 2014 | approved |
-| 79  | [1855](https://github.com/handsontable/handsontable/issues/1855)   | Autocomplete with Handsontable cell type (HOT-in-HOT)                                                  | 21 Oct 2014 | approved |
-| 80  | [1880](https://github.com/handsontable/handsontable/issues/1880)   | Implementation default cell values for new added rows                                                  | 6 Nov 2014  | approved |
-| 81  | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 14 Nov 2014 | approved |
-| 82  | [1924](https://github.com/handsontable/handsontable/issues/1924)   | Tree table support                                                                                     | 21 Nov 2014 | approved |
-| 83  | [1925](https://github.com/handsontable/handsontable/issues/1925)   | Copy Paste Image                                                                                       | 21 Nov 2014 | approved |
-| 84  | [1926](https://github.com/handsontable/handsontable/issues/1926)   | Emphysis Options                                                                                       | 21 Nov 2014 | approved |
-| 85  | [1929](https://github.com/handsontable/handsontable/issues/1929)   | Merge Cell Details                                                                                     | 22 Nov 2014 | approved |
-| 86  | [1932](https://github.com/handsontable/handsontable/issues/1932)   | Option values for select editor                                                                        | 25 Nov 2014 | approved |
-| 87  | [1967](https://github.com/handsontable/handsontable/issues/1967)   | Meteor.js and handsontable                                                                             | 7 Dec 2014  | approved |
-| 88  | [1986](https://github.com/handsontable/handsontable/issues/1986)   | Add an option ScrollToCell                                                                             | 7 Dec 2014  | [added](https://docs.handsontable.com/0.31.0/Core.html#scrollViewportTo) |
-| 89  | [2010](https://github.com/handsontable/handsontable/issues/2010)   | Hide specific row                                                                                      | 30 Dec 2014 | [added](https://docs.handsontable.com/pro/demo-hiding-rows.html) |
-| 90  | [2020](https://github.com/handsontable/handsontable/issues/2020)   | Hiding columns from javascript                                                                         | 2 Jan 2015  | [added](https://docs.handsontable.com/pro/demo-hiding-columns.html) |
-| 91  | [2021](https://github.com/handsontable/handsontable/issues/2021)   | Enhancement suggestion: being able to rotate the header                                                | 3 Jan 2015  | approved |
-| 92  | [2031](https://github.com/handsontable/handsontable/issues/2031)   | Not compatible with Angular Material CSS Change                                                        | 8 Jan 2015  | approved |
-| 93  | [2042](https://github.com/handsontable/handsontable/issues/2042)   | Allow user-defined names in context-menu commands which trigger comments                                                        | 10 Jan 2015  | approved |
-| 94  | [2076](https://github.com/handsontable/handsontable/issues/2076)   | Make handsontable available in npm                                                                     | 20 Jan 2015 | [added](https://github.com/handsontable/handsontable/issues/2076)|
-| 95  | [2102](https://github.com/handsontable/handsontable/issues/2102)   | Copy & paste of numeric price cells has not same format                                                | 26 Jan 2015 | approved |
-| 96  | [2109](https://github.com/handsontable/handsontable/issues/2109)   | Implement Undo/Redo for more features                                                                  | 27 Jan 2015 | approved |
-| 97  | [2119](https://github.com/handsontable/handsontable/issues/2119)   | Multirow (Discrete Rows) Select Option                                                                 | 28 Jan 2015 | approved |
-| 98  | [2123](https://github.com/handsontable/handsontable/issues/2123)   | Nicescroll prevents Handsontable to determine width                                                    | 29 Jan 2015 | approved |
-| 99  | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | approved |
-| 100 | [2133](https://github.com/handsontable/handsontable/issues/2133)   | The row inside fixed columns not getting highlighted during row move                                   | 4 Feb 2015  | approved |
-| 101 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | approved |
-| 102 | [2145](https://github.com/handsontable/handsontable/issues/2145)   | Allow Custom Sorting                                                                                   | 10 Feb 2015 | approved |
-| 103 | [2151](https://github.com/handsontable/handsontable/issues/2151)   | Column sorting highlights the entire column.                                                           | 12 Feb 2015 | approved |
-| 104 | [2197](https://github.com/handsontable/handsontable/issues/2197)   | ColumnSorting is sorting fixed rows also                                                               | 25 Feb 2015 | approved |
-| 105 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | approved |
-| 106 | [2254](https://github.com/handsontable/handsontable/issues/2254)   | Autocomplete doesn't show options when an invalid text is added                                        | 12 mar 2015 | approved |
-| 107 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | approved |
-| 108 | [2266](https://github.com/handsontable/handsontable/issues/2266)   | Doubleclick doesn't pass on events                                                                     | 16 mar 2015 | approved |
-| 109 | [2286](https://github.com/handsontable/handsontable/issues/2286)   | Add support for settings specification as json                                                         | 20 mar 2015 | approved |
-| 110 | [2288](https://github.com/handsontable/handsontable/issues/2288)   | Add the ability to copy with headers                                                                   | 20 mar 2015 | approved |
-| 111 | [4013](https://github.com/handsontable/handsontable/issues/4013)   | Handsontable direct animation support  | 23 Jan 2016 | approved |
-| 112 | [2322](https://github.com/handsontable/handsontable/issues/2322)   | afterChange not triggered when clicked outside the table                                               | 31 mar 2015 | approved |
-| 113 | [2328](https://github.com/handsontable/handsontable/issues/2328)   | Excel-like UI for manualColumnMove                                                                     | 31 mar 2015 | approved |
-| 114 | [2333](https://github.com/handsontable/handsontable/issues/2333)   | Sorting issue with plain text and html in the same column                                              | 1 Apr 2015  | approved |
-| 115 | [2341](https://github.com/handsontable/handsontable/issues/2341)   | Changing the functionality of autocomplete cell type column                                            | 3 Apr 2015  | approved |
-| 116 | [2348](https://github.com/handsontable/handsontable/issues/2348)   | FR: expansion of comments on handsontable                                                              | 7 Apr 2015  | approved |
-| 117 | [2371](https://github.com/handsontable/handsontable/issues/2371)   | Nested data in handsontable cell type                                                                  | 15 Apr 2015 | approved |
-| 118 | [2376](https://github.com/handsontable/handsontable/issues/2376)   | setInvalidCell method?                                                                                 | 16 Apr 2015 | approved |
-| 119 | [2378](https://github.com/handsontable/handsontable/issues/2378)   | Allow all pikaday options                                                                              | 16 Apr 2015 | approved |
-| 120 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 22 Apr 2015 | approved |
-| 121 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | approved |
-| 122 | [2046](https://github.com/handsontable/handsontable/issues/2396)   | manualColumnMove not updating the column width | 12 Jan 2015 | approved |
-| 122 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
-| 123 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | [added](https://docs.handsontable.com/pro/1.15.0/Options.html#sortFunction)|
-| 124 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
-| 125 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
-| 126 | [3219](https://github.com/handsontable/handsontable/issues/3219)   | Getting row (tr element) | 11 Feb 2016 | approved |
-| 127 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | approved |
-| 128 | [3171](https://github.com/handsontable/handsontable/issues/3171)   | Using `colWidths` for a single column changes the size of others | 28 Jan 2016 | approved |
-| 129 | [3090](https://github.com/handsontable/handsontable/issues/3090)   | Using mouse wheel over row header doesn't scroll the page even when it should | 25 Dec 2015 | approved |
-| 130 | [3088](https://github.com/handsontable/handsontable/issues/3088)   | UpdateSettings - Not keeping customized settings | 24 Dec 2015 | approved |
-| 131 | [3067](https://github.com/handsontable/handsontable/issues/3067)   | Percentage Numeric Format | 14 Dec 2015 | approved |
-| 132 | [3040](https://github.com/handsontable/handsontable/issues/3040)   | CurrentRowClassName marker with multiple HOT | 4 Dec 2015 | approved |
-| 133 | [4265](https://github.com/handsontable/handsontable/issues/4265)   | Add a method that returns the data object for a given row  | 25 May 2017 | approved | 
-| 134 | [3985](https://github.com/handsontable/handsontable/issues/3985)   | Change renderer for single cells  | 10 Jan 2016 | approved |
-| 135 | [2782](https://github.com/handsontable/handsontable/issues/2782)   | Move/Resize options for specified columns/rows | 2 Sep 2015 | approved |
-| 136 | [2781](https://github.com/handsontable/handsontable/issues/2781)   | Add an option about : row : { RowRender , RowID .. } | 2 Sep 2015 | approved |
-| 137 | [2709](https://github.com/handsontable/handsontable/issues/2709)   | Not selecting column by clicking its header | 5 Aug 2015 | approved |
-| 138 | [2689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 Jul 2015 | approved |
-| 139 | [487](https://github.com/handsontable/handsontable/issues/487)   | Sizing the container with `max-width` and `max-height` unstead of `width` and `height` | 12 Mar 2013 | approved |
-| 140 | [2124](https://github.com/handsontable/handsontable/issues/2124)   | Add wrapHeaderText | 29 Jan 2015 | approved |
-| 141 | [3356](https://github.com/handsontable/handsontable/issues/3356)   | Copy all properties from one cell to another  | 25 Mar 2016 | approved |
-| 142 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 24 Jun 2015 | approved |
-| 143 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
-| 144 | [2624](https://github.com/handsontable/handsontable/issues/2624)   | More callbacks - beforeCreateRow and beforeCreateCol | 10 Jul 2015 | [added](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeCreateCol) |
-| 145 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
-| 146 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
-| 147 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
-| 148 | [3327](https://github.com/handsontable/handsontable/issues/3327)   | Resizable row/col headers | 15 Mar 2016 | approved |
-| 149 | [3042](https://github.com/handsontable/handsontable/issues/3042)   | Suggestion: Option to format column header container dynamically | 4 Dec 2015 | approved |
-| 150 | [2440](https://github.com/handsontable/handsontable/issues/2440)   | minSpareCols does not work with object type data | 6 May 2015 | approved |
-| 151 | [2305](https://github.com/handsontable/handsontable/issues/2305)   | Both ID and text in autocomplete | 25 May 2015 | approved |
-| 152 | [1904](https://github.com/handsontable/handsontable/issues/1904)   | Adding beforeRowMove event | 13 Nov 2014 | [added](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeRowMove) |
-| 153 | [665](https://github.com/handsontable/handsontable/issues/665)   | Ctrl+D should work similar to Excel | 16 May 2013 | approved |
-| 154 | [460](https://github.com/handsontable/handsontable/issues/460)   | Editable column names | 1 Mar 2013 | approved |
-| 155 | [450](https://github.com/handsontable/handsontable/issues/450)   | Go to last cell with content - ctrl + arrow | 27 Feb 2013 | approved |
-| 156 | [282](https://github.com/handsontable/handsontable/issues/282)   | Move Selection | 5 Dec 2012 | approved |
-| 157 | [3353](https://github.com/handsontable/handsontable/issues/3353)   | Before autofill start/end points ambiguous for getting the copied or starting cell | 24 Mar 2016 | approved |
-| 158 | [3415](https://github.com/handsontable/handsontable/issues/3415)   | fillHandle: allow simultaneously vertically and horizontally motion | 20 Apr 2016 | approved |
-| 159 | [3478](https://github.com/handsontable/handsontable/issues/3478)   | add a manualRowFreeze option | 10 May 2016 | approved |
-| 160 | [3499](https://github.com/handsontable/handsontable/issues/3499)   | Support cell styling as part of the model | 14 May 2016 | approved |
-| 161 | [3529](https://github.com/handsontable/handsontable/issues/3529)   | Add a color-picker | 20 May 2016 | approved |
-| 162 | [3544](https://github.com/handsontable/handsontable/issues/3544)   | Formula autocomplete | 27 May 2016 | approved |
-| 163 | [2236](https://github.com/handsontable/handsontable/issues/2236)   | Set a max-height and max-width for cells | 9 Mar 2015 | approved |
-| 164 | [3660](https://github.com/handsontable/handsontable/issues/3660)   | Allow multiple OR values for begins_with | 17 Jul 2016 | [added](https://docs.handsontable.com/pro/1.12.0/demo-filtering.html) |
-| 165 | [3505](https://github.com/handsontable/handsontable/issues/3505)   | Add or create a date-time picker | 16 May 2016 | approved |
-| 166 | [3668](https://github.com/handsontable/handsontable/issues/3668)   | Allow for time type input of 1300 | 19 Jul 2016 | approved |
-| 167 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
-| 168 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 26 Oct 2016 | approved |
-| 167 | [3804](https://github.com/handsontable/handsontable/issues/3804)   | drag & drop to set fixed column/row headers | 9 Oct 2016 | approved |
-| 168 | [3798](https://github.com/handsontable/handsontable/issues/3798)   | Add direction parameter to beforeAutofill | 5 Oct 2016 | approved |
-| 169 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
-| 170 | [3794](https://github.com/handsontable/handsontable/issues/3794)   | Allow beforeAutofill to be blocked via returning false | 4 Oct 2016 | approved |
-| 171 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for contains? | 31 Aug 2016 | [added](https://github.com/handsontable/handsontable/issues/3660)|
-| 172 | [3702](https://github.com/handsontable/handsontable/issues/3702)   | Add a dropdown list extend/collapse button | 9 Aug 2016 | approved |
-| 173 | [3675](https://github.com/handsontable/handsontable/issues/3675)   | Add 'renderAllColumns' setting | 22 Jul 2016 | approved |
-| 174 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
-| 175 | [769](https://github.com/handsontable/handsontable/issues/769)   | Add `allowEmpty` option to autocomplete | 9 Jun 2013 | approved |
-| 176 | [3942](https://github.com/handsontable/handsontable/issues/3942)   | Adding Cut in context menu (clone ticket #23) | 13 Dec 2016 | approved |
-| 177 | [3919](https://github.com/handsontable/handsontable/issues/3919)   | nested rows and column sorting doesn't work together as expected | 28 Nov 2016 | approved |
-| 178 | [3878](https://github.com/handsontable/handsontable/issues/3912)   | Add 'afterContextMenuExecute'  | 10 Nov 2016 | approved |
-| 179 | [3301](https://github.com/handsontable/handsontable/issues/3301)   | Min width and height  | 7 Mar 2016 | approved |
-| 180 | [2819](https://github.com/handsontable/handsontable/issues/2819)   | Sorting with paging  | 17 Sep 2015 | approved |
-| 181 | [4129](https://github.com/handsontable/handsontable/issues/4129)   | afterSelection doesn't differ the header from a first column/row.  | 13 Mar 2017 | approved |
-| 182 | [4179](https://github.com/handsontable/handsontable/issues/4179)   | Add an ability to freeze/unfreeze multiple columns.  | 10 Apr 2017 | approved |
-| 183 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved | 
-| 184 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | approved | 
-| 185 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved | 
-| 186 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | approved | 
-| 187 | [4188](https://github.com/handsontable/handsontable/issues/4188)   | Allow to export data with currency  | 12 Apr 2017 | approved | 
-| 188 | [4189](https://github.com/handsontable/handsontable/issues/4189)   | default cell values on row insert  | 13 Apr 2017 | approved |
-| 189 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
-| 190 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
-| 191 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
-| 192 | [4315](https://github.com/handsontable/handsontable/issues/4315)   | Copy formula between cells (PRO)  | 14 Jun 2017 | approved |
-| 193 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | approved |
-| 194 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
-| 195 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
-| 196 | [3747](https://github.com/handsontable/handsontable/issues/3747)   | Add Position of pikaday to HOT  | 7 Sep 2016 | approved |
-| 197 | [4241](https://github.com/handsontable/handsontable/issues/4241)   | It will occur repeated data after copying data using 'select all'  | 14 May 2017 | approved |
-| 198 | [4253](https://github.com/handsontable/handsontable/issues/4253)   | configure 'dropdown menu' per column  | 18 May 2017 | approved |
-| 199 | [4314](https://github.com/handsontable/handsontable/issues/4314)   | Support other values than strings via date cell type  | 18 May 2017 | approved |
-| 200 | [4388](https://github.com/handsontable/handsontable/issues/4388)   | Add a source parameter to an afterSetCellMeta hook  | 11 Jul 2017 | approved |
-| 201 | [4547](https://github.com/handsontable/handsontable/issues/4547)   | Add onCellMouseMove hook  | 5 Oct 2017 | approved |
-| 202 | [4557](https://github.com/handsontable/handsontable/issues/4557)   | Stenciljs Support  | 18 Oct 2017 | approved |
-| 203 | [4559](https://github.com/handsontable/handsontable/issues/4559)   | Allow finer configuration of Autofill plugin  | 16 Oct 2017 | approved |
-| 204 | [4590](https://github.com/handsontable/handsontable/issues/4590)   | Sub sorting support  | 2 Nov 2017 | approved |
+| 4  | [324](https://github.com/handsontable/handsontable/issues/324)    | ReadOnly Clear Value                                                                                   | 28 Dec 2012 | approved |
+| 5  | [341](https://github.com/handsontable/handsontable/issues/341)    | Add option for virtual rendering                                                                       | 7 Jan 2013  | approved |
+| 6   | [346](https://github.com/handsontable/handsontable/issues/346)    | Add onRowRender/onColRender Callbacks                                                                                    | 8 Jan 2013  | approved |
+| 7  | [420](https://github.com/handsontable/handsontable/issues/420)    | Feature request: Export to excel                                                                       | 17 Feb 2013 | approved |
+| 8  | [478](https://github.com/handsontable/handsontable/issues/478)    | Custom renderer called for each row in my table on change of a single cell                             | 8 mar 2013  | approved |
+| 9  | [535](https://github.com/handsontable/handsontable/issues/535)    | Autocomplete: Attach related data to autocomplete choices                                              | 29 mar 2013 | approved |
+| 10 | [536](https://github.com/handsontable/handsontable/issues/536)    | Editable "handsontable in handsontable" cell                                                           | 30 mar 2013 | approved |
+| 11  | [540](https://github.com/handsontable/handsontable/issues/540)    | onDrawn (or onScrolled) event                                                                          | 2 Apr 2013  | approved |
+| 12 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
+| 13  | [596](https://github.com/handsontable/handsontable/issues/596)    | use handsontable with an existing table                                                                | 25 Apr 2013 | approved |
+| 14  | [603](https://github.com/handsontable/handsontable/issues/603)    | Web Components version of Handsontable                                                                 | 26 Apr 2013 | approved |
+| 15  | [607](https://github.com/handsontable/handsontable/issues/607)    | [New feature request] Infinite scroll                                                                  | 27 Apr 2013 | approved |
+| 16  | [613](https://github.com/handsontable/handsontable/issues/613)    | twitter typeahead.js                                                                                   | 29 Apr 2013 | approved |
+| 17  | [628](https://github.com/handsontable/handsontable/issues/628)    | callback for on edit begin? [improvement]                                                              | 6 May 2013  | approved |
+| 18  | [629](https://github.com/handsontable/handsontable/issues/629)    | Add Rich Text Editor                                                                                   | 7 May 2013  | approved |
+| 18  | [630](https://github.com/handsontable/handsontable/issues/630)    | Ctrl-Arrow and Ctrl-Shift-Arrow                                                                        | 7 May 2013  | approved |
+| 20  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes                                     | 20 May 2013 | approved |
+| 21  | [773](https://github.com/handsontable/handsontable/issues/773)    | afterChange per cell                                                                                   | 10 Jun 2013 | approved |
+| 22  | [786](https://github.com/handsontable/handsontable/issues/786)    | Handsontable in Handsontable row selection with backer value                                           | 12 Jun 2013 | approved |
+| 23  | [797](https://github.com/handsontable/handsontable/issues/797)    | Support variable/dynamic width row headers                                                             | 13 Jun 2013 | approved |
+| 24  | [887](https://github.com/handsontable/handsontable/issues/887)    | Autocomplete typeahead multiple values                                                                 | 15 Jul 2013 | approved |
+| 25  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | approved |                                                 | 29 Aug 2013 | approved |
+| 26 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |                                                 | 29 Aug 2013 | approved |
+| 27  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
+| 28  | [1131](https://github.com/handsontable/handsontable/issues/1131)   | Selection marker needs a small change....                                                              | 30 Oct 2013 | approved |
+| 29  | [1178](https://github.com/handsontable/handsontable/issues/1178)   | Enhancement: Nested Tables                                                                             | 15 Nov 2013 | approved |
+| 30  | [1201](https://github.com/handsontable/handsontable/issues/1201)   | Multiselection in a dropdown cell style                                                                | 30 Nov 2013 | approved |
+| 31  | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
+| 32  | [1240](https://github.com/handsontable/handsontable/issues/1240)   | Dropdown with DisplayText and Value return                                                             | 31 Dec 2013 | approved |
+| 33  | [1267](https://github.com/handsontable/handsontable/issues/1267)   | event wish: prevent editor from closing                                                                | 13 Jan 2014 | approved |
+| 34  | [1306](https://github.com/handsontable/handsontable/issues/1306)   | Incompatible with IE < 8 or documentMode < 8                                                           | 7 Feb 2014  | approved |
+| 35  | [1309](https://github.com/handsontable/handsontable/issues/1309)   | Feature request: Add customizable tooltip support                                                      | 11 Feb 2014 | approved |
+| 36  | [1315](https://github.com/handsontable/handsontable/issues/1315)   | Feature Request: Add zeroFormat option for numeral.js                                                  | 13 Feb 2014 | approved |
+| 37  | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Feature Request: add Internationalization to context menu                                              | 13 Feb 2014 | approved |
+| 38  | [1380](https://github.com/handsontable/handsontable/issues/1380)   | File uploader inside handsontable                                                                      | 22 mar 2014 | approved |
+| 39  | [1428](https://github.com/handsontable/handsontable/issues/1428)   | Fixed columns Right?                                                                                   | 15 Apr 2014 | approved |
+| 40  | [1434](https://github.com/handsontable/handsontable/issues/1434)   | [Feature Request] Native Scroll Offset                                                                 | 17 Apr 2014 | approved |
+| 41  | [1455](https://github.com/handsontable/handsontable/issues/1455)   | Touch support for tablets                                                                              | 1 May 2014  | approved |
+| 42  | [1466](https://github.com/handsontable/handsontable/issues/1466)   | Custom number formats                                                                                  | 4 May 2014  | approved |
+| 43  | [1474](https://github.com/handsontable/handsontable/issues/1474)   | AutocompleteEditor should ignore diacritics (as an option)                                             | 11 May 2014 | approved |
+| 44  | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | approved |
+| 45  | [1503](https://github.com/handsontable/handsontable/issues/1503)   | Undo-Redo don't work after sorting a column                                                            | 28 May 2014 | approved |
+| 46  | [1521](https://github.com/handsontable/handsontable/issues/1521)   | Serialize Filldown                                                                                     | 6 Jun 2014  | approved |
+| 47  | [1533](https://github.com/handsontable/handsontable/issues/1533)   | added arrow button for horizontal scrolling                                                            | 16 Jun 2014 | approved |
+| 48  | [1536](https://github.com/handsontable/handsontable/issues/1536)   | Ability to set column type while retaining the use of minSpareCols                                     | 18 Jun 2014 | approved |
+| 49  | [1581](https://github.com/handsontable/handsontable/issues/1581)   | Autocomplete revert to original when invalid (strict: true)?                                           | 8 Jul 2014  | approved |
+| 50  | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | approved |
+| 51  | [1585](https://github.com/handsontable/handsontable/issues/1585)   | Unify getting setting/cellProperty/cellMeta                                                            | 9 Jul 2014  | approved |
+| 52 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |                                                   | 10 Jul 2014 | approved |
+| 53  | [1608](https://github.com/handsontable/handsontable/issues/1608)   | Implement drag and drop from Excel                                                                     | 14 Jul 2014 | approved |
+| 54  | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | approved |
+| 55  | [1633](https://github.com/handsontable/handsontable/issues/1633)   | [Custom borders] Support more border styles                                                            | 23 Jul 2014 | approved |
+| 56  | [1657](https://github.com/handsontable/handsontable/issues/1657)   | Remove "prop"                                                                                          | 31 Jul 2014 | approved |
+| 57  | [1688](https://github.com/handsontable/handsontable/issues/1688)   | Close Editor Event?                                                                                    | 13 Aug 2014 | approved |
+| 58  | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | approved |
+| 59  | [1715](https://github.com/handsontable/handsontable/issues/1715)   | Deleting/Inserting rows shifts the data but not the attributes of the same.                            | 26 Aug 2014 | approved |
+| 60  | [1720](https://github.com/handsontable/handsontable/issues/1720)   | Cell alignment as an option                                                                            | 28 Aug 2014 | approved |
+| 61  | [1734](https://github.com/handsontable/handsontable/issues/1734)   | minsparerows option to have spare row at top                                                           | 4 Sep 2014  | approved |
+| 62  | [1742](https://github.com/handsontable/handsontable/issues/1742)   | Blank option in dropdown                                                                               | 6 Sep 2014  | approved |
+| 63 | [4030](https://github.com/handsontable/handsontable/issues/4030)   | How to group Undo / Redo Actions  | 27 Jan 2016 | approved |
+| 64  | [1754](https://github.com/handsontable/handsontable/issues/1754)   | HOT merge cells incompatible with excel merge cells                                                    | 9 Sep 2014  | approved |
+| 65  | [1770](https://github.com/handsontable/handsontable/issues/1770)   | Custom format for selection borders                                                                    | 15 Sep 2014 | approved |
+| 66  | [1797](https://github.com/handsontable/handsontable/issues/1797)   | radio button cell type?                                                                                | 30 Sep 2014 | approved |
+| 67  | [1819](https://github.com/handsontable/handsontable/issues/1819)   | Handsontable beyond strings... interested? (native/complex datatypes)                                  | 30 Sep 2014 | approved |
+| 68  | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours                                      | 17 Oct 2014 | approved |
+| 69  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a required cell indicator or/and a progress bar | 18 Oct 2014 | approved |
+| 70  | [1855](https://github.com/handsontable/handsontable/issues/1855)   | Autocomplete with Handsontable cell type (HOT-in-HOT)                                                  | 21 Oct 2014 | approved |
+| 71  | [1880](https://github.com/handsontable/handsontable/issues/1880)   | Implementation default cell values for new added rows                                                  | 6 Nov 2014  | approved |
+| 72  | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 14 Nov 2014 | approved |
+| 73  | [1924](https://github.com/handsontable/handsontable/issues/1924)   | Tree table support                                                                                     | 21 Nov 2014 | approved |
+| 74  | [1925](https://github.com/handsontable/handsontable/issues/1925)   | Copy Paste Image                                                                                       | 21 Nov 2014 | approved |
+| 75  | [1926](https://github.com/handsontable/handsontable/issues/1926)   | Emphysis Options                                                                                       | 21 Nov 2014 | approved |
+| 76  | [1929](https://github.com/handsontable/handsontable/issues/1929)   | Merge Cell Details                                                                                     | 22 Nov 2014 | approved |
+| 77  | [1932](https://github.com/handsontable/handsontable/issues/1932)   | Option values for select editor                                                                        | 25 Nov 2014 | approved |
+| 78  | [1967](https://github.com/handsontable/handsontable/issues/1967)   | Meteor.js and handsontable                                                                             | 7 Dec 2014  | approved |
+| 79  | [2021](https://github.com/handsontable/handsontable/issues/2021)   | Enhancement suggestion: being able to rotate the header                                                | 3 Jan 2015  | approved |
+| 80  | [2031](https://github.com/handsontable/handsontable/issues/2031)   | Not compatible with Angular Material CSS Change                                                        | 8 Jan 2015  | approved |
+| 81  | [2042](https://github.com/handsontable/handsontable/issues/2042)   | Allow user-defined names in context-menu commands which trigger comments                                                        | 10 Jan 2015  | approved |
+| 82  | [2102](https://github.com/handsontable/handsontable/issues/2102)   | Copy & paste of numeric price cells has not same format                                                | 26 Jan 2015 | approved |
+| 83  | [2109](https://github.com/handsontable/handsontable/issues/2109)   | Implement Undo/Redo for more features                                                                  | 27 Jan 2015 | approved |
+| 84  | [2119](https://github.com/handsontable/handsontable/issues/2119)   | Multirow (Discrete Rows) Select Option                                                                 | 28 Jan 2015 | approved |
+| 85  | [2123](https://github.com/handsontable/handsontable/issues/2123)   | Nicescroll prevents Handsontable to determine width                                                    | 29 Jan 2015 | approved |
+| 86  | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | approved |
+| 87 | [2133](https://github.com/handsontable/handsontable/issues/2133)   | The row inside fixed columns not getting highlighted during row move                                   | 4 Feb 2015  | approved |
+| 88 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | approved |
+| 89 | [2145](https://github.com/handsontable/handsontable/issues/2145)   | Allow Custom Sorting                                                                                   | 10 Feb 2015 | approved |
+| 90 | [2151](https://github.com/handsontable/handsontable/issues/2151)   | Column sorting highlights the entire column.                                                           | 12 Feb 2015 | approved |
+| 91 | [2197](https://github.com/handsontable/handsontable/issues/2197)   | ColumnSorting is sorting fixed rows also                                                               | 25 Feb 2015 | approved |
+| 92 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | approved |
+| 93 | [2254](https://github.com/handsontable/handsontable/issues/2254)   | Autocomplete doesn't show options when an invalid text is added                                        | 12 mar 2015 | approved |
+| 94 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | approved |
+| 95 | [2266](https://github.com/handsontable/handsontable/issues/2266)   | Doubleclick doesn't pass on events                                                                     | 16 mar 2015 | approved |
+| 96 | [2286](https://github.com/handsontable/handsontable/issues/2286)   | Add support for settings specification as json                                                         | 20 mar 2015 | approved |
+| 97 | [2288](https://github.com/handsontable/handsontable/issues/2288)   | Add the ability to copy with headers                                                                   | 20 mar 2015 | approved |
+| 98 | [4013](https://github.com/handsontable/handsontable/issues/4013)   | Handsontable direct animation support  | 23 Jan 2016 | approved |
+| 99 | [2322](https://github.com/handsontable/handsontable/issues/2322)   | afterChange not triggered when clicked outside the table                                               | 31 mar 2015 | approved |
+| 100 | [2328](https://github.com/handsontable/handsontable/issues/2328)   | Excel-like UI for manualColumnMove                                                                     | 31 mar 2015 | approved |
+| 101 | [2333](https://github.com/handsontable/handsontable/issues/2333)   | Sorting issue with plain text and html in the same column                                              | 1 Apr 2015  | approved |
+| 102 | [2341](https://github.com/handsontable/handsontable/issues/2341)   | Changing the functionality of autocomplete cell type column                                            | 3 Apr 2015  | approved |
+| 103 | [2348](https://github.com/handsontable/handsontable/issues/2348)   | FR: expansion of comments on handsontable                                                              | 7 Apr 2015  | approved |
+| 104 | [2371](https://github.com/handsontable/handsontable/issues/2371)   | Nested data in handsontable cell type                                                                  | 15 Apr 2015 | approved |
+| 105 | [2376](https://github.com/handsontable/handsontable/issues/2376)   | setInvalidCell method?                                                                                 | 16 Apr 2015 | approved |
+| 106 | [2378](https://github.com/handsontable/handsontable/issues/2378)   | Allow all pikaday options                                                                              | 16 Apr 2015 | approved |
+| 107 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 22 Apr 2015 | approved |
+| 108 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | approved |
+| 109 | [2046](https://github.com/handsontable/handsontable/issues/2396)   | manualColumnMove not updating the column width | 12 Jan 2015 | approved |
+| 110 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
+| 111 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
+| 112 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
+| 113 | [3219](https://github.com/handsontable/handsontable/issues/3219)   | Getting row (tr element) | 11 Feb 2016 | approved |
+| 114 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | approved |
+| 115 | [3171](https://github.com/handsontable/handsontable/issues/3171)   | Using `colWidths` for a single column changes the size of others | 28 Jan 2016 | approved |
+| 116 | [3090](https://github.com/handsontable/handsontable/issues/3090)   | Using mouse wheel over row header doesn't scroll the page even when it should | 25 Dec 2015 | approved |
+| 117 | [3088](https://github.com/handsontable/handsontable/issues/3088)   | UpdateSettings - Not keeping customized settings | 24 Dec 2015 | approved |
+| 118 | [3067](https://github.com/handsontable/handsontable/issues/3067)   | Percentage Numeric Format | 14 Dec 2015 | approved |
+| 119 | [3040](https://github.com/handsontable/handsontable/issues/3040)   | CurrentRowClassName marker with multiple HOT | 4 Dec 2015 | approved |
+| 120 | [4265](https://github.com/handsontable/handsontable/issues/4265)   | Add a method that returns the data object for a given row  | 25 May 2017 | approved | 
+| 121 | [3985](https://github.com/handsontable/handsontable/issues/3985)   | Change renderer for single cells  | 10 Jan 2016 | approved |
+| 122 | [2782](https://github.com/handsontable/handsontable/issues/2782)   | Move/Resize options for specified columns/rows | 2 Sep 2015 | approved |
+| 123 | [2781](https://github.com/handsontable/handsontable/issues/2781)   | Add an option about : row : { RowRender , RowID .. } | 2 Sep 2015 | approved |
+| 124 | [2709](https://github.com/handsontable/handsontable/issues/2709)   | Not selecting column by clicking its header | 5 Aug 2015 | approved |
+| 125 | [2689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 Jul 2015 | approved |
+| 126 | [487](https://github.com/handsontable/handsontable/issues/487)   | Sizing the container with `max-width` and `max-height` unstead of `width` and `height` | 12 Mar 2013 | approved |
+| 127 | [2124](https://github.com/handsontable/handsontable/issues/2124)   | Add wrapHeaderText | 29 Jan 2015 | approved |
+| 128 | [3356](https://github.com/handsontable/handsontable/issues/3356)   | Copy all properties from one cell to another  | 25 Mar 2016 | approved |
+| 129 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 24 Jun 2015 | approved |
+| 130 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
+| 131 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
+| 132 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
+| 133 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
+| 134 | [3327](https://github.com/handsontable/handsontable/issues/3327)   | Resizable row/col headers | 15 Mar 2016 | approved |
+| 135 | [3042](https://github.com/handsontable/handsontable/issues/3042)   | Suggestion: Option to format column header container dynamically | 4 Dec 2015 | approved |
+| 136 | [2440](https://github.com/handsontable/handsontable/issues/2440)   | minSpareCols does not work with object type data | 6 May 2015 | approved |
+| 137 | [2305](https://github.com/handsontable/handsontable/issues/2305)   | Both ID and text in autocomplete | 25 May 2015 | approved |
+| 138 | [665](https://github.com/handsontable/handsontable/issues/665)   | Ctrl+D should work similar to Excel | 16 May 2013 | approved |
+| 139 | [460](https://github.com/handsontable/handsontable/issues/460)   | Editable column names | 1 Mar 2013 | approved |
+| 140 | [450](https://github.com/handsontable/handsontable/issues/450)   | Go to last cell with content - ctrl + arrow | 27 Feb 2013 | approved |
+| 141 | [282](https://github.com/handsontable/handsontable/issues/282)   | Move Selection | 5 Dec 2012 | approved |
+| 142 | [3353](https://github.com/handsontable/handsontable/issues/3353)   | Before autofill start/end points ambiguous for getting the copied or starting cell | 24 Mar 2016 | approved |
+| 143 | [3415](https://github.com/handsontable/handsontable/issues/3415)   | fillHandle: allow simultaneously vertically and horizontally motion | 20 Apr 2016 | approved |
+| 144 | [3478](https://github.com/handsontable/handsontable/issues/3478)   | add a manualRowFreeze option | 10 May 2016 | approved |
+| 145 | [3499](https://github.com/handsontable/handsontable/issues/3499)   | Support cell styling as part of the model | 14 May 2016 | approved |
+| 146 | [3529](https://github.com/handsontable/handsontable/issues/3529)   | Add a color-picker | 20 May 2016 | approved |
+| 147 | [3544](https://github.com/handsontable/handsontable/issues/3544)   | Formula autocomplete | 27 May 2016 | approved |
+| 148 | [2236](https://github.com/handsontable/handsontable/issues/2236)   | Set a max-height and max-width for cells | 9 Mar 2015 | approved |
+| 149 | [3505](https://github.com/handsontable/handsontable/issues/3505)   | Add or create a date-time picker | 16 May 2016 | approved |
+| 150 | [3668](https://github.com/handsontable/handsontable/issues/3668)   | Allow for time type input of 1300 | 19 Jul 2016 | approved |
+| 151 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
+| 152 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 26 Oct 2016 | approved |
+| 153 | [3804](https://github.com/handsontable/handsontable/issues/3804)   | drag & drop to set fixed column/row headers | 9 Oct 2016 | approved |
+| 154 | [3798](https://github.com/handsontable/handsontable/issues/3798)   | Add direction parameter to beforeAutofill | 5 Oct 2016 | approved |
+| 155 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
+| 156 | [3794](https://github.com/handsontable/handsontable/issues/3794)   | Allow beforeAutofill to be blocked via returning false | 4 Oct 2016 | approved |
+| 157 | [3702](https://github.com/handsontable/handsontable/issues/3702)   | Add a dropdown list extend/collapse button | 9 Aug 2016 | approved |
+| 158 | [3675](https://github.com/handsontable/handsontable/issues/3675)   | Add 'renderAllColumns' setting | 22 Jul 2016 | approved |
+| 159 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
+| 160 | [769](https://github.com/handsontable/handsontable/issues/769)   | Add `allowEmpty` option to autocomplete | 9 Jun 2013 | approved |
+| 161 | [3942](https://github.com/handsontable/handsontable/issues/3942)   | Adding Cut in context menu (clone ticket #23) | 13 Dec 2016 | approved |
+| 162 | [3919](https://github.com/handsontable/handsontable/issues/3919)   | nested rows and column sorting doesn't work together as expected | 28 Nov 2016 | approved |
+| 163 | [3878](https://github.com/handsontable/handsontable/issues/3912)   | Add 'afterContextMenuExecute'  | 10 Nov 2016 | approved |
+| 164 | [3301](https://github.com/handsontable/handsontable/issues/3301)   | Min width and height  | 7 Mar 2016 | approved |
+| 165 | [2819](https://github.com/handsontable/handsontable/issues/2819)   | Sorting with paging  | 17 Sep 2015 | approved |
+| 166 | [4129](https://github.com/handsontable/handsontable/issues/4129)   | afterSelection doesn't differ the header from a first column/row.  | 13 Mar 2017 | approved |
+| 167 | [4179](https://github.com/handsontable/handsontable/issues/4179)   | Add an ability to freeze/unfreeze multiple columns.  | 10 Apr 2017 | approved |
+| 168 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved | 
+| 169 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | approved | 
+| 170 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved | 
+| 171 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | approved | 
+| 172 | [4188](https://github.com/handsontable/handsontable/issues/4188)   | Allow to export data with currency  | 12 Apr 2017 | approved | 
+| 173 | [4189](https://github.com/handsontable/handsontable/issues/4189)   | default cell values on row insert  | 13 Apr 2017 | approved |
+| 174 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
+| 175 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
+| 176 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
+| 177 | [4315](https://github.com/handsontable/handsontable/issues/4315)   | Copy formula between cells (PRO)  | 14 Jun 2017 | approved |
+| 178 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | approved |
+| 179 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
+| 180 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
+| 181 | [3747](https://github.com/handsontable/handsontable/issues/3747)   | Add Position of pikaday to HOT  | 7 Sep 2016 | approved |
+| 182 | [4241](https://github.com/handsontable/handsontable/issues/4241)   | It will occur repeated data after copying data using 'select all'  | 14 May 2017 | approved |
+| 183 | [4253](https://github.com/handsontable/handsontable/issues/4253)   | configure 'dropdown menu' per column  | 18 May 2017 | approved |
+| 184 | [4314](https://github.com/handsontable/handsontable/issues/4314)   | Support other values than strings via date cell type  | 18 May 2017 | approved |
+| 185 | [4388](https://github.com/handsontable/handsontable/issues/4388)   | Add a source parameter to an afterSetCellMeta hook  | 11 Jul 2017 | approved |
+| 186 | [4547](https://github.com/handsontable/handsontable/issues/4547)   | Add onCellMouseMove hook  | 5 Oct 2017 | approved |
+| 187 | [4557](https://github.com/handsontable/handsontable/issues/4557)   | Stenciljs Support  | 18 Oct 2017 | approved |
+| 188 | [4559](https://github.com/handsontable/handsontable/issues/4559)   | Allow finer configuration of Autofill plugin  | 16 Oct 2017 | approved |
+| 189 | [4590](https://github.com/handsontable/handsontable/issues/4590)   | Sub sorting support  | 2 Nov 2017 | approved |
