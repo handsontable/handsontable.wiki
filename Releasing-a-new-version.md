@@ -9,9 +9,9 @@ To release a new version of Handsontable:
 
 3) On release branch:
  - update files `package.json`, `handsontable.jquery.json` with next version number 0.12.0. You can also search the files for occurrence of the previous version number and replace it
-- remove `package-lock.json` and `yarn.json`
+- remove `package-lock.json` and `yarn.lock`
  - make sure that you've installed the newest modules' versions. You can do so by updating modules via `npm update` (or even better, remove the `node_modules` directory and run a fresh `npm install`). This will generate the new version of `package-lock.json`
-- run `yarn` to generate new `yarn.json`
+- run `yarn` to generate new `yarn.lock`
  - update `HOT_RELEASE_DATE` variable in `hot.config.js` with a release date of this version (in DD/MM/YYYY format)
  - run `npm run build` to build a version with the new version number inside it
  - run `npm test`
