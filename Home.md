@@ -1,3 +1,3 @@
 Welcome to the **Handsontable** wiki!
 
-Since version 0.15.0 the documentation was moved to the [official website](http://handsontable.com/docs).
+Check our [website](https://handsontable.com) and the [documentation](https://handsontable.com/docs) for latest and previous Handsontable versions.
