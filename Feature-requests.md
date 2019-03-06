@@ -196,7 +196,7 @@
 | 168 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved | 
 | 169 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | approved | 
 | 170 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved | 
-| 171 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | approved | 
+| 171 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [added](https://github.com/handsontable/handsontable-pro/issues/163) | 
 | 172 | [4188](https://github.com/handsontable/handsontable/issues/4188)   | Allow to export data with currency  | 12 Apr 2017 | approved | 
 | 173 | [4189](https://github.com/handsontable/handsontable/issues/4189)   | default cell values on row insert  | 13 Apr 2017 | approved |
 | 174 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
