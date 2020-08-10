@@ -20,6 +20,10 @@
 | 16 | [1904](https://github.com/handsontable/handsontable/issues/1904)   | Adding beforeRowMove event | 13 Nov 2014 | [Released](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeRowMove) |
 | 17 | [3660](https://github.com/handsontable/handsontable/issues/3660)   | Allow multiple OR values for begins_with | 17 Jul 2016 | [Released](https://docs.handsontable.com/pro/1.12.0/demo-filtering.html) |
 | 18 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for contains? | 31 Aug 2016 | [Released](https://github.com/handsontable/handsontable/issues/3660)|
+| 19 | [6664](https://github.com/handsontable/handsontable/issues/6664)   | Add modifySourceData hook and setSourceDataAtRowProp, setSourceDataAtCell methods | 27 Jan 2020 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:modifySourceData)|
+| 20 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook | 2 Aug 2017 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
+| 21 | [6135](https://github.com/handsontable/handsontable/issues/6135)   | Add afterAutoFill hook | 19 Jul 2020 | [Released](https://github.com/handsontable/handsontable/pull/6135)|
+| 21 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
 
 
 #### Under consideration
