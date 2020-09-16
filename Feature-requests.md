@@ -42,7 +42,6 @@
 | 9  | [535](https://github.com/handsontable/handsontable/issues/535)    | Autocomplete: Attach related data to autocomplete choices                                              | 29 mar 2013 | approved |
 | 10 | [536](https://github.com/handsontable/handsontable/issues/536)    | Editable "handsontable in handsontable" cell                                                           | 30 mar 2013 | approved |
 | 11  | [540](https://github.com/handsontable/handsontable/issues/540)    | onDrawn (or onScrolled) event                                                                          | 2 Apr 2013  | approved |
-
 | 13  | [596](https://github.com/handsontable/handsontable/issues/596)    | use handsontable with an existing table                                                                | 25 Apr 2013 | approved |
 | 14  | [603](https://github.com/handsontable/handsontable/issues/603)    | Web Components version of Handsontable                                                                 | 26 Apr 2013 | approved |
 | 15  | [607](https://github.com/handsontable/handsontable/issues/607)    | [New feature request] Infinite scroll                                                                  | 27 Apr 2013 | approved |
