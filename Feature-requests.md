@@ -24,7 +24,7 @@
 | 20 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the `beforeAutofill` hook | 2 Aug 2017 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
 | 21 | [6135](https://github.com/handsontable/handsontable/issues/6135)   | Add `afterAutoFill` hook | 19 Jul 2020 | [Released](https://github.com/handsontable/handsontable/pull/6135)|
 | 22 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
-| 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
+| 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 16 Jan 2018 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
 
 
 #### Under consideration
