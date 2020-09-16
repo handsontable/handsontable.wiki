@@ -27,6 +27,7 @@
 | 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 16 Jan 2018 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
 | 24 | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Add Internationalization to context menu                                              | 13 Feb 2014 | [Released](https://handsontable.com/docs/1.14.0/tutorial-internationalization.html)|
 | 25 | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html#clearSort)|
+| 26 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
 
 #### Under consideration
 
@@ -78,7 +79,6 @@
 | 47  | [1533](https://github.com/handsontable/handsontable/issues/1533)   | added arrow button for horizontal scrolling                                                            | 16 Jun 2014 | approved |
 | 48  | [1536](https://github.com/handsontable/handsontable/issues/1536)   | Ability to set column type while retaining the use of minSpareCols                                     | 18 Jun 2014 | approved |
 | 49  | [1581](https://github.com/handsontable/handsontable/issues/1581)   | Autocomplete revert to original when invalid (strict: true)?                                           | 8 Jul 2014  | approved |
-| 50  | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | approved |
 | 51  | [1585](https://github.com/handsontable/handsontable/issues/1585)   | Unify getting setting/cellProperty/cellMeta                                                            | 9 Jul 2014  | approved |
 | 52 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |                                                   | 10 Jul 2014 | approved |
 | 53  | [1608](https://github.com/handsontable/handsontable/issues/1608)   | Implement drag and drop from Excel                                                                     | 14 Jul 2014 | approved |
