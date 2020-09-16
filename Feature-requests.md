@@ -25,6 +25,7 @@
 | 21 | [6135](https://github.com/handsontable/handsontable/issues/6135)   | Add `afterAutoFill` hook | 19 Jul 2020 | [Released](https://github.com/handsontable/handsontable/pull/6135)|
 | 22 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
 | 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 16 Jan 2018 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
+| 24  | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Feature Request: add Internationalization to context menu                                              | 13 Feb 2014 | [Released] (https://handsontable.com/docs/1.14.0/tutorial-internationalization.html)|
 
 
 #### Under consideration
@@ -66,7 +67,6 @@
 | 34  | [1306](https://github.com/handsontable/handsontable/issues/1306)   | Incompatible with IE < 8 or documentMode < 8                                                           | 7 Feb 2014  | approved |
 | 35  | [1309](https://github.com/handsontable/handsontable/issues/1309)   | Feature request: Add customizable tooltip support                                                      | 11 Feb 2014 | approved |
 | 36  | [1315](https://github.com/handsontable/handsontable/issues/1315)   | Feature Request: Add zeroFormat option for numeral.js                                                  | 13 Feb 2014 | approved |
-| 37  | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Feature Request: add Internationalization to context menu                                              | 13 Feb 2014 | approved |
 | 38  | [1380](https://github.com/handsontable/handsontable/issues/1380)   | File uploader inside handsontable                                                                      | 22 mar 2014 | approved |
 | 39  | [1428](https://github.com/handsontable/handsontable/issues/1428)   | Fixed columns Right?                                                                                   | 15 Apr 2014 | approved |
 | 40  | [1434](https://github.com/handsontable/handsontable/issues/1434)   | [Feature Request] Native Scroll Offset                                                                 | 17 Apr 2014 | approved |
