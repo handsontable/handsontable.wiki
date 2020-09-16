@@ -26,7 +26,7 @@
 | 22 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
 | 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 16 Jan 2018 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
 | 24 | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Add Internationalization to context menu                                              | 13 Feb 2014 | [Released](https://handsontable.com/docs/1.14.0/tutorial-internationalization.html)|
-
+| 25 | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html#clearSort)|
 
 #### Under consideration
 
@@ -73,7 +73,6 @@
 | 41  | [1455](https://github.com/handsontable/handsontable/issues/1455)   | Touch support for tablets                                                                              | 1 May 2014  | approved |
 | 42  | [1466](https://github.com/handsontable/handsontable/issues/1466)   | Custom number formats                                                                                  | 4 May 2014  | approved |
 | 43  | [1474](https://github.com/handsontable/handsontable/issues/1474)   | AutocompleteEditor should ignore diacritics (as an option)                                             | 11 May 2014 | approved |
-| 44  | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | approved |
 | 45  | [1503](https://github.com/handsontable/handsontable/issues/1503)   | Undo-Redo don't work after sorting a column                                                            | 28 May 2014 | approved |
 | 46  | [1521](https://github.com/handsontable/handsontable/issues/1521)   | Serialize Filldown                                                                                     | 6 Jun 2014  | approved |
 | 47  | [1533](https://github.com/handsontable/handsontable/issues/1533)   | added arrow button for horizontal scrolling                                                            | 16 Jun 2014 | approved |
