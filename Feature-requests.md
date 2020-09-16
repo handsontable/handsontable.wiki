@@ -24,6 +24,7 @@
 | 20 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the `beforeAutofill` hook | 2 Aug 2017 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
 | 21 | [6135](https://github.com/handsontable/handsontable/issues/6135)   | Add `afterAutoFill` hook | 19 Jul 2020 | [Released](https://github.com/handsontable/handsontable/pull/6135)|
 | 21 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
+| 22 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
 
 
 #### Under consideration
@@ -41,7 +42,7 @@
 | 9  | [535](https://github.com/handsontable/handsontable/issues/535)    | Autocomplete: Attach related data to autocomplete choices                                              | 29 mar 2013 | approved |
 | 10 | [536](https://github.com/handsontable/handsontable/issues/536)    | Editable "handsontable in handsontable" cell                                                           | 30 mar 2013 | approved |
 | 11  | [540](https://github.com/handsontable/handsontable/issues/540)    | onDrawn (or onScrolled) event                                                                          | 2 Apr 2013  | approved |
-| 12 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 4 Feb 2016 | approved |
+
 | 13  | [596](https://github.com/handsontable/handsontable/issues/596)    | use handsontable with an existing table                                                                | 25 Apr 2013 | approved |
 | 14  | [603](https://github.com/handsontable/handsontable/issues/603)    | Web Components version of Handsontable                                                                 | 26 Apr 2013 | approved |
 | 15  | [607](https://github.com/handsontable/handsontable/issues/607)    | [New feature request] Infinite scroll                                                                  | 27 Apr 2013 | approved |
