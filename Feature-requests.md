@@ -35,6 +35,7 @@
 | 31 | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours | 05 Feb 2019 | [Released](https://github.com/handsontable/handsontable/pull/5758)|
 | 32 | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
 | 33 | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | [Released](https://handsontable.com/docs/8.0.0/Options.html#manualRowMove)|
+| 34 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | [Released](https://github.com/handsontable/handsontable/issues/2136#issuecomment-376182276)|
 
 #### Under consideration
 
@@ -116,7 +117,6 @@
 | 84  | [2119](https://github.com/handsontable/handsontable/issues/2119)   | Multirow (Discrete Rows) Select Option                                                                 | 28 Jan 2015 | approved |
 | 85  | [2123](https://github.com/handsontable/handsontable/issues/2123)   | Nicescroll prevents Handsontable to determine width                                                    | 29 Jan 2015 | approved |
 | 87 | [2133](https://github.com/handsontable/handsontable/issues/2133)   | The row inside fixed columns not getting highlighted during row move                                   | 4 Feb 2015  | approved |
-| 88 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | approved |
 | 89 | [2145](https://github.com/handsontable/handsontable/issues/2145)   | Allow Custom Sorting                                                                                   | 10 Feb 2015 | approved |
 | 90 | [2151](https://github.com/handsontable/handsontable/issues/2151)   | Column sorting highlights the entire column.                                                           | 12 Feb 2015 | approved |
 | 91 | [2197](https://github.com/handsontable/handsontable/issues/2197)   | ColumnSorting is sorting fixed rows also                                                               | 25 Feb 2015 | approved |
