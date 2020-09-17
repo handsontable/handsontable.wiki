@@ -38,6 +38,7 @@
 | 34 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | [Released](https://github.com/handsontable/handsontable/issues/2136#issuecomment-376182276)|
 | 35 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | [Released](https://github.com/handsontable/handsontable/issues/3188#issuecomment-430906471)|
 | 36 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | [Released](https://handsontable.com/docs/8.0.0/demo-context-menu.html)|
+| 37 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6547)|
 
 #### Under consideration
 
@@ -135,7 +136,6 @@
 | 104 | [2371](https://github.com/handsontable/handsontable/issues/2371)   | Nested data in handsontable cell type                                                                  | 15 Apr 2015 | approved |
 | 105 | [2376](https://github.com/handsontable/handsontable/issues/2376)   | setInvalidCell method?                                                                                 | 16 Apr 2015 | approved |
 | 106 | [2378](https://github.com/handsontable/handsontable/issues/2378)   | Allow all pikaday options                                                                              | 16 Apr 2015 | approved |
-| 107 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 22 Apr 2015 | approved |
 | 108 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | approved |
 | 109 | [2046](https://github.com/handsontable/handsontable/issues/2396)   | manualColumnMove not updating the column width | 12 Jan 2015 | approved |
 | 110 | [2190](https://github.com/handsontable/handsontable/issues/2190)   | Selecting a wide cell is moving the table | 22 May 2015 | approved |
