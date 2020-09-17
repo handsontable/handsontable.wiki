@@ -42,6 +42,7 @@
 | 38 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html)|
 | 39 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
 | 40 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
+| 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
 
 #### Under consideration
 
@@ -160,7 +161,6 @@
 | 128 | [3356](https://github.com/handsontable/handsontable/issues/3356)   | Copy all properties from one cell to another  | 25 Mar 2016 | approved |
 | 130 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
 | 131 | [2646](https://github.com/handsontable/handsontable/issues/2646)   | Customisation of active cell in a range of cells | 16 Jul 2015 | approved |
-| 132 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | approved |
 | 133 | [2824](https://github.com/handsontable/handsontable/issues/2824)   | Limit cell's dimentions regardless the content | 18 Sep 2015 | approved |
 | 134 | [3327](https://github.com/handsontable/handsontable/issues/3327)   | Resizable row/col headers | 15 Mar 2016 | approved |
 | 135 | [3042](https://github.com/handsontable/handsontable/issues/3042)   | Suggestion: Option to format column header container dynamically | 4 Dec 2015 | approved |
