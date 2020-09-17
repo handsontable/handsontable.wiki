@@ -28,6 +28,7 @@
 | 24 | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Add Internationalization to context menu                                              | 13 Feb 2014 | [Released](https://handsontable.com/docs/1.14.0/tutorial-internationalization.html)|
 | 25 | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html#clearSort)|
 | 26 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
+| 27 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
 
 #### Under consideration
 
@@ -82,7 +83,6 @@
 | 51  | [1585](https://github.com/handsontable/handsontable/issues/1585)   | Unify getting setting/cellProperty/cellMeta                                                            | 9 Jul 2014  | approved |
 | 52 | [3235](https://github.com/handsontable/handsontable/issues/3235)   | Callback beforeDatePicker | 16 Feb 2016 | approved |                                                   | 10 Jul 2014 | approved |
 | 53  | [1608](https://github.com/handsontable/handsontable/issues/1608)   | Implement drag and drop from Excel                                                                     | 14 Jul 2014 | approved |
-| 54  | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | approved |
 | 55  | [1633](https://github.com/handsontable/handsontable/issues/1633)   | [Custom borders] Support more border styles                                                            | 23 Jul 2014 | approved |
 | 56  | [1657](https://github.com/handsontable/handsontable/issues/1657)   | Remove "prop"                                                                                          | 31 Jul 2014 | approved |
 | 57  | [1688](https://github.com/handsontable/handsontable/issues/1688)   | Close Editor Event?                                                                                    | 13 Aug 2014 | approved |
