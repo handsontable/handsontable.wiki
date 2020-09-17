@@ -31,6 +31,7 @@
 | 27 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
 | 28  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes | 20 May 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
 | 29  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
+| 30 | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeRowMove)|
 
 #### Under consideration
 
@@ -86,7 +87,6 @@
 | 55  | [1633](https://github.com/handsontable/handsontable/issues/1633)   | [Custom borders] Support more border styles                                                            | 23 Jul 2014 | approved |
 | 56  | [1657](https://github.com/handsontable/handsontable/issues/1657)   | Remove "prop"                                                                                          | 31 Jul 2014 | approved |
 | 57  | [1688](https://github.com/handsontable/handsontable/issues/1688)   | Close Editor Event?                                                                                    | 13 Aug 2014 | approved |
-| 58  | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | approved |
 | 59  | [1715](https://github.com/handsontable/handsontable/issues/1715)   | Deleting/Inserting rows shifts the data but not the attributes of the same.                            | 26 Aug 2014 | approved |
 | 60  | [1720](https://github.com/handsontable/handsontable/issues/1720)   | Cell alignment as an option                                                                            | 28 Aug 2014 | approved |
 | 61  | [1734](https://github.com/handsontable/handsontable/issues/1734)   | minsparerows option to have spare row at top                                                           | 4 Sep 2014  | approved |
