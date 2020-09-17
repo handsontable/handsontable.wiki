@@ -37,6 +37,7 @@
 | 33 | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | [Released](https://handsontable.com/docs/8.0.0/Options.html#manualRowMove)|
 | 34 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | [Released](https://github.com/handsontable/handsontable/issues/2136#issuecomment-376182276)|
 | 35 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | [Released](https://github.com/handsontable/handsontable/issues/3188#issuecomment-430906471)|
+| 36 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | [Released](https://handsontable.com/docs/8.0.0/demo-context-menu.html)|
 
 #### Under consideration
 
