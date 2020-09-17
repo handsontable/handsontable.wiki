@@ -36,6 +36,7 @@
 | 32 | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
 | 33 | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | [Released](https://handsontable.com/docs/8.0.0/Options.html#manualRowMove)|
 | 34 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | [Released](https://github.com/handsontable/handsontable/issues/2136#issuecomment-376182276)|
+| 35 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | [Released](https://github.com/handsontable/handsontable/issues/3188#issuecomment-430906471)|
 
 #### Under consideration
 
@@ -120,7 +121,6 @@
 | 89 | [2145](https://github.com/handsontable/handsontable/issues/2145)   | Allow Custom Sorting                                                                                   | 10 Feb 2015 | approved |
 | 90 | [2151](https://github.com/handsontable/handsontable/issues/2151)   | Column sorting highlights the entire column.                                                           | 12 Feb 2015 | approved |
 | 91 | [2197](https://github.com/handsontable/handsontable/issues/2197)   | ColumnSorting is sorting fixed rows also                                                               | 25 Feb 2015 | approved |
-| 92 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | approved |
 | 93 | [2254](https://github.com/handsontable/handsontable/issues/2254)   | Autocomplete doesn't show options when an invalid text is added                                        | 12 mar 2015 | approved |
 | 94 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | approved |
 | 95 | [2266](https://github.com/handsontable/handsontable/issues/2266)   | Doubleclick doesn't pass on events                                                                     | 16 mar 2015 | approved |
