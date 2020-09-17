@@ -32,6 +32,7 @@
 | 28  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes | 20 May 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
 | 29  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
 | 30 | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeRowMove)|
+| 31 | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours | 05 Feb 2019 | [Released](https://github.com/handsontable/handsontable/pull/5758)|
 
 #### Under consideration
 
@@ -96,7 +97,6 @@
 | 65  | [1770](https://github.com/handsontable/handsontable/issues/1770)   | Custom format for selection borders                                                                    | 15 Sep 2014 | approved |
 | 66  | [1797](https://github.com/handsontable/handsontable/issues/1797)   | radio button cell type?                                                                                | 30 Sep 2014 | approved |
 | 67  | [1819](https://github.com/handsontable/handsontable/issues/1819)   | Handsontable beyond strings... interested? (native/complex datatypes)                                  | 30 Sep 2014 | approved |
-| 68  | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours                                      | 17 Oct 2014 | approved |
 | 69  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a required cell indicator or/and a progress bar | 18 Oct 2014 | approved |
 | 70  | [1855](https://github.com/handsontable/handsontable/issues/1855)   | Autocomplete with Handsontable cell type (HOT-in-HOT)                                                  | 21 Oct 2014 | approved |
 | 71  | [1880](https://github.com/handsontable/handsontable/issues/1880)   | Implementation default cell values for new added rows                                                  | 6 Nov 2014  | approved |
