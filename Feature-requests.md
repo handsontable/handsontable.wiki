@@ -123,7 +123,6 @@
 | 90 | [2151](https://github.com/handsontable/handsontable/issues/2151)   | Column sorting highlights the entire column.                                                           | 12 Feb 2015 | approved |
 | 91 | [2197](https://github.com/handsontable/handsontable/issues/2197)   | ColumnSorting is sorting fixed rows also                                                               | 25 Feb 2015 | approved |
 | 93 | [2254](https://github.com/handsontable/handsontable/issues/2254)   | Autocomplete doesn't show options when an invalid text is added                                        | 12 mar 2015 | approved |
-| 94 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | approved |
 | 95 | [2266](https://github.com/handsontable/handsontable/issues/2266)   | Doubleclick doesn't pass on events                                                                     | 16 mar 2015 | approved |
 | 96 | [2286](https://github.com/handsontable/handsontable/issues/2286)   | Add support for settings specification as json                                                         | 20 mar 2015 | approved |
 | 97 | [2288](https://github.com/handsontable/handsontable/issues/2288)   | Add the ability to copy with headers                                                                   | 20 mar 2015 | approved |
