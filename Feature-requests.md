@@ -33,6 +33,7 @@
 | 29  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
 | 30 | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeRowMove)|
 | 31 | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours | 05 Feb 2019 | [Released](https://github.com/handsontable/handsontable/pull/5758)|
+| 32 | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
 
 #### Under consideration
 
@@ -100,7 +101,6 @@
 | 69  | [1845](https://github.com/handsontable/handsontable/issues/1845)   | Add a required cell indicator or/and a progress bar | 18 Oct 2014 | approved |
 | 70  | [1855](https://github.com/handsontable/handsontable/issues/1855)   | Autocomplete with Handsontable cell type (HOT-in-HOT)                                                  | 21 Oct 2014 | approved |
 | 71  | [1880](https://github.com/handsontable/handsontable/issues/1880)   | Implementation default cell values for new added rows                                                  | 6 Nov 2014  | approved |
-| 72  | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 14 Nov 2014 | approved |
 | 73  | [1924](https://github.com/handsontable/handsontable/issues/1924)   | Tree table support                                                                                     | 21 Nov 2014 | approved |
 | 74  | [1925](https://github.com/handsontable/handsontable/issues/1925)   | Copy Paste Image                                                                                       | 21 Nov 2014 | approved |
 | 75  | [1926](https://github.com/handsontable/handsontable/issues/1926)   | Emphysis Options                                                                                       | 21 Nov 2014 | approved |
