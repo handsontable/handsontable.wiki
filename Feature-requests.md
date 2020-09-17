@@ -29,6 +29,8 @@
 | 25 | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html#clearSort)|
 | 26 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
 | 27 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
+| 28  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes | 20 May 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
+| 29  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
 
 #### Under consideration
 
@@ -52,12 +54,10 @@
 | 17  | [628](https://github.com/handsontable/handsontable/issues/628)    | callback for on edit begin? [improvement]                                                              | 6 May 2013  | approved |
 | 18  | [629](https://github.com/handsontable/handsontable/issues/629)    | Add Rich Text Editor                                                                                   | 7 May 2013  | approved |
 | 18  | [630](https://github.com/handsontable/handsontable/issues/630)    | Ctrl-Arrow and Ctrl-Shift-Arrow                                                                        | 7 May 2013  | approved |
-| 20  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes                                     | 20 May 2013 | approved |
 | 21  | [773](https://github.com/handsontable/handsontable/issues/773)    | afterChange per cell                                                                                   | 10 Jun 2013 | approved |
 | 22  | [786](https://github.com/handsontable/handsontable/issues/786)    | Handsontable in Handsontable row selection with backer value                                           | 12 Jun 2013 | approved |
 | 23  | [797](https://github.com/handsontable/handsontable/issues/797)    | Support variable/dynamic width row headers                                                             | 13 Jun 2013 | approved |
 | 24  | [887](https://github.com/handsontable/handsontable/issues/887)    | Autocomplete typeahead multiple values                                                                 | 15 Jul 2013 | approved |
-| 25  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | approved |                                                 | 29 Aug 2013 | approved |
 | 26 | [4285](https://github.com/handsontable/handsontable/issues/4285)   | Add Filter Resize possibility  | 1 Jun 2017 | approved |                                                 | 29 Aug 2013 | approved |
 | 27  | [1056](https://github.com/handsontable/handsontable/issues/1056)   | over riding onPaste                                                                                    | 23 Sep 2013 | approved |
 | 28  | [1131](https://github.com/handsontable/handsontable/issues/1131)   | Selection marker needs a small change....                                                              | 30 Oct 2013 | approved |
