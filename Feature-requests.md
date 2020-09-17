@@ -40,6 +40,7 @@
 | 36 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | [Released](https://handsontable.com/docs/8.0.0/demo-context-menu.html)|
 | 37 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6547)|
 | 38 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html)|
+| 39 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
 
 #### Under consideration
 
@@ -142,7 +143,6 @@
 | 111 | [2119](https://github.com/handsontable/handsontable/pull/2119)   | Multirow (Discrete Rows) Select Option | 28 Jan 2015 | approved |
 | 112 | [2496](https://github.com/handsontable/handsontable/pull/2496)   | text-overflow: ellipsis and textarea | 27 May 2015 | approved |
 | 113 | [3219](https://github.com/handsontable/handsontable/issues/3219)   | Getting row (tr element) | 11 Feb 2016 | approved |
-| 114 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | approved |
 | 115 | [3171](https://github.com/handsontable/handsontable/issues/3171)   | Using `colWidths` for a single column changes the size of others | 28 Jan 2016 | approved |
 | 116 | [3090](https://github.com/handsontable/handsontable/issues/3090)   | Using mouse wheel over row header doesn't scroll the page even when it should | 25 Dec 2015 | approved |
 | 117 | [3088](https://github.com/handsontable/handsontable/issues/3088)   | UpdateSettings - Not keeping customized settings | 24 Dec 2015 | approved |
