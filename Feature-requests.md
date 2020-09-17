@@ -41,7 +41,7 @@
 | 37 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6547)|
 | 38 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html)|
 | 39 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
-| 129 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
+| 40 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
 
 #### Under consideration
 
