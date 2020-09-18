@@ -184,7 +184,6 @@
 | 153 | [3804](https://github.com/handsontable/handsontable/issues/3804)   | drag & drop to set fixed column/row headers | 9 Oct 2016 | approved |
 | 154 | [3798](https://github.com/handsontable/handsontable/issues/3798)   | Add direction parameter to beforeAutofill | 5 Oct 2016 | approved |
 | 155 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
-| 156 | [3794](https://github.com/handsontable/handsontable/issues/3794)   | Allow beforeAutofill to be blocked via returning false | 4 Oct 2016 | approved |
 | 157 | [3702](https://github.com/handsontable/handsontable/issues/3702)   | Add a dropdown list extend/collapse button | 9 Aug 2016 | approved |
 | 158 | [3675](https://github.com/handsontable/handsontable/issues/3675)   | Add 'renderAllColumns' setting | 22 Jul 2016 | approved |
 | 159 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
