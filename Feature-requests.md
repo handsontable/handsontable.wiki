@@ -230,7 +230,7 @@ Here are all the improvement suggestions:
 | 7   | [795](https://github.com/handsontable/handsontable/issues/795)      | afterCreateRow event fires before handsontable is fully initialized | 13 Jun 2013 | approved |
 | 8   | [2375](https://github.com/handsontable/handsontable/issues/2375)      | Zero based indexes vs 1 based indexes for columns | 16 Apr 2015 | approved |
 | 9   | [1717](https://github.com/handsontable/handsontable/issues/1717)      | break statement in switch not reached | 27 Aug 2014 | approved |
-| 10   | [2503](https://github.com/handsontable/handsontable/issues/2503)      | Expected Behavior When Toggling Multiple Checkboxes | 28 May 2015 | approved |
+| 10   | [2503](https://github.com/handsontable/handsontable/issues/2503)      | Expected Behavior When Toggling Multiple Checkboxes | 28 May 2015 | [Added](https://github.com/handsontable/handsontable/pull/5774) |
 | 11   | [2511](https://github.com/handsontable/handsontable/issues/2511)      | Suggestion: deploy as a composer package | 28 May 2015 | approved |
 | 12   | [2513](https://github.com/handsontable/handsontable/issues/2513)      | before/afterChange changes arg contains prop, not col index | 28 May 2015 | approved |
 | 13   | [2500](https://github.com/handsontable/handsontable/issues/2500)      | Make all save operations 'POST' instead of 'GET' in all examples | 27 May 2015 | approved |
