@@ -45,7 +45,7 @@
 | 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
 | 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
 | 43 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
-| 42 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeHideRows)|
+| 44 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeHideRows)|
 
 #### Under consideration
 
