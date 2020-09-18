@@ -43,6 +43,7 @@
 | 39 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
 | 40 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
 | 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
+| 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
 
 #### Under consideration
 
@@ -180,7 +181,6 @@
 | 149 | [3505](https://github.com/handsontable/handsontable/issues/3505)   | Add or create a date-time picker | 16 May 2016 | approved |
 | 150 | [3668](https://github.com/handsontable/handsontable/issues/3668)   | Allow for time type input of 1300 | 19 Jul 2016 | approved |
 | 151 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
-| 152 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 26 Oct 2016 | approved |
 | 153 | [3804](https://github.com/handsontable/handsontable/issues/3804)   | drag & drop to set fixed column/row headers | 9 Oct 2016 | approved |
 | 154 | [3798](https://github.com/handsontable/handsontable/issues/3798)   | Add direction parameter to beforeAutofill | 5 Oct 2016 | approved |
 | 155 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
