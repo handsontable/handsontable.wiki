@@ -206,7 +206,6 @@
 | 175 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
 | 176 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
 | 177 | [4315](https://github.com/handsontable/handsontable/issues/4315)   | Copy formula between cells (PRO)  | 14 Jun 2017 | approved |
-| 179 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
 | 180 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
 | 181 | [3747](https://github.com/handsontable/handsontable/issues/3747)   | Add Position of pikaday to HOT  | 7 Sep 2016 | approved |
 | 182 | [4241](https://github.com/handsontable/handsontable/issues/4241)   | It will occur repeated data after copying data using 'select all'  | 14 May 2017 | approved |
