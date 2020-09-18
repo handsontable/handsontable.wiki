@@ -238,7 +238,7 @@ Here are all the improvement suggestions:
 | 15   | [2548](https://github.com/handsontable/handsontable/issues/2548)      | Please expose translateRow and untranslateRow | 13 Jun 2015 | approved |
 | 16   | [3243](https://github.com/handsontable/handsontable/issues/3243)      | Allow preventOverflow: true | 18 Feb 2016 | approved |
 | 17   | [3216](https://github.com/handsontable/handsontable/issues/3216)      | Manual Column Resizing behaves incorrectly? | 10 Feb 2016 | approved |
-| 18   | [3164](https://github.com/handsontable/handsontable/issues/3164)      | Missing version number in the JS/CSS credits | 27 Jan 2016 | approved |
+| 18   | [3164](https://github.com/handsontable/handsontable/issues/3164)      | Missing version number in the JS/CSS credits | 27 Jan 2016 | [Added](https://github.com/handsontable/handsontable/blob/master/dist/handsontable.css) |
 | 19   | [3143](https://github.com/handsontable/handsontable/issues/3143)      | Specify the column properties options in the documentation | 21 Jan 2016 | approved |
 | 20   | [3084](https://github.com/handsontable/handsontable/issues/3084)      | Why not use splice in removeRow? | 22 Dec 2015 | approved |
 | 21   | [3083](https://github.com/handsontable/handsontable/issues/3083)      | Skip calculateColumnsWidth if colWidths is set | 22 Dec 2015 | approved |
