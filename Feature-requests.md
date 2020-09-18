@@ -46,6 +46,7 @@
 | 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
 | 43 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
 | 44 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeHideRows)|
+| 45 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | [Released](https://handsontable.com/docs/8.0.0/demo-collapsing-columns.html)|
 
 #### Under consideration
 
@@ -205,7 +206,6 @@
 | 175 | [4200](https://github.com/handsontable/handsontable/issues/4200)   | I hope to add a new method ' insert_cell '  | 16 Apr 2017 | approved |
 | 176 | [4244](https://github.com/handsontable/handsontable/issues/4244)   | Manual resizing by cell, not by header  | 15 May 2017 | approved |
 | 177 | [4315](https://github.com/handsontable/handsontable/issues/4315)   | Copy formula between cells (PRO)  | 14 Jun 2017 | approved |
-| 178 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | approved |
 | 179 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the beforeAutofill hook  | 2 Aug 2017 | approved |
 | 180 | [4468](https://github.com/handsontable/handsontable/issues/4468)   | Feature Request - Ability to add custom key name for nested rows  | 17 Aug 2017 | approved |
 | 181 | [3747](https://github.com/handsontable/handsontable/issues/3747)   | Add Position of pikaday to HOT  | 7 Sep 2016 | approved |
