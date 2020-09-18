@@ -226,7 +226,7 @@ Here are all the improvement suggestions:
 | 3   | [1449](https://github.com/handsontable/handsontable/issues/1449)      | more natural scrollbar handle size  | 27 Apr 2014 | approved |
 | 4   | [2461](https://github.com/handsontable/handsontable/issues/2461)      | requesting api change to rowHeaders  | 15 May 2015 | approved |
 | 5   | [2433](https://github.com/handsontable/handsontable/issues/2433)      | alter(...) not pass param source to callback  | 5 May 2015 | [Added](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCreateRow) |
-| 6   | [1678](https://github.com/handsontable/handsontable/issues/1678)      | Remove Row, Undo, afterChange change array should be an array of array but is just an array. | 8 Aug 2014 | approved |
+| 6   | [1678](https://github.com/handsontable/handsontable/issues/1678)      | Remove Row, Undo, afterChange change array should be an array of array but is just an array. | 8 Aug 2014 | [Added](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterChange) |
 | 7   | [795](https://github.com/handsontable/handsontable/issues/795)      | afterCreateRow event fires before handsontable is fully initialized | 13 Jun 2013 | approved |
 | 8   | [2375](https://github.com/handsontable/handsontable/issues/2375)      | Zero based indexes vs 1 based indexes for columns | 16 Apr 2015 | approved |
 | 9   | [1717](https://github.com/handsontable/handsontable/issues/1717)      | break statement in switch not reached | 27 Aug 2014 | approved |
