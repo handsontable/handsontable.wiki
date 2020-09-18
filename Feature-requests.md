@@ -45,6 +45,7 @@
 | 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
 | 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
 | 43 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
+| 42 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeHideRows)|
 
 #### Under consideration
 
@@ -197,8 +198,7 @@
 | 166 | [4129](https://github.com/handsontable/handsontable/issues/4129)   | afterSelection doesn't differ the header from a first column/row.  | 13 Mar 2017 | approved |
 | 167 | [4179](https://github.com/handsontable/handsontable/issues/4179)   | Add an ability to freeze/unfreeze multiple columns.  | 10 Apr 2017 | approved |
 | 168 | [4184](https://github.com/handsontable/handsontable/issues/4184)   | Allow devs to show a comment window inside defined area  | 12 Apr 2017 | approved | 
-| 170 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved | 
-| 171 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [added](https://github.com/handsontable/handsontable-pro/issues/163) | 
+| 170 | [4186](https://github.com/handsontable/handsontable/issues/4186)   | Add an option to plugin to disable pasting and an autofill action  | 12 Apr 2017 | approved |  
 | 172 | [4188](https://github.com/handsontable/handsontable/issues/4188)   | Allow to export data with currency  | 12 Apr 2017 | approved | 
 | 173 | [4189](https://github.com/handsontable/handsontable/issues/4189)   | default cell values on row insert  | 13 Apr 2017 | approved |
 | 174 | [4190](https://github.com/handsontable/handsontable/issues/4190)   | Editor doesn't consider available space  | 13 Apr 2017 | approved |
