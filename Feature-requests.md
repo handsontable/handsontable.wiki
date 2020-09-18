@@ -44,7 +44,7 @@
 | 40 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
 | 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
 | 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
-| 169 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
+| 43 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
 
 #### Under consideration
 
