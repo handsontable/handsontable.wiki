@@ -275,7 +275,7 @@ Here are all the improvement suggestions:
 | 52   | [2722](https://github.com/handsontable/handsontable/issues/2722)      | Can't scroll with middle mouse button click-drag | 11 Aug 2015 | approved |
 | 53   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
 | 54   | [3438](https://github.com/handsontable/handsontable/issues/3438)      | Clicking outside dropdown area should behave like pressing Esc | 28 Apr 2016 | approved |
-| 55   | [3507](https://github.com/handsontable/handsontable/issues/3507)      | 'afterCreateRow' hook should call callback only once with pasting data | 17 May 2016 | approved |
+| 55   | [3507](https://github.com/handsontable/handsontable/issues/3507)      | 'afterCreateRow' hook should call callback only once with pasting data | 17 May 2016 | [Added](https://jsfiddle.net/3r1u9x8j/) |
 | 56   | [3655](https://github.com/handsontable/handsontable/issues/3655)      | Use Typescript in favour of ECMAScript 2015 (ES6) | 14 Jul 2016 | approved |
 | 57   | [3631](https://github.com/handsontable/handsontable/issues/3631)      | moment.js ability to add multiple formats | 4 Jul 2016 | approved |
 | 58   | [3612](https://github.com/handsontable/handsontable/issues/3612)      | Drag-down value from merged cell | 28 Jun 2016 | approved |
