@@ -251,7 +251,7 @@ Here are all the improvement suggestions:
 | 28   | [2917](https://github.com/handsontable/handsontable/issues/2917)      | AutocompleteEditor.sortByRelevance should be overridable | 22 Oct 2015 | approved |
 | 29   | [2902](https://github.com/handsontable/handsontable/issues/2902)      | enterMoves, tabMoves callbacks should have access to the hot instance | 16 Oct 2015 | approved |
 | 30   | [2886](https://github.com/handsontable/handsontable/issues/2886)      | Undo methods not appearing in Core documentation | 12 Oct 2015 | approved |
-| 31   | [2877](https://github.com/handsontable/handsontable/issues/2877)      | More control over copy/paste | 8 Oct 2015 | approved |
+| 31   | [2877](https://github.com/handsontable/handsontable/issues/2877)      | More control over copy/paste | 8 Oct 2015 | [Added](https://github.com/handsontable/handsontable/issues/4068) |
 | 32   | [2836](https://github.com/handsontable/handsontable/issues/2836)      | Prevent selecting when sorting with multiSelect: false | 23 Sep 2015 | approved |
 | 33   | [2829](https://github.com/handsontable/handsontable/issues/2829)      | Custom renderer needs access to the whole row data object | 21 Sep 2015 | approved |
 | 34   | [2718](https://github.com/handsontable/handsontable/issues/2718)      | translateRowIndex function does not work | 10 Aug 2015 | approved |
