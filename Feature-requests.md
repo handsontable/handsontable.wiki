@@ -270,7 +270,7 @@ Here are all the improvement suggestions:
 | 47   | [3089](https://github.com/handsontable/handsontable/issues/3089)      | no main field in the package.json | 25 Dec 2015 | [Added](https://github.com/handsontable/handsontable/blob/master/package.json#L14) |
 | 48   | [1709](https://github.com/handsontable/handsontable/issues/1709)      | Handsontable dropdown column marks space terminated entires as error | 23 Aug 2014 | approved |
 | 49   | [2485](https://github.com/handsontable/handsontable/issues/2485)      | more column/cell info in afterValidate | 22 May 2015 | approved |
-| 50   | [3024](https://github.com/handsontable/handsontable/issues/3024)      | JavaScript error in _addClass() IE9 | 30 Nov 2015 | approved |
+| 50   | [3024](https://github.com/handsontable/handsontable/issues/3024)      | JavaScript error in _addClass() IE9 | 30 Nov 2015 | [Added](https://github.com/handsontable/handsontable/blob/master/src/helpers/dom/element.js#L218) |
 | 51   | [267](https://github.com/handsontable/handsontable/issues/267)      | Improvement of fill handle down and right. | 29 Nov 2012 | approved |
 | 52   | [2722](https://github.com/handsontable/handsontable/issues/2722)      | Can't scroll with middle mouse button click-drag | 11 Aug 2015 | approved |
 | 53   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
