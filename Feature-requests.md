@@ -282,7 +282,7 @@ Here are all the improvement suggestions:
 | 59   | [3591](https://github.com/handsontable/handsontable/issues/3591)      | Rendering and Scrolling Slow for Large Tables | 20 Jun 2016 | approved |
 | 60   | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
 | 61   | [3525](https://github.com/handsontable/handsontable/issues/3525)      | Boost the performance IE11 (solution) | 19 May 2016 | approved |
-| 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | approved |
+| 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | [Added](https://github.com/handsontable/handsontable/issues/4662) |
 | 63   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
 | 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | approved |
 | 65   | [2777](https://github.com/handsontable/handsontable/issues/2777)      | Handle displaying long decimals  | 1 Sep 2015 | approved |
