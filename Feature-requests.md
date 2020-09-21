@@ -244,7 +244,7 @@ Here are all the improvement suggestions:
 | 21   | [3083](https://github.com/handsontable/handsontable/issues/3083)      | Skip calculateColumnsWidth if colWidths is set | 22 Dec 2015 | approved |
 | 22   | [3082](https://github.com/handsontable/handsontable/issues/3082)      | compatibility with immutable.js | 21 Dec 2015 | approved |
 | 23   | [2663](https://github.com/handsontable/handsontable/issues/2663)      | need more context when handling paste operation | 21 Jul 2015 | approved |
-| 24   | [3075](https://github.com/handsontable/handsontable/issues/3075)      | Cell background color css issue | 17 Dec 2015 | approved |
+| 24   | [3075](https://github.com/handsontable/handsontable/issues/3075)      | Cell background color css issue | 17 Dec 2015 | [Added](https://github.com/handsontable/handsontable/blob/master/src/css/bootstrap.css) |
 | 25   | [3022](https://github.com/handsontable/handsontable/issues/3022)      | Problem with copying a cell containing a JSON (solved) | 30 Nov 2015 | approved |
 | 26   | [2976](https://github.com/handsontable/handsontable/issues/2976)      | Change regex for numeric validator | 12 Nov 2015 | approved |
 | 27   | [2974](https://github.com/handsontable/handsontable/issues/2974)      | Remove Pikaday and Moment dependencies when not using included dateEditor | 11 Nov 2015 | approved |
