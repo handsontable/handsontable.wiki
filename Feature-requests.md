@@ -284,7 +284,7 @@ Here are all the improvement suggestions:
 | 61   | [3525](https://github.com/handsontable/handsontable/issues/3525)      | Boost the performance IE11 (solution) | 19 May 2016 | approved |
 | 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | [Added](https://github.com/handsontable/handsontable/issues/4662) |
 | 63   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
-| 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | approved |
+| 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | [Added](https://handsontable.com/docs/8.0.0/demo-fixing.html) |
 | 65   | [2777](https://github.com/handsontable/handsontable/issues/2777)      | Handle displaying long decimals  | 1 Sep 2015 | approved |
 | 66   | [3003](https://github.com/handsontable/handsontable/issues/3003)      | handsontable.bootstrap.css td background color  | 20 Nov 2015 | approved |
 | 67   | [3845](https://github.com/handsontable/handsontable/issues/3845)      | trigger afterRowMove hook after dragging  | 28 Oct 2016 | approved |
