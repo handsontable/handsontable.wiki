@@ -223,6 +223,7 @@
 | 169 | [5096](https://github.com/handsontable/handsontable/issues/5096)   | Move jQuery wrapper to its own repository | 14 May 2018 | approved |
 | 170 | [5298](https://github.com/handsontable/handsontable/issues/5298)   | Printing custom borders with bootstrap css | 1 Aug 2018 | approved |
 | 171 | [5373](https://github.com/handsontable/handsontable/issues/5373)   | Selection method aliases | 23 Aug 2018 | approved |
+| 172 | [5568](https://github.com/handsontable/handsontable/issues/5568)   | CustomBorders draws borders of width 2px+ incorrectly | 6 Nov 2018 | approved |
 
 Here are all the improvement suggestions:
 
