@@ -304,7 +304,7 @@ Here are all the improvement suggestions:
 | 81   | [3676](https://github.com/handsontable/handsontable/issues/3676)      | validateCells rerenders the view   | 22 Jul 2016 | approved |
 | 82   | [3725](https://github.com/handsontable/handsontable/issues/3725)      | Context Menu Odd Behavior When Handsontable is at Bottom of Page   | 24 Aug 2016 | approved |
 | 83   | [3817](https://github.com/handsontable/handsontable/issues/3817)      | manualRowMove - misalignment of shown target line when dragging selection down   | 17 Oct 2016 | approved |
-| 84   | [3844](https://github.com/handsontable/handsontable/issues/3844)      | Add Version Numbers in comments at top of files in /dist   | 27 Oct 2016 | approved |
+| 84   | [3844](https://github.com/handsontable/handsontable/issues/3844)      | Add Version Numbers in comments at top of files in /dist   | 27 Oct 2016 | [Added](https://raw.githubusercontent.com/handsontable/handsontable/master/dist/handsontable.full.js) |
 | 85   | [3957](https://github.com/handsontable/handsontable/issues/3957)      | Fix the positioning of a data picker   | 21 Dec 2016 | approved |
 | 86   | [3997](https://github.com/handsontable/handsontable/issues/3997)      | Checking the validity of the content in a handsontable   | 14 Jan 2017 | approved |
 | 87   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
