@@ -216,6 +216,9 @@
 | 162 | [4557](https://github.com/handsontable/handsontable/issues/4557)   | Stenciljs Support  | 18 Oct 2017 | approved |
 | 163 | [4559](https://github.com/handsontable/handsontable/issues/4559)   | Allow finer configuration of Autofill plugin  | 16 Oct 2017 | approved |
 | 164 | [4590](https://github.com/handsontable/handsontable/issues/4590)   | Sub sorting support  | 2 Nov 2017 | approved |
+| 165 | [4524](https://github.com/handsontable/handsontable/issues/4524)   | Make allowEmpty work with `text` type  | 19 Sep 2017 | approved |
+| 166 | [4796](https://github.com/handsontable/handsontable/issues/4796)   | option autoRowSize renders too large heights in fixed rows  | 13 Feb 2018 | approved |
+| 167 | [4844](https://github.com/handsontable/handsontable/issues/4844)   | Internationalization improvement  | 26 Feb 2018 | approved |
 
 Here are all the improvement suggestions:
 
