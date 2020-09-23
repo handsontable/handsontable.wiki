@@ -310,7 +310,7 @@ Here are all the improvement suggestions:
 | 87   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
 | 88   | [4365](https://github.com/handsontable/handsontable/issues/4365)      | Add Input Mask Cell Type   | 3 Jul 2017 | approved |
 | 89   | [4566](https://github.com/handsontable/handsontable/issues/4566)      | Limitations of the context menu code   | 23 Oct 2017 | approved |
-| 90   | [4556](https://github.com/handsontable/handsontable/issues/4556)      | Incomplete method signature for validateCells in handsontable.d.ts    | 13 Oct 2017 | approved |
+| 90   | [4556](https://github.com/handsontable/handsontable/issues/4556)      | Incomplete method signature for validateCells in handsontable.d.ts    | 13 Oct 2017 | [Added](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts#L141) |
 | 91   | [4437](https://github.com/handsontable/handsontable/issues/4437)      | setBorder (right border) improvement with custom borders    | 31 Jul 2017 | approved |
 | 92   | [3727](https://github.com/handsontable/handsontable/issues/3727)      | ATAN2 should have number_y first, then number_x    | 25 Aug 2017 | approved |
 | 93   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
