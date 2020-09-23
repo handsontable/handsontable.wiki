@@ -219,6 +219,9 @@
 | 165 | [4524](https://github.com/handsontable/handsontable/issues/4524)   | Make allowEmpty work with `text` type  | 19 Sep 2017 | approved |
 | 166 | [4796](https://github.com/handsontable/handsontable/issues/4796)   | option autoRowSize renders too large heights in fixed rows  | 13 Feb 2018 | approved |
 | 167 | [4844](https://github.com/handsontable/handsontable/issues/4844)   | Internationalization improvement  | 26 Feb 2018 | approved |
+| 168 | [4984](https://github.com/handsontable/handsontable/issues/4984)   | Sort order for date type columns in filterbox | 30 Mar 2018 | approved |
+| 169 | [5096](https://github.com/handsontable/handsontable/issues/5096)   | Move jQuery wrapper to its own repository | 14 May 2018 | approved |
+| 170 | [5298](https://github.com/handsontable/handsontable/issues/5298)   | Printing custom borders with bootstrap css | 1 Aug 2018 | approved |
 
 Here are all the improvement suggestions:
 
