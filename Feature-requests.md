@@ -224,6 +224,21 @@
 | 170 | [5298](https://github.com/handsontable/handsontable/issues/5298)   | Printing custom borders with bootstrap css | 1 Aug 2018 | approved |
 | 171 | [5373](https://github.com/handsontable/handsontable/issues/5373)   | Selection method aliases | 23 Aug 2018 | approved |
 | 172 | [5568](https://github.com/handsontable/handsontable/issues/5568)   | CustomBorders draws borders of width 2px+ incorrectly | 6 Nov 2018 | approved |
+| 173 | [5727](https://github.com/handsontable/handsontable/issues/5727)   | Overloaded pluginHookBucket because of updateSettings or loadData | 18 Jan 2019 | approved |
+| 174 | [5743](https://github.com/handsontable/handsontable/issues/5743)   | Public methods for sorting comparator registry | 28 Jan 2019 | approved |
+| 175 | [5745](https://github.com/handsontable/handsontable/issues/5745)   | Set a context menu item as selected | 29 Jan 2019 | approved |
+| 176 | [5799](https://github.com/handsontable/handsontable/issues/5799)   | Change class `changeType` to `htChangeType` | 18 Feb 2019 | approved |
+| 177 | [5800](https://github.com/handsontable/handsontable/issues/5800)   | Consider removing `stopPropagation(event);` from `dropdownMenu` `onTableClick` method | 19 Feb 2019 | approved |
+| 178 | [5841](https://github.com/handsontable/handsontable/issues/5841)   | Inconsistent options' behaviour in contextmenu for comments | 7 Mar 2019 | approved |
+| 179 | [5865](https://github.com/handsontable/handsontable/issues/5865)   | CSS of the ghostTable in nestedHeaders shouldn't be overwritten by external CSS | 18 Feb 2019 | approved |
+| 180 | [5946](https://github.com/handsontable/handsontable/issues/5946)   | handsontable‘s the last column drop-down width | 11 Apr 2019 | approved |
+| 181 | [6016](https://github.com/handsontable/handsontable/issues/6016)   | request: indication that autocomplete strict mode is selecting a value | 14 May 2019 | approved |
+| 182 | [6198](https://github.com/handsontable/handsontable/issues/6198)   | HandsontableEditor afterOnCellMouseDown sets multiple values | 9 Aug 2019 | approved |
+| 183 | [6202](https://github.com/handsontable/handsontable/issues/6202)   | An option to set container where UI elements are attached | 13 Aug 2019 | approved |
+| 184 | [6242](https://github.com/handsontable/handsontable/issues/6242)   | Extend HTML parser and serializer with attributes from cell properties | 3 Sep 2019 | approved |
+| 185 | [6255](https://github.com/handsontable/handsontable/issues/6255)   | Make Handsontable work with custom scrollbar plugins | 9 Sep 2019 | approved |
+| 186 | [6255](https://github.com/handsontable/handsontable/issues/6255)   | Make Handsontable work with custom scrollbar plugins | 9 Sep 2019 | approved |
+
 
 Here are all the improvement suggestions:
 
