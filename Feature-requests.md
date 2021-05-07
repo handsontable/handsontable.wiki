@@ -162,22 +162,16 @@ Here are all the improvement suggestions:
 | 63   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
 | 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | [Added](https://handsontable.com/docs/8.0.0/demo-fixing.html) |
 | 65   | [2777](https://github.com/handsontable/handsontable/issues/2777)      | Handle displaying long decimals  | 1 Sep 2015 | [Added](https://jsfiddle.net/efrwmbyq/) |
-| 66   | [3003](https://github.com/handsontable/handsontable/issues/3003)      | handsontable.bootstrap.css td background color  | 20 Nov 2015 |[Added](https://github.com/handsontable/handsontable/blob/master/src/css/bootstrap.css#L13) |
-| 67   | [3845](https://github.com/handsontable/handsontable/issues/3845)      | trigger afterRowMove hook after dragging  | 28 Oct 2016 | approved |
-| 68   | [3816](https://github.com/handsontable/handsontable/issues/3816)      | ManualRowMove(ManualColumnMove) initialization using given map array option | 17 Oct 2016 | approved |
-| 69   | [3739](https://github.com/handsontable/handsontable/issues/3739)      | Add a minimum custom column width for each column | 1 Sep 2016 | approved |
-| 70   | [3700](https://github.com/handsontable/handsontable/issues/3700)      | readOnly `date` cells still show AutocompleteArrow | 8 Aug 2016 | approved |
-| 71   | [3972](https://github.com/handsontable/handsontable/issues/3972)      | Prepare * (star) CSS margin: 0 auto table settings | 2 Jan 2017 | approved |
+| 66   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
+| 67   | [4566](https://github.com/handsontable/handsontable/issues/4566)      | Limitations of the context menu code   | 23 Oct 2017 | approved |
+| 68   | [4437](https://github.com/handsontable/handsontable/issues/4437)      | setBorder (right border) improvement with custom borders    | 31 Jul 2017 | approved |
+| 69   | [3727](https://github.com/handsontable/handsontable/issues/3727)      | ATAN2 should have number_y first, then number_x    | 25 Aug 2017 | approved |
+| 70   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
+| 71   | [3725](https://github.com/handsontable/handsontable/issues/3725)      | Context Menu Odd Behavior When Handsontable is at Bottom of Page   | 24 Aug 2016 | approved |
 | 72   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
-| 73   | [3408](https://github.com/handsontable/handsontable/issues/3408)      | Prior fix for wtHolder height bug not included  | 17 Apr 2016 | approved |
-| 74   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
-| 75   | [3867](https://github.com/handsontable/handsontable/issues/3867)      | Placeholder logic not equivalent to other empty logic for TextRenderer  | 8 Nov 2016 | approved |
-| 76   | [3493](https://github.com/handsontable/handsontable/issues/3493)      | clone header position when fixed content on page  | 13 May 2016 | approved |
-| 77   | [3645](https://github.com/handsontable/handsontable/issues/3645)      | Allow to declare unformatted numbers   | 8 Jul 2016 | approved |
-| 78   | [3676](https://github.com/handsontable/handsontable/issues/3676)      | validateCells rerenders the view   | 22 Jul 2016 | approved |
-| 79   | [3725](https://github.com/handsontable/handsontable/issues/3725)      | Context Menu Odd Behavior When Handsontable is at Bottom of Page   | 24 Aug 2016 | approved |
-| 80   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
-| 81   | [4566](https://github.com/handsontable/handsontable/issues/4566)      | Limitations of the context menu code   | 23 Oct 2017 | approved |
-| 82   | [4437](https://github.com/handsontable/handsontable/issues/4437)      | setBorder (right border) improvement with custom borders    | 31 Jul 2017 | approved |
-| 83   | [3727](https://github.com/handsontable/handsontable/issues/3727)      | ATAN2 should have number_y first, then number_x    | 25 Aug 2017 | approved |
-| 84   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
+| 73   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
+| 74   | [3493](https://github.com/handsontable/handsontable/issues/3493)      | clone header position when fixed content on page  | 13 May 2016 | approved |
+| 75   | [3645](https://github.com/handsontable/handsontable/issues/3645)      | Allow to declare unformatted numbers   | 8 Jul 2016 | approved |
+| 76   | [3676](https://github.com/handsontable/handsontable/issues/3676)      | validateCells rerenders the view   | 22 Jul 2016 | approved |
+
+
