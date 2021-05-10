@@ -1,53 +1,3 @@
-#### Released
-
-| No  | Issue | Title                                                                                                  | Created     | Status   |
-|-----|--------|--------------------------------------------------------------------------------------------------------|-------------|----------|
-| 1   | [176](https://github.com/handsontable/handsontable/issues/176)    | Multiple rows of column headers                                                                        | 5 Oct 2012  | [Released](https://docs.handsontable.com/pro/demo-nested-headers.html) |
-| 2   | [359](https://github.com/handsontable/handsontable/issues/359)    | Add TFOOT to grid                                                                                      | 14 Jan 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/Options.html#fixedRowsBottom) |
-| 3   | [414](https://github.com/handsontable/handsontable/issues/414)    | Totals                                                                                                 | 15 Feb 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/demo-summary-calculations.html) |
-| 4  | [588](https://github.com/handsontable/handsontable/issues/588)    | `onBeforePaste` event                                                                                    | 23 Apr 2013 | [Released](https://github.com/handsontable/handsontable/issues/4068) |
-| 5  | [593](https://github.com/handsontable/handsontable/issues/593)    | Support for custom sort algorithms                                                                     | 24 Apr 2013 | [Released](https://docs.handsontable.com/pro/1.10.0/Options.html#sortFunction) |
-| 6  | [1101](https://github.com/handsontable/handsontable/issues/1101)   | Column Filtering                                                                                       | 15 Oct 2013 | [Released](https://docs.handsontable.com/pro/demo-filtering.html) |
-| 7  | [1321](https://github.com/handsontable/handsontable/issues/1321)   | How to do descending row number sort by default? | 18 Feb 2014 | [Released](https://docs.handsontable.com/0.31.0/demo-sorting.html) |
-| 8  | [1322](https://github.com/handsontable/handsontable/issues/1322)   | Event: `beforeColumnMove`                                                                                | 19 Feb 2014 | [Released](https://docs.handsontable.com/0.31.0/Hooks.html#event:beforeColumnMove) |
-| 9  | [1446](https://github.com/handsontable/handsontable/issues/1446)   | Support for `hh:mm` time format                                                                          | 25 Apr 2014 | [Released](https://github.com/handsontable/handsontable/issues/3254) |
-| 10  | [1986](https://github.com/handsontable/handsontable/issues/1986)   | Add an option `ScrollToCell`                                                                             | 7 Dec 2014  | [Released](https://docs.handsontable.com/0.31.0/Core.html#scrollViewportTo) |
-| 11  | [2010](https://github.com/handsontable/handsontable/issues/2010)   | Hide specific row                                                                                      | 30 Dec 2014 | [Released](https://docs.handsontable.com/pro/demo-hiding-rows.html) |
-| 12  | [2020](https://github.com/handsontable/handsontable/issues/2020)   | Hiding columns from javascript                                                                         | 2 Jan 2015  | [Released](https://docs.handsontable.com/pro/demo-hiding-columns.html) |
-| 13  | [2076](https://github.com/handsontable/handsontable/issues/2076)   | Make handsontable available in npm                                                                     | 20 Jan 2015 | [Released](https://github.com/handsontable/handsontable/issues/2076)|
-| 14 | [2167](https://github.com/handsontable/handsontable/pull/2167)   | Allow sorting by clickin' the entire header | 22 May 2015 | [Released](https://docs.handsontable.com/pro/1.15.0/Options.html#sortFunction)|
-| 15 | [2624](https://github.com/handsontable/handsontable/issues/2624)   | More callbacks - beforeCreateRow and `beforeCreateCol`| 10 Jul 2015 | [Released](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeCreateCol) |
-| 16 | [1904](https://github.com/handsontable/handsontable/issues/1904)   | Adding `beforeRowMove` event | 13 Nov 2014 | [Released](https://docs.handsontable.com/pro/1.10.0/Hooks.html#event:beforeRowMove) |
-| 17 | [3660](https://github.com/handsontable/handsontable/issues/3660)   | Allow multiple OR values for `begins_with` | 17 Jul 2016 | [Released](https://docs.handsontable.com/pro/1.12.0/demo-filtering.html) |
-| 18 | [3737](https://github.com/handsontable/handsontable/issues/3737)   | Allow multiple OR values for `contains`? | 31 Aug 2016 | [Released](https://github.com/handsontable/handsontable/issues/3660)|
-| 19 | [6664](https://github.com/handsontable/handsontable/issues/6664)   | Add `modifySourceData` hook and `setSourceDataAtRowProp`, `setSourceDataAtCell` methods | 27 Jan 2020 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:modifySourceData)|
-| 20 | [4441](https://github.com/handsontable/handsontable/issues/4441)   | Allow cancelling of autofill in the `beforeAutofill` hook | 2 Aug 2017 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
-| 21 | [6135](https://github.com/handsontable/handsontable/issues/6135)   | Add `afterAutoFill` hook | 19 Jul 2020 | [Released](https://github.com/handsontable/handsontable/pull/6135)|
-| 22 | [5388](https://github.com/handsontable/handsontable/issues/5388)   | Add `beforeSetCellMeta` hook with an ability to cancel the changes | 4 Sep 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeSetCellMeta)|
-| 23 | [4048](https://github.com/handsontable/handsontable/issues/4048)   | Add a validateCell/row/column method  | 16 Jan 2018 | [Released](https://github.com/handsontable/handsontable/pull/4583)|
-| 24 | [1316](https://github.com/handsontable/handsontable/issues/1316)   | Add Internationalization to context menu                                              | 13 Feb 2014 | [Released](https://handsontable.com/docs/1.14.0/tutorial-internationalization.html)|
-| 25 | [1476](https://github.com/handsontable/handsontable/issues/1476)   | How can I reset column sorting                                                                         | 12 May 2014 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html#clearSort)|
-| 26 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
-| 27 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
-| 28  | [683](https://github.com/handsontable/handsontable/issues/683)    | [Extension point request] Expose the editor implementation classes | 20 May 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
-| 29  | [930](https://github.com/handsontable/handsontable/issues/930)    | Expose editors to other libraries to allow extension | 29 Jul 2013 | [Released](https://handsontable.com/docs/8.0.0/tutorial-cell-editor.html)|
-| 30 | [1689](https://github.com/handsontable/handsontable/issues/1689)   | need to capture beforeRowMove event                                                                    | 13 Aug 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeRowMove)|
-| 31 | [1839](https://github.com/handsontable/handsontable/issues/1839)   | Specify width using EM Core: walkontable Feature Guess: few hours | 05 Feb 2019 | [Released](https://github.com/handsontable/handsontable/pull/5758)|
-| 32 | [1908](https://github.com/handsontable/handsontable/issues/1908)   | Allow event handler to prevent autofill/drag-down                                                      | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/5791)|
-| 33 | [2130](https://github.com/handsontable/handsontable/issues/2130)   | How to move multiple rows                                                                              | 3 Feb 2015  | [Released](https://handsontable.com/docs/8.0.0/Options.html#manualRowMove)|
-| 34 | [2136](https://github.com/handsontable/handsontable/issues/2136)   | How to create a readonly comment?                                                                      | 5 Feb 2015  | [Released](https://github.com/handsontable/handsontable/issues/2136#issuecomment-376182276)|
-| 35 | [2250](https://github.com/handsontable/handsontable/issues/2250)   | undo do not work after move the row(drag)                                                              | 12 mar 2015 | [Released](https://github.com/handsontable/handsontable/issues/3188#issuecomment-430906471)|
-| 36 | [2263](https://github.com/handsontable/handsontable/issues/2263)   | Add freeze_column to possible context menu options                                                     | 15 mar 2015 | [Released](https://handsontable.com/docs/8.0.0/demo-context-menu.html)|
-| 37 | [2391](https://github.com/handsontable/handsontable/issues/2391)   | Handsontable - Wrong coords of the top-left corner header                                              | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6547)|
-| 38 | [2396](https://github.com/handsontable/handsontable/issues/2396)   | Implement three-way sorting                                                                            | 23 Apr 2015 | [Released](https://handsontable.com/docs/8.0.0/ColumnSorting.html)|
-| 39 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
-| 40 | [2588](https://github.com/handsontable/handsontable/issues/2588)   | Hook for afterMerge | 28 Mar 2018 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterMergeCells)|
-| 41 | [2765](https://github.com/handsontable/handsontable/issues/2765)   | Typescript .d.ts file | 27 Aug 2015 | [Released](https://github.com/handsontable/handsontable/blob/master/handsontable.d.ts)|
-| 42 | [3843](https://github.com/handsontable/handsontable/issues/3843)   | Prevent specific column resizing with manualColumnResize | 05 Aug 2020 | [Released](https://github.com/handsontable/handsontable/pull/6090)|
-| 43 | [4126](https://github.com/handsontable/handsontable/issues/4126)   | Add afterColumnsResize Events  | 11 Mar 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterColumnResize)|
-| 44 | [4187](https://github.com/handsontable/handsontable/issues/4187)   | Add hooks: beforeRowsHide / aferRowsHide  | 12 Apr 2017 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeHideRows)|
-| 45 | [4349](https://github.com/handsontable/handsontable/issues/4349)   | Feature request: Add an option to init collapsible columns collapsed  | 27 Jun 2017 | [Released](https://handsontable.com/docs/8.0.0/demo-collapsing-columns.html)|
-
 #### Under consideration
 
 | No  | Issue | Title                                                                                                  | Created     | Status   |
@@ -90,7 +40,9 @@
 | 36 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
 | 37 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
 | 38 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
-
+| 39 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
+| 40 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
+| 41 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
 
 
 Here are all the improvement suggestions:
