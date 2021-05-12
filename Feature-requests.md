@@ -117,13 +117,8 @@ Here are all the improvement suggestions:
 | 66   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
 | 67   | [4566](https://github.com/handsontable/handsontable/issues/4566)      | Limitations of the context menu code   | 23 Oct 2017 | approved |
 | 68   | [4437](https://github.com/handsontable/handsontable/issues/4437)      | setBorder (right border) improvement with custom borders    | 31 Jul 2017 | approved |
-| 69   | [3727](https://github.com/handsontable/handsontable/issues/3727)      | ATAN2 should have number_y first, then number_x    | 25 Aug 2017 | approved |
+| 69   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
 | 70   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
-| 71   | [3725](https://github.com/handsontable/handsontable/issues/3725)      | Context Menu Odd Behavior When Handsontable is at Bottom of Page   | 24 Aug 2016 | approved |
-| 72   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
-| 73   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
-| 74   | [3493](https://github.com/handsontable/handsontable/issues/3493)      | clone header position when fixed content on page  | 13 May 2016 | approved |
-| 75   | [3645](https://github.com/handsontable/handsontable/issues/3645)      | Allow to declare unformatted numbers   | 8 Jul 2016 | approved |
-| 76   | [3676](https://github.com/handsontable/handsontable/issues/3676)      | validateCells rerenders the view   | 22 Jul 2016 | approved |
+| 71   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
 
 
