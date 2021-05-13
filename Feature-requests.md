@@ -97,28 +97,13 @@ Here are all the improvement suggestions:
 | 46   | [3332](https://github.com/handsontable/handsontable/issues/3332)      | Inconsistent behavior between Shift+Tab and Shift+Enter | 16 Mar 2016 | approved |
 | 47   | [3089](https://github.com/handsontable/handsontable/issues/3089)      | no main field in the package.json | 25 Dec 2015 | [Added](https://github.com/handsontable/handsontable/blob/master/package.json#L14) |
 | 48   | [1709](https://github.com/handsontable/handsontable/issues/1709)      | Handsontable dropdown column marks space terminated entires as error | 23 Aug 2014 | approved |
-| 49   | [2485](https://github.com/handsontable/handsontable/issues/2485)      | more column/cell info in afterValidate | 22 May 2015 | approved |
-| 50   | [3024](https://github.com/handsontable/handsontable/issues/3024)      | JavaScript error in _addClass() IE9 | 30 Nov 2015 | [Added](https://github.com/handsontable/handsontable/blob/master/src/helpers/dom/element.js#L218) |
-| 51   | [267](https://github.com/handsontable/handsontable/issues/267)      | Improvement of fill handle down and right. | 29 Nov 2012 | approved |
-| 52   | [2722](https://github.com/handsontable/handsontable/issues/2722)      | Can't scroll with middle mouse button click-drag | 11 Aug 2015 | approved |
-| 53   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
-| 54   | [3438](https://github.com/handsontable/handsontable/issues/3438)      | Clicking outside dropdown area should behave like pressing Esc | 28 Apr 2016 | approved |
-| 55   | [3507](https://github.com/handsontable/handsontable/issues/3507)      | 'afterCreateRow' hook should call callback only once with pasting data | 17 May 2016 | [Added](https://jsfiddle.net/3r1u9x8j/) |
-| 56   | [3655](https://github.com/handsontable/handsontable/issues/3655)      | Use Typescript in favour of ECMAScript 2015 (ES6) | 14 Jul 2016 | approved |
-| 57   | [3631](https://github.com/handsontable/handsontable/issues/3631)      | moment.js ability to add multiple formats | 4 Jul 2016 | approved |
-| 58   | [3612](https://github.com/handsontable/handsontable/issues/3612)      | Drag-down value from merged cell | 28 Jun 2016 | [Added](https://handsontable.com/docs/8.0.0/demo-merged-cells.html) |
-| 59   | [3591](https://github.com/handsontable/handsontable/issues/3591)      | Rendering and Scrolling Slow for Large Tables | 20 Jun 2016 | approved |
-| 60   | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
-| 61   | [3525](https://github.com/handsontable/handsontable/issues/3525)      | Boost the performance IE11 (solution) | 19 May 2016 | approved |
-| 62   | [3500](https://github.com/handsontable/handsontable/issues/3500)      | Cannot edit cells continuously if using ime | 14 May 2016 | [Added](https://github.com/handsontable/handsontable/issues/4662) |
-| 63   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
-| 64   | [2218](https://github.com/handsontable/handsontable/issues/2218)      | row height doesnt match when using column freeze  | 4 Mar 2015 | [Added](https://handsontable.com/docs/8.0.0/demo-fixing.html) |
-| 65   | [2777](https://github.com/handsontable/handsontable/issues/2777)      | Handle displaying long decimals  | 1 Sep 2015 | [Added](https://jsfiddle.net/efrwmbyq/) |
-| 66   | [4351](https://github.com/handsontable/handsontable/issues/4351)      | Clean NPM package   | 28 Jun 2017 | approved |
-| 67   | [4566](https://github.com/handsontable/handsontable/issues/4566)      | Limitations of the context menu code   | 23 Oct 2017 | approved |
-| 68   | [4437](https://github.com/handsontable/handsontable/issues/4437)      | setBorder (right border) improvement with custom borders    | 31 Jul 2017 | approved |
-| 69   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
-| 70   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
-| 71   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
+| 49   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
+| 50   | [3655](https://github.com/handsontable/handsontable/issues/3655)      | Use Typescript in favour of ECMAScript 2015 (ES6) | 14 Jul 2016 | approved |
+| 51   | [3591](https://github.com/handsontable/handsontable/issues/3591)      | Rendering and Scrolling Slow for Large Tables | 20 Jun 2016 | approved |
+| 52   | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
+| 53   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
+| 54   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
+| 55   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
+| 56   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
 
 
