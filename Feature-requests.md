@@ -76,15 +76,14 @@ Here are all the improvement suggestions:
 | 25   | [3022](https://github.com/handsontable/handsontable/issues/3022)      | Problem with copying a cell containing a JSON (solved) | 30 Nov 2015 | approved |
 | 26   | [2976](https://github.com/handsontable/handsontable/issues/2976)      | Change regex for numeric validator | 12 Nov 2015 | approved |
 | 27   | [2974](https://github.com/handsontable/handsontable/issues/2974)      | Remove Pikaday and Moment dependencies when not using included dateEditor | 11 Nov 2015 | approved |
-| 28   | [2917](https://github.com/handsontable/handsontable/issues/2917)      | AutocompleteEditor.sortByRelevance should be overridable | 22 Oct 2015 | approved |
-| 29   | [2829](https://github.com/handsontable/handsontable/issues/2829)      | Custom renderer needs access to the whole row data object | 21 Sep 2015 | approved |
-| 30   | [2521](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
-| 31   | [3332](https://github.com/handsontable/handsontable/issues/3332)      | Inconsistent behavior between Shift+Tab and Shift+Enter | 16 Mar 2016 | approved |
-| 32   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
+| 28   | [2521](https://github.com/handsontable/handsontable/issues/2521)      | Copy/Paste doesn't work on Bootstrap dialog on IE | 2 Jun 2015 | approved |
+| 29   | [3332](https://github.com/handsontable/handsontable/issues/3332)      | Inconsistent behavior between Shift+Tab and Shift+Enter | 16 Mar 2016 | approved |
+| 30   | [3406](https://github.com/handsontable/handsontable/issues/3406)      | Unnecessary charset declaration in `handsontable.full.css` | 15 Apr 2016 | approved |
+| 31   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
+| 32   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
 | 33  | [3566](https://github.com/handsontable/handsontable/issues/3566)      | rendering huge amount of data | 7 Jun 2016 | approved |
 | 34   | [1979](https://github.com/handsontable/handsontable/issues/1979)      | Should not call recursiveDuckSchema if dataSchema is set  | 11 Dec 2014 | approved |
 | 35   | [3906](https://github.com/handsontable/handsontable/issues/3906)      | Accessibility support for Handsontable | 22 Nov 2016 | approved |
-| 36   | [3432](https://github.com/handsontable/handsontable/issues/3432)      | Allow 'overflow: auto' for parent element    | 26 Apr 2017 | approved |
-| 37   | [3969](https://github.com/handsontable/handsontable/issues/3969)      | dropdown cell type does not convert HTML. | 30 Dec 2016 | approved |
+
 
 
