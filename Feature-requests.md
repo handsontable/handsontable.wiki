@@ -32,17 +32,7 @@
 | 28 | [2709](https://github.com/handsontable/handsontable/issues/2709)   | Not selecting column by clicking its header | 5 Aug 2015 | approved |
 | 29 | [2689](https://github.com/handsontable/handsontable/issues/2689)   | Marking changed cells' bg | 27 Jul 2015 | approved |
 | 30 | [2597](https://github.com/handsontable/handsontable/issues/2597)   | Context Menu: add icons to menu items | 29 Jun 2015 | approved |
-| 31 | [3042](https://github.com/handsontable/handsontable/issues/3042)   | Suggestion: Option to format column header container dynamically | 4 Dec 2015 | approved |
-| 32 | [2305](https://github.com/handsontable/handsontable/issues/2305)   | Both ID and text in autocomplete | 25 May 2015 | approved |
-| 33 | [665](https://github.com/handsontable/handsontable/issues/665)   | Ctrl+D should work similar to Excel | 16 May 2013 | approved |
-| 34 | [3353](https://github.com/handsontable/handsontable/issues/3353)   | Before autofill start/end points ambiguous for getting the copied or starting cell | 24 Mar 2016 | approved |
-| 35 | [3499](https://github.com/handsontable/handsontable/issues/3499)   | Support cell styling as part of the model | 14 May 2016 | approved |
-| 36 | [3577](https://github.com/handsontable/handsontable/issues/3577)   | filter for particular columns in handsontable | 15 Jun 2016 | approved |
-| 37 | [3797](https://github.com/handsontable/handsontable/issues/3797)   | Support Command-Up/Down shortcuts | 4 Oct 2016 | approved |
-| 38 | [3672](https://github.com/handsontable/handsontable/issues/3672)   | Ignore first rows while filtering and sorting | 20 Jul 2016 | approved |
-| 39 | [1584](https://github.com/handsontable/handsontable/issues/1584)   | CopyPaste, copy range onPaste needed                                                                   | 9 Jul 2014  | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:afterCopy)|
-| 40 | [1626](https://github.com/handsontable/handsontable/issues/1626)   | Add a hook to get the value to copy                                                                    | 18 Jul 2014 | [Released](https://handsontable.com/docs/8.0.0/Hooks.html#event:beforeCopy)|
-| 41 | [3187](https://github.com/handsontable/handsontable/issues/3187)   | Adding multiple classes per cell | 3 Feb 2016 | [Released](https://handsontable.com/docs/8.0.0/Core.html#setCellMeta)|
+
 
 
 Here are all the improvement suggestions:
