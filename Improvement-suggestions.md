@@ -1,1 +1,0 @@
-Moved to https://github.com/handsontable/handsontable/wiki/Feature-requests
